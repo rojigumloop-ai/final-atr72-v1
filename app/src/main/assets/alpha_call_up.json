@@ -1,0 +1,3791 @@
+[
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "26VAC Bus 2 Status",
+    "alphaCallUp": "26AC2",
+    "parameter1": "BUS2_26VAC",
+    "parameter2": "-",
+    "description": "26VAC Bus 2 Status",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "26VAC STBY Bus Status",
+    "alphaCallUp": "26ACS",
+    "parameter1": "BUS_STBYAC",
+    "parameter2": "-",
+    "description": "26VAC STBY Bus Status",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "AC 1 BUS STATUS",
+    "alphaCallUp": "AC1BS",
+    "parameter1": "AC1BS",
+    "parameter2": "-",
+    "description": "AC 1 BUS STATUS",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "AC Bus 1 OFF",
+    "alphaCallUp": "AC1OF",
+    "parameter1": "AC_BUS1",
+    "parameter2": "-",
+    "description": "AC Bus 1 OFF",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "AC 2 BUS STATUS",
+    "alphaCallUp": "AC2BS",
+    "parameter1": "AC2BS",
+    "parameter2": "-",
+    "description": "AC 2 BUS STATUS",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "AC Bus 2 OFF",
+    "alphaCallUp": "AC2OF",
+    "parameter1": "AC_BUS2",
+    "parameter2": "-",
+    "description": "AC Bus 2 OFF",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "A/C Ident [1, 2 3 4 5 6 7 8 9]",
+    "alphaCallUp": "ACNUM",
+    "parameter1": "ACNUM",
+    "parameter2": "-",
+    "description": "A/C Ident [1, 2 3 4 5 6 7 8 9]",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "DMU computed parameters",
+    "alphaCallUp": "ACTAI",
+    "parameter1": "ACTAIL1",
+    "parameter2": "ACTAIL2",
+    "description": "DMU computed parameters",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "A/C Type [1, 2 3 4]",
+    "alphaCallUp": "ACTYP",
+    "parameter1": "ACTYPE",
+    "parameter2": "-",
+    "description": "A/C Type [1, 2 3 4]",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "ACW Bus 1 OFF",
+    "alphaCallUp": "ACWB1",
+    "parameter1": "ACW_BUS1",
+    "parameter2": "-",
+    "description": "ACW Bus 1 OFF",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "ACW Bus 2 OFF",
+    "alphaCallUp": "ACWB2",
+    "parameter1": "ACW_BUS2",
+    "parameter2": "-",
+    "description": "ACW Bus 2 OFF",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "ACW Generatrice 1 Fault",
+    "alphaCallUp": "ACWG1",
+    "parameter1": "ACW_GEN1",
+    "parameter2": "-",
+    "description": "ACW Generatrice 1 Fault",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "ACW Generatrice 2 Fault",
+    "alphaCallUp": "ACWG2",
+    "parameter1": "ACW_GEN2",
+    "parameter2": "-",
+    "description": "ACW Generatrice 2 Fault",
+    "ata": "24"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Advisory rate",
+    "alphaCallUp": "ADRTM",
+    "parameter1": "ADRTM",
+    "parameter2": "-",
+    "description": "Advisory rate",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "De-Icing Airframe FAULT",
+    "alphaCallUp": "AFRFT",
+    "parameter1": "AIRFRAME_FLT",
+    "parameter2": "-",
+    "description": "De-Icing Airframe FAULT",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "De-Icing Airframe ON",
+    "alphaCallUp": "AFRON",
+    "parameter1": "AIRFRAME",
+    "parameter2": "-",
+    "description": "De-Icing Airframe ON",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Discrete all gear",
+    "alphaCallUp": "AGEAR",
+    "parameter1": "ALL_GEAR",
+    "parameter2": "-",
+    "description": "Discrete all gear",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Propeller Anti-Ice 1/2",
+    "alphaCallUp": "AIPRP",
+    "parameter1": "ANTI_ICEPRO1",
+    "parameter2": "ANTI_ICEPRO2",
+    "description": "Propeller Anti-Ice 1/2",
+    "ata": "30"
+  },
+  {
+    "source": "DMU AIR",
+    "nomFdr": "Air-Ground condition (MAIN_GEAR_SQ)",
+    "alphaCallUp": "AIR_GROUND",
+    "parameter1": "-",
+    "parameter2": "-",
+    "description": "Air-Ground condition (MAIN_GEAR_SQ)",
+    "ata": "32"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Altitude capture mode",
+    "alphaCallUp": "ALTCA",
+    "parameter1": "ALTCAPT1",
+    "parameter2": "ALTCAPT2",
+    "description": "Altitude capture mode",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "GPS altitude",
+    "alphaCallUp": "ALTI",
+    "parameter1": "ALTI_GPS1",
+    "parameter2": "ALTI_GPS2",
+    "description": "GPS altitude",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "AOA1",
+    "alphaCallUp": "AOAL",
+    "parameter1": "AOA_L",
+    "parameter2": "-",
+    "description": "AOA 1",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "AOA2",
+    "alphaCallUp": "AOAR",
+    "parameter1": "AOA_R",
+    "parameter2": "-",
+    "description": "AOA 2",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "Cruise Speed Low",
+    "alphaCallUp": "APMCS",
+    "parameter1": "APM_CSL",
+    "parameter2": "-",
+    "description": "Cruise Speed Low",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM CXa/x60s APM CXth60s",
+    "alphaCallUp": "APMCX",
+    "parameter1": "APMCXAC60S",
+    "parameter2": "APMCXTH60S",
+    "description": "APM CXa/x60s APM CXth60s",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM CZz APM Gamma",
+    "alphaCallUp": "APMCZ",
+    "parameter1": "APMCZ",
+    "parameter2": "APMGAMMA",
+    "description": "APM CZz APM Gamma",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM Altitude Capture APM Anti-Icing",
+    "alphaCallUp": "APMD1",
+    "parameter1": "APMALTICAPT",
+    "parameter2": "APMANTIICING",
+    "description": "APM Altitude Capture APM Anti-Icing",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM De-Icing APM Ice detector",
+    "alphaCallUp": "APMD2",
+    "parameter1": "APMDEICING",
+    "parameter2": "APMICEDETECT",
+    "description": "APM De-Icing APM Ice detector",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM_ Degraded Perf",
+    "alphaCallUp": "APMDP",
+    "parameter1": "APM_DP",
+    "parameter2": "-",
+    "description": "APM_ Degraded Perf",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM FAULT discrete coming from FDAU bite (BITE2)",
+    "alphaCallUp": "APMFA",
+    "parameter1": "APM_FAULT",
+    "parameter2": "-",
+    "description": "APM FAULT discrete coming from FDAU bite (BITE2)",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM Fuel Flow 1+2",
+    "alphaCallUp": "APMFF",
+    "parameter1": "APMFF",
+    "parameter2": "-",
+    "description": "APM Fuel Flow 1+2",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM Flaps",
+    "alphaCallUp": "APMFG",
+    "parameter1": "APMFLAPS",
+    "parameter2": "-",
+    "description": "APM Flaps",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "APM FAULT",
+    "alphaCallUp": "APMFT",
+    "parameter1": "APM_FAULT_CAC",
+    "parameter2": "-",
+    "description": "APM FAULT",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM IAS",
+    "alphaCallUp": "APMIA",
+    "parameter1": "APMIAS",
+    "parameter2": "-",
+    "description": "APM IAS",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "Increase Speed",
+    "alphaCallUp": "APMIS",
+    "parameter1": "APM_IS",
+    "parameter2": "-",
+    "description": "Increase Speed",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM JX",
+    "alphaCallUp": "APMJX",
+    "parameter1": "APMJX",
+    "parameter2": "-",
+    "description": "APM JX",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (BITE)",
+    "nomFdr": "Maintenance word MPC (APM)",
+    "alphaCallUp": "APMMW",
+    "parameter1": "MWMPC_MSB",
+    "parameter2": "MWMPC_LSB",
+    "description": "Maintenance word MPC (APM)",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM NP1/NP2",
+    "alphaCallUp": "APMNP",
+    "parameter1": "APMNP1",
+    "parameter2": "APMNP2",
+    "description": "APM NP1/NP2",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "APM ON/OFF",
+    "alphaCallUp": "APMON",
+    "parameter1": "APM_APM_ON",
+    "parameter2": "-",
+    "description": "APM ON/OFF",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM SAT",
+    "alphaCallUp": "APMSA",
+    "parameter1": "APMSAT",
+    "parameter2": "-",
+    "description": "APM SAT",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APMIASth APM MSIS",
+    "alphaCallUp": "APMSP",
+    "parameter1": "APMIASTH",
+    "parameter2": "APMMSIS",
+    "description": "APMIASth APM MSIS",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM TAS APM Traction",
+    "alphaCallUp": "APMTA",
+    "parameter1": "APMTAS",
+    "parameter2": "APMTRACTION",
+    "description": "APM TAS APM Traction",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "APM Test enable discrete",
+    "alphaCallUp": "APMTE",
+    "parameter1": "APM_TEST_EN",
+    "parameter2": "-",
+    "description": "APM Test enable discrete",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM TQ1/TQ2",
+    "alphaCallUp": "APMTQ",
+    "parameter1": "APMTQ1",
+    "parameter2": "APMTQ2",
+    "description": "APM TQ1/TQ2",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM version",
+    "alphaCallUp": "APMV",
+    "parameter1": "APMVERSION",
+    "parameter2": "-",
+    "description": "APM version",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM TOW APM Weight",
+    "alphaCallUp": "APMW",
+    "parameter1": "APMTOW",
+    "parameter2": "APMWEIGHT",
+    "description": "APM TOW APM Weight",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "APM altitude pressure",
+    "alphaCallUp": "APMZP",
+    "parameter1": "APMZP",
+    "parameter2": "-",
+    "description": "APM altitude pressure",
+    "ata": "30"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "4096 Ident Code",
+    "alphaCallUp": "ATCID",
+    "parameter1": "ATCID",
+    "parameter2": "-",
+    "description": "4096 Ident Code",
+    "ata": "31"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "ATC_Mode_S_Input_Bus_1",
+    "alphaCallUp": "ATCS1",
+    "parameter1": "ATCS1",
+    "parameter2": "-",
+    "description": "ATC_Mode_S_Input_Bus_1",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "ATC_Mode_S_Input_Bus_2",
+    "alphaCallUp": "ATCS2",
+    "parameter1": "ATCS2",
+    "parameter2": "-",
+    "description": "ATC_Mode_S_Input_Bus_2",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Attitude_Input_Bus",
+    "alphaCallUp": "ATTIN",
+    "parameter1": "ATTIN",
+    "parameter2": "-",
+    "description": "Attitude_Input_Bus",
+    "ata": "34"
+  },
+  {
+    "source": "PEC",
+    "nomFdr": "Beta",
+    "alphaCallUp": "BETA",
+    "parameter1": "BETA1",
+    "parameter2": "BETA2",
+    "description": "Beta",
+    "ata": "61"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "Maintenance code EEC1 Maintenance code EEC2",
+    "alphaCallUp": "BICOE",
+    "parameter1": "EEC1_CODE",
+    "parameter2": "EEC2_CODE",
+    "description": "Maintenance code EEC1 Maintenance code EEC2",
+    "ata": "45"
+  },
+  {
+    "source": "PEC",
+    "nomFdr": "Maintenance code PEC1 Maintenance code PEC2",
+    "alphaCallUp": "BICOP",
+    "parameter1": "PEC1_CODE",
+    "parameter2": "PEC2_CODE",
+    "description": "Maintenance code PEC1 Maintenance code PEC2",
+    "ata": "45"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "TRIM code EEC1 TRIM code EEC2",
+    "alphaCallUp": "BITRE",
+    "parameter1": "EEC1_TRIM",
+    "parameter2": "EEC2_TRIM",
+    "description": "TRIM code EEC1 TRIM code EEC2",
+    "ata": "70"
+  },
+  {
+    "source": "PEC",
+    "nomFdr": "TRIM code PEC1 TRIM code PEC2",
+    "alphaCallUp": "BITRP",
+    "parameter1": "PECEEC1_TRIM",
+    "parameter2": "PECEEC2_TRIM",
+    "description": "TRIM code PEC1 TRIM code PEC2",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Brake Pressure 1",
+    "alphaCallUp": "BKPR1",
+    "parameter1": "BKPR1",
+    "parameter2": "-",
+    "description": "Brake Pressure 1",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Brake Pressure 2",
+    "alphaCallUp": "BKPR2",
+    "parameter1": "BKPR2",
+    "parameter2": "-",
+    "description": "Brake Pressure 2",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Brake Pressure 3",
+    "alphaCallUp": "BKPR3",
+    "parameter1": "BKPR3",
+    "parameter2": "-",
+    "description": "Brake Pressure 3",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Brake Pressure 4",
+    "alphaCallUp": "BKPR4",
+    "parameter1": "BKPR4",
+    "parameter2": "-",
+    "description": "Brake Pressure 4",
+    "ata": "32"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Eng Bleed Valve Position LH",
+    "alphaCallUp": "BLVLL",
+    "parameter1": "BL_VALVE_L",
+    "parameter2": "-",
+    "description": "Eng Bleed Valve Position LH",
+    "ata": "36"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Eng Bleed Valve Position RH",
+    "alphaCallUp": "BLVLR",
+    "parameter1": "BL_VALVE_R",
+    "parameter2": "-",
+    "description": "Eng Bleed Valve Position RH",
+    "ata": "36"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Boost PW127M",
+    "alphaCallUp": "BOOST",
+    "parameter1": "BOOST_PW127M",
+    "parameter2": "-",
+    "description": "Boost PW127M",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (VOR)",
+    "nomFdr": "VOR_bearing",
+    "alphaCallUp": "BRG",
+    "parameter1": "BRG1",
+    "parameter2": "BRG2",
+    "description": "VOR_bearing",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "BITE_Test_Inhibit",
+    "alphaCallUp": "BTINH",
+    "parameter1": "BTINH",
+    "parameter2": "-",
+    "description": "BITE_Test_Inhibit",
+    "ata": "34"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 1 P/N part 1&2",
+    "alphaCallUp": "C11PN",
+    "parameter1": "ENG1_C1_PN1",
+    "parameter2": "ENG1_C1_PN2",
+    "description": "EEC Engine left LCF Componant 1 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 1 S/N part 1&2",
+    "alphaCallUp": "C11SN",
+    "parameter1": "ENG1_C1_SN1",
+    "parameter2": "ENG1_C1_SN2",
+    "description": "EEC Engine left LCF Componant 1 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 1 Total Cycles & Remaining Life",
+    "alphaCallUp": "C11TC",
+    "parameter1": "ENG1_C1_TCYC",
+    "parameter2": "ENG1_C1_RL",
+    "description": "EEC Engine left LCF Componant 1 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 2 P/N part 1&2",
+    "alphaCallUp": "C12PN",
+    "parameter1": "ENG1_C2_PN1",
+    "parameter2": "ENG1_C2_PN2",
+    "description": "EEC Engine left LCF Componant 2 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 2 S/N part 1&2",
+    "alphaCallUp": "C12SN",
+    "parameter1": "ENG1_C2_SN1",
+    "parameter2": "ENG1_C2_SN2",
+    "description": "EEC Engine left LCF Componant 2 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 2 Total Cycles & Remaining Life",
+    "alphaCallUp": "C12TC",
+    "parameter1": "ENG1_C2_TCYC",
+    "parameter2": "ENG1_C2_RL",
+    "description": "EEC Engine left LCF Componant 2 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 3 P/N part 1&2",
+    "alphaCallUp": "C13PN",
+    "parameter1": "ENG1_C3_PN1",
+    "parameter2": "ENG1_C3_PN2",
+    "description": "EEC Engine left LCF Componant 3 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 3 S/N part 1&2",
+    "alphaCallUp": "C13SN",
+    "parameter1": "ENG1_C3_SN1",
+    "parameter2": "ENG1_C3_SN2",
+    "description": "EEC Engine left LCF Componant 3 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 3 Total Cycles & Remaining Life",
+    "alphaCallUp": "C13TC",
+    "parameter1": "ENG1_C3_TCYC",
+    "parameter2": "ENG1_C3_RL",
+    "description": "EEC Engine left LCF Componant 3 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 4 P/N part 1&2",
+    "alphaCallUp": "C14PN",
+    "parameter1": "ENG1_C4_PN1",
+    "parameter2": "ENG1_C4_PN2",
+    "description": "EEC Engine left LCF Componant 4 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 4 S/N part 1&2",
+    "alphaCallUp": "C14SN",
+    "parameter1": "ENG1_C4_SN1",
+    "parameter2": "ENG1_C4_SN2",
+    "description": "EEC Engine left LCF Componant 4 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 4 Total Cycles & Remaining Life",
+    "alphaCallUp": "C14TC",
+    "parameter1": "ENG1_C4_TCYC",
+    "parameter2": "ENG1_C4_RL",
+    "description": "EEC Engine left LCF Componant 4 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 5 P/N part 1&2",
+    "alphaCallUp": "C15PN",
+    "parameter1": "ENG1_C5_PN1",
+    "parameter2": "ENG1_C5_PN2",
+    "description": "EEC Engine left LCF Componant 5 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 5 S/N part 1&2",
+    "alphaCallUp": "C15SN",
+    "parameter1": "ENG1_C5_SN1",
+    "parameter2": "ENG1_C5_SN2",
+    "description": "EEC Engine left LCF Componant 5 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 5 Total Cycles & Remaining Life",
+    "alphaCallUp": "C15TC",
+    "parameter1": "ENG1_C5_TCYC",
+    "parameter2": "ENG1_C5_RL",
+    "description": "EEC Engine left LCF Componant 5 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 6 P/N part 1&2",
+    "alphaCallUp": "C16PN",
+    "parameter1": "ENG1_C6_PN1",
+    "parameter2": "ENG1_C6_PN2",
+    "description": "EEC Engine left LCF Componant 6 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 6 S/N part 1&2",
+    "alphaCallUp": "C16SN",
+    "parameter1": "ENG1_C6_SN1",
+    "parameter2": "ENG1_C6_SN2",
+    "description": "EEC Engine left LCF Componant 6 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 6 Total Cycles & Remaining Life",
+    "alphaCallUp": "C16TC",
+    "parameter1": "ENG1_C6_TCYC",
+    "parameter2": "ENG1_C6_RL",
+    "description": "EEC Engine left LCF Componant 6 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 7 P/N part 1&2",
+    "alphaCallUp": "C17PN",
+    "parameter1": "ENG1_C7_PN1",
+    "parameter2": "ENG1_C7_PN2",
+    "description": "EEC Engine left LCF Componant 7 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 7 S/N part 1&2",
+    "alphaCallUp": "C17SN",
+    "parameter1": "ENG1_C7_SN1",
+    "parameter2": "ENG1_C7_SN2",
+    "description": "EEC Engine left LCF Componant 7 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 7 Total Cycles & Remaining Life",
+    "alphaCallUp": "C17TC",
+    "parameter1": "ENG1_C7_TCYC",
+    "parameter2": "ENG1_C7_RL",
+    "description": "EEC Engine left LCF Componant 7 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 8 P/N part 1&2",
+    "alphaCallUp": "C18PN",
+    "parameter1": "ENG1_C8_PN1",
+    "parameter2": "ENG1_C8_PN2",
+    "description": "EEC Engine left LCF Componant 8 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 8 S/N part 1&2",
+    "alphaCallUp": "C18SN",
+    "parameter1": "ENG1_C8_SN1",
+    "parameter2": "ENG1_C8_SN2",
+    "description": "EEC Engine left LCF Componant 8 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 8 Total Cycles & Remaining Life",
+    "alphaCallUp": "C18TC",
+    "parameter1": "ENG1_C8_TCYC",
+    "parameter2": "ENG1_C8_RL",
+    "description": "EEC Engine left LCF Componant 8 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 9 P/N part 1&2",
+    "alphaCallUp": "C19PN",
+    "parameter1": "ENG1_C9_PN1",
+    "parameter2": "ENG1_C9_PN2",
+    "description": "EEC Engine left LCF Componant 9 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 9 S/N part 1&2",
+    "alphaCallUp": "C19SN",
+    "parameter1": "ENG1_C9_SN1",
+    "parameter2": "ENG1_C9_SN2",
+    "description": "EEC Engine left LCF Componant 9 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left LCF Componant 9 Total Cycles & Remaining Life",
+    "alphaCallUp": "C19TC",
+    "parameter1": "ENG1_C9_TCYC",
+    "parameter2": "ENG1_C9_RL",
+    "description": "EEC Engine left LCF Componant 9 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 1 P/N part 1&2",
+    "alphaCallUp": "C21PN",
+    "parameter1": "ENG2_C1_PN1",
+    "parameter2": "ENG2_C1_PN2",
+    "description": "EEC Engine right LCF Componant 1 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 1 S/N part 1&2",
+    "alphaCallUp": "C21SN",
+    "parameter1": "ENG2_C1_SN1",
+    "parameter2": "ENG2_C1_SN2",
+    "description": "EEC Engine right LCF Componant 1 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 1 Total Cycles & Remaining Life",
+    "alphaCallUp": "C21TC",
+    "parameter1": "ENG2_C1_TCYC",
+    "parameter2": "ENG2_C1_RL",
+    "description": "EEC Engine right LCF Componant 1 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 2 P/N part 1&2",
+    "alphaCallUp": "C22PN",
+    "parameter1": "ENG2_C2_PN1",
+    "parameter2": "ENG2_C2_PN2",
+    "description": "EEC Engine right LCF Componant 2 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 2 S/N part 1&2",
+    "alphaCallUp": "C22SN",
+    "parameter1": "ENG2_C2_SN1",
+    "parameter2": "ENG2_C2_SN2",
+    "description": "EEC Engine right LCF Componant 2 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 2 Total Cycles & Remaining Life",
+    "alphaCallUp": "C22TC",
+    "parameter1": "ENG2_C2_TCYC",
+    "parameter2": "ENG2_C2_RL",
+    "description": "EEC Engine right LCF Componant 2 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 3 P/N part 1&2",
+    "alphaCallUp": "C23PN",
+    "parameter1": "ENG2_C3_PN1",
+    "parameter2": "ENG2_C3_PN2",
+    "description": "EEC Engine right LCF Componant 3 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 3 S/N part 1&2",
+    "alphaCallUp": "C23SN",
+    "parameter1": "ENG2_C3_SN1",
+    "parameter2": "ENG2_C3_SN2",
+    "description": "EEC Engine right LCF Componant 3 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 3 Total Cycles & Remaining Life",
+    "alphaCallUp": "C23TC",
+    "parameter1": "ENG2_C3_TCYC",
+    "parameter2": "ENG2_C3_RL",
+    "description": "EEC Engine right LCF Componant 3 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 4 P/N part 1&2",
+    "alphaCallUp": "C24PN",
+    "parameter1": "ENG2_C4_PN1",
+    "parameter2": "ENG2_C4_PN2",
+    "description": "EEC Engine right LCF Componant 4 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 4 S/N part 1&2",
+    "alphaCallUp": "C24SN",
+    "parameter1": "ENG2_C4_SN1",
+    "parameter2": "ENG2_C4_SN2",
+    "description": "EEC Engine right LCF Componant 4 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 4 Total Cycles & Remaining Life",
+    "alphaCallUp": "C24TC",
+    "parameter1": "ENG2_C4_TCYC",
+    "parameter2": "ENG2_C4_RL",
+    "description": "EEC Engine right LCF Componant 4 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 5 P/N part 1&2",
+    "alphaCallUp": "C25PN",
+    "parameter1": "ENG2_C5_PN1",
+    "parameter2": "ENG2_C5_PN2",
+    "description": "EEC Engine right LCF Componant 5 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 5 S/N part 1&2",
+    "alphaCallUp": "C25SN",
+    "parameter1": "ENG2_C5_SN1",
+    "parameter2": "ENG2_C5_SN2",
+    "description": "EEC Engine right LCF Componant 5 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 5 Total Cycles & Remaining Life",
+    "alphaCallUp": "C25TC",
+    "parameter1": "ENG2_C5_TCYC",
+    "parameter2": "ENG2_C5_RL",
+    "description": "EEC Engine right LCF Componant 5 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 6 P/N part 1&2",
+    "alphaCallUp": "C26PN",
+    "parameter1": "ENG2_C6_PN1",
+    "parameter2": "ENG2_C6_PN2",
+    "description": "EEC Engine right LCF Componant 6 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 6 S/N part 1&2",
+    "alphaCallUp": "C26SN",
+    "parameter1": "ENG2_C6_SN1",
+    "parameter2": "ENG2_C6_SN2",
+    "description": "EEC Engine right LCF Componant 6 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 6 Total Cycles & Remaining Life",
+    "alphaCallUp": "C26TC",
+    "parameter1": "ENG2_C6_TCYC",
+    "parameter2": "ENG2_C6_RL",
+    "description": "EEC Engine right LCF Componant 6 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 7 P/N part 1&2",
+    "alphaCallUp": "C27PN",
+    "parameter1": "ENG2_C7_PN1",
+    "parameter2": "ENG2_C7_PN2",
+    "description": "EEC Engine right LCF Componant 7 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 7 S/N part 1&2",
+    "alphaCallUp": "C27SN",
+    "parameter1": "ENG2_C7_SN1",
+    "parameter2": "ENG2_C7_SN2",
+    "description": "EEC Engine right LCF Componant 7 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 7 Total Cycles & Remaining Life",
+    "alphaCallUp": "C27TC",
+    "parameter1": "ENG2_C7_TCYC",
+    "parameter2": "ENG2_C7_RL",
+    "description": "EEC Engine right LCF Componant 7 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 8 P/N part 1&2",
+    "alphaCallUp": "C28PN",
+    "parameter1": "ENG2_C8_PN1",
+    "parameter2": "ENG2_C8_PN2",
+    "description": "EEC Engine right LCF Componant 8 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 8 S/N part 1&2",
+    "alphaCallUp": "C28SN",
+    "parameter1": "ENG2_C8_SN1",
+    "parameter2": "ENG2_C8_SN2",
+    "description": "EEC Engine right LCF Componant 8 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 8 Total Cycles & Remaining Life",
+    "alphaCallUp": "C28TC",
+    "parameter1": "ENG2_C8_TCYC",
+    "parameter2": "ENG2_C8_RL",
+    "description": "EEC Engine right LCF Componant 8 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 9 P/N part 1&2",
+    "alphaCallUp": "C29PN",
+    "parameter1": "ENG2_C9_PN1",
+    "parameter2": "ENG2_C9_PN2",
+    "description": "EEC Engine right LCF Componant 9 P/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 9 S/N part 1&2",
+    "alphaCallUp": "C29SN",
+    "parameter1": "ENG2_C9_SN1",
+    "parameter2": "ENG2_C9_SN2",
+    "description": "EEC Engine right LCF Componant 9 S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right LCF Componant 9 Total Cycles & Remaining Life",
+    "alphaCallUp": "C29TC",
+    "parameter1": "ENG2_C9_TCYC",
+    "parameter2": "ENG2_C9_RL",
+    "description": "EEC Engine right LCF Componant 9 Total Cycles & Remaining Life",
+    "ata": "70"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "ADC selection Captain",
+    "alphaCallUp": "CADC",
+    "parameter1": "CADC1",
+    "parameter2": "CADC2",
+    "description": "ADC selection Captain",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "AHRS selection Captain",
+    "alphaCallUp": "CAHR",
+    "parameter1": "CAHR1",
+    "parameter2": "CAHR2",
+    "description": "AHRS selection Captain",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "COMBINED_CONTROL",
+    "alphaCallUp": "CCTL",
+    "parameter1": "CCTL",
+    "parameter2": "-",
+    "description": "COMBINED_CONTROL",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Current detector Left",
+    "alphaCallUp": "CDL",
+    "parameter1": "CD_L",
+    "parameter2": "-",
+    "description": "Current detector Left",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Current detector Right",
+    "alphaCallUp": "CDR",
+    "parameter1": "CD_R",
+    "parameter2": "-",
+    "description": "Current detector Right",
+    "ata": "24"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "CFDIU_Input_Bus",
+    "alphaCallUp": "CFDIU",
+    "parameter1": "CFDIU",
+    "parameter2": "-",
+    "description": "CFDIU_Input_Bus",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "CLA Fuel Shut Off",
+    "alphaCallUp": "CLASO",
+    "parameter1": "CLA1_FUELOFF",
+    "parameter2": "CLA2_FUELOFF",
+    "description": "CLA Fuel Shut Off",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "CAPT LH Pedal Brake Application",
+    "alphaCallUp": "CLBK",
+    "parameter1": "CP_L_BK",
+    "parameter2": "-",
+    "description": "CAPT LH Pedal Brake Application",
+    "ata": "32"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "TCAS Fault Summary Word",
+    "alphaCallUp": "CMDWA",
+    "parameter1": "CMDWA",
+    "parameter2": "-",
+    "description": "TCAS Fault Summary Word",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Effort Pitch Axis (Capt Down)",
+    "alphaCallUp": "CNDN",
+    "parameter1": "EF_CAP_N_DO",
+    "parameter2": "-",
+    "description": "Effort Pitch Axis (Capt Down)",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Effort Pitch Axis (Capt Up)",
+    "alphaCallUp": "CNUP",
+    "parameter1": "EF_CAP_N_UP",
+    "parameter2": "-",
+    "description": "Effort Pitch Axis (Capt Up)",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (FTU)",
+    "nomFdr": "Pitch Captain Axis Effort",
+    "alphaCallUp": "CPEF",
+    "parameter1": "CPEF",
+    "parameter2": "-",
+    "description": "Pitch Captain Axis Effort",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Captain Probes De-Ice Selection",
+    "alphaCallUp": "CPRB",
+    "parameter1": "CP_PRB_DEICE",
+    "parameter2": "-",
+    "description": "Captain Probes De-Ice Selection",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Down Command Captain",
+    "alphaCallUp": "CPTD",
+    "parameter1": "CP_TRIM_DOWN",
+    "parameter2": "-",
+    "description": "Pitch Trim Down Command Captain",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Up Command Captain",
+    "alphaCallUp": "CPTU",
+    "parameter1": "CP_TRIM_UP",
+    "parameter2": "-",
+    "description": "Pitch Trim Up Command Captain",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "CAPT RH Pedal Brake Application",
+    "alphaCallUp": "CRBK",
+    "parameter1": "CP_R_BK",
+    "parameter2": "-",
+    "description": "CAPT RH Pedal Brake Application",
+    "ata": "32"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Drift angle",
+    "alphaCallUp": "DA",
+    "parameter1": "DRIFT_ANGLE1",
+    "parameter2": "DRIFT_ANGLE2",
+    "description": "Drift angle",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (Date)",
+    "nomFdr": "Date (GPS/CLOCK/DMU/RTC)",
+    "alphaCallUp": "DATE",
+    "parameter1": "FDAU_DATE",
+    "parameter2": "-",
+    "description": "Date (GPS/CLOCK/DMU/RTC)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "DC 1 BUS STATUS",
+    "alphaCallUp": "DC1BS",
+    "parameter1": "DC_BUS1",
+    "parameter2": "-",
+    "description": "DC 1 BUS STATUS",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "DC 2 BUS STATUS",
+    "alphaCallUp": "DC2BS",
+    "parameter1": "DC_BUS2",
+    "parameter2": "-",
+    "description": "DC 2 BUS STATUS",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "DC Bus 1",
+    "alphaCallUp": "DCB1",
+    "parameter1": "DC_B1",
+    "parameter2": "-",
+    "description": "DC Bus 1",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "DC Bus 2",
+    "alphaCallUp": "DCB2",
+    "parameter1": "DC_B2",
+    "parameter2": "-",
+    "description": "DC Bus 2",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "DC Emergency Bus",
+    "alphaCallUp": "DCEMR",
+    "parameter1": "DCEMR",
+    "parameter2": "-",
+    "description": "DC Emergency Bus",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "DC Essential Bus 1",
+    "alphaCallUp": "DCES1",
+    "parameter1": "DCES1",
+    "parameter2": "-",
+    "description": "DC Essential Bus 1",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "DC Essential Bus 2",
+    "alphaCallUp": "DCES2",
+    "parameter1": "DCES2",
+    "parameter2": "-",
+    "description": "DC Essential Bus 2",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "DC Generatrice 1 Fault",
+    "alphaCallUp": "DCG1",
+    "parameter1": "DC_GEN1",
+    "parameter2": "-",
+    "description": "DC Generatrice 1 Fault",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "DC Generatrice 2 Fault",
+    "alphaCallUp": "DCG2",
+    "parameter1": "DC_GEN2",
+    "parameter2": "-",
+    "description": "DC Generatrice 2 Fault",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "DC Generatrice Utilities 1&2",
+    "alphaCallUp": "DCGUT",
+    "parameter1": "DC_GENUT",
+    "parameter2": "-",
+    "description": "DC Generatrice Utilities 1&2",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "DC STBY Bus OFF",
+    "alphaCallUp": "DCSTY",
+    "parameter1": "DC_STANDBY",
+    "parameter2": "-",
+    "description": "DC STBY Bus OFF",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "De-Icing Engine 1 & 2 Boots Fault",
+    "alphaCallUp": "DIENG",
+    "parameter1": "DEICE_ENG1",
+    "parameter2": "DEICE_ENG2",
+    "description": "De-Icing Engine 1 & 2 Boots Fault",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Horns Rudder & LH Elevator De-Ice",
+    "alphaCallUp": "DILEL",
+    "parameter1": "DEICE_ELV_L",
+    "parameter2": "-",
+    "description": "Horns Rudder & LH Elevator De-Ice",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "LH Windshield De-Ice",
+    "alphaCallUp": "DILWI",
+    "parameter1": "WIND_DEICE_L",
+    "parameter2": "-",
+    "description": "LH Windshield De-Ice",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "De-Ice Propeller Fault 1 & 2",
+    "alphaCallUp": "DIPRP",
+    "parameter1": "DEICE_PROP1",
+    "parameter2": "DEICE_PROP2",
+    "description": "De-Ice Propeller Fault 1 & 2",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Horns Aileron & RH Elevator De-Ice",
+    "alphaCallUp": "DIREL",
+    "parameter1": "DEICE_ELV_R",
+    "parameter2": "-",
+    "description": "Horns Aileron & RH Elevator De-Ice",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "RH Windshield De-Ice",
+    "alphaCallUp": "DIRWI",
+    "parameter1": "WIND_DEICE_R",
+    "parameter2": "-",
+    "description": "RH Windshield De-Ice",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (DME)",
+    "nomFdr": "DME Distance",
+    "alphaCallUp": "DMED",
+    "parameter1": "L_DME_DIS1",
+    "parameter2": "L_DME_DIS2",
+    "description": "DME Distance",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "DOWN_ADVISORY",
+    "alphaCallUp": "DNAD",
+    "parameter1": "DNAD",
+    "parameter2": "-",
+    "description": "DOWN_ADVISORY",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_1",
+    "alphaCallUp": "DRW1",
+    "parameter1": "DRW1L",
+    "parameter2": "DRW1R",
+    "description": "Detection_Red_Warning_1",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_10",
+    "alphaCallUp": "DRW10",
+    "parameter1": "DRW10L",
+    "parameter2": "DRW10R",
+    "description": "Detection_Red_Warning_10",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_11",
+    "alphaCallUp": "DRW11",
+    "parameter1": "DRW11L",
+    "parameter2": "DRW11R",
+    "description": "Detection_Red_Warning_11",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_12",
+    "alphaCallUp": "DRW12",
+    "parameter1": "DRW12L",
+    "parameter2": "DRW12R",
+    "description": "Detection_Red_Warning_12",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_13",
+    "alphaCallUp": "DRW13",
+    "parameter1": "DRW13L",
+    "parameter2": "DRW13R",
+    "description": "Detection_Red_Warning_13",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_14",
+    "alphaCallUp": "DRW14",
+    "parameter1": "DRW14L",
+    "parameter2": "DRW14R",
+    "description": "Detection_Red_Warning_14",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_15",
+    "alphaCallUp": "DRW15",
+    "parameter1": "DRW15L",
+    "parameter2": "DRW15R",
+    "description": "Detection_Red_Warning_15",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_16",
+    "alphaCallUp": "DRW16",
+    "parameter1": "DRW16L",
+    "parameter2": "DRW16R",
+    "description": "Detection_Red_Warning_16",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_17",
+    "alphaCallUp": "DRW17",
+    "parameter1": "DRW17L",
+    "parameter2": "DRW17R",
+    "description": "Detection_Red_Warning_17",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_18",
+    "alphaCallUp": "DRW18",
+    "parameter1": "DRW18L",
+    "parameter2": "DRW18R",
+    "description": "Detection_Red_Warning_18",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_19",
+    "alphaCallUp": "DRW19",
+    "parameter1": "DRW19L",
+    "parameter2": "DRW19R",
+    "description": "Detection_Red_Warning_19",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_2",
+    "alphaCallUp": "DRW2",
+    "parameter1": "DRW2L",
+    "parameter2": "DRW2R",
+    "description": "Detection_Red_Warning_2",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_20",
+    "alphaCallUp": "DRW20",
+    "parameter1": "DRW20L",
+    "parameter2": "DRW20R",
+    "description": "Detection_Red_Warning_20",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_21",
+    "alphaCallUp": "DRW21",
+    "parameter1": "DRW21L",
+    "parameter2": "DRW21R",
+    "description": "Detection_Red_Warning_21",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_22",
+    "alphaCallUp": "DRW22",
+    "parameter1": "DRW22L",
+    "parameter2": "DRW22R",
+    "description": "Detection_Red_Warning_22",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_23",
+    "alphaCallUp": "DRW23",
+    "parameter1": "DRW23L",
+    "parameter2": "DRW23R",
+    "description": "Detection_Red_Warning_23",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_24",
+    "alphaCallUp": "DRW24",
+    "parameter1": "DRW24L",
+    "parameter2": "DRW24R",
+    "description": "Detection_Red_Warning_24",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_25",
+    "alphaCallUp": "DRW25",
+    "parameter1": "DRW25L",
+    "parameter2": "DRW25R",
+    "description": "Detection_Red_Warning_25",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_26",
+    "alphaCallUp": "DRW26",
+    "parameter1": "DRW26L",
+    "parameter2": "DRW26R",
+    "description": "Detection_Red_Warning_26",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_27",
+    "alphaCallUp": "DRW27",
+    "parameter1": "DRW27L",
+    "parameter2": "DRW27R",
+    "description": "Detection_Red_Warning_27",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_28",
+    "alphaCallUp": "DRW28",
+    "parameter1": "DRW28L",
+    "parameter2": "DRW28R",
+    "description": "Detection_Red_Warning_28",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_29",
+    "alphaCallUp": "DRW29",
+    "parameter1": "DRW29L",
+    "parameter2": "DRW29R",
+    "description": "Detection_Red_Warning_29",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_3",
+    "alphaCallUp": "DRW3",
+    "parameter1": "DRW3L",
+    "parameter2": "DRW3R",
+    "description": "Detection_Red_Warning_3",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_30",
+    "alphaCallUp": "DRW30",
+    "parameter1": "DRW30L",
+    "parameter2": "DRW30R",
+    "description": "Detection_Red_Warning_30",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_31",
+    "alphaCallUp": "DRW31",
+    "parameter1": "DRW31L",
+    "parameter2": "DRW31R",
+    "description": "Detection_Red_Warning_31",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_4",
+    "alphaCallUp": "DRW4",
+    "parameter1": "DRW4L",
+    "parameter2": "DRW4R",
+    "description": "Detection_Red_Warning_4",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_5",
+    "alphaCallUp": "DRW5",
+    "parameter1": "DRW5L",
+    "parameter2": "DRW5R",
+    "description": "Detection_Red_Warning_5",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_6",
+    "alphaCallUp": "DRW6",
+    "parameter1": "DRW6L",
+    "parameter2": "DRW6R",
+    "description": "Detection_Red_Warning_6",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_7",
+    "alphaCallUp": "DRW7",
+    "parameter1": "DRW7L",
+    "parameter2": "DRW7R",
+    "description": "Detection_Red_Warning_7",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_8",
+    "alphaCallUp": "DRW8",
+    "parameter1": "DRW8L",
+    "parameter2": "DRW8R",
+    "description": "Detection_Red_Warning_8",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Detection_Red_Warning_9",
+    "alphaCallUp": "DRW9",
+    "parameter1": "DRW9L",
+    "parameter2": "DRW9R",
+    "description": "Detection_Red_Warning_9",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Desired Track",
+    "alphaCallUp": "DTK",
+    "parameter1": "DTK1",
+    "parameter2": "DTK2",
+    "description": "Desired Track",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Distance to Missed App Point",
+    "alphaCallUp": "DTM",
+    "parameter1": "DTM1",
+    "parameter2": "DTM2",
+    "description": "Distance to Missed App Point",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (DU)",
+    "nomFdr": "DU1 status",
+    "alphaCallUp": "DU1S",
+    "parameter1": "DU1S",
+    "parameter2": "-",
+    "description": "DU 1 Status",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU)",
+    "nomFdr": "DU2 status",
+    "alphaCallUp": "DU2S",
+    "parameter1": "DU2S",
+    "parameter2": "-",
+    "description": "DU 2 Status",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU)",
+    "nomFdr": "DU3 status",
+    "alphaCallUp": "DU3S",
+    "parameter1": "DU3S",
+    "parameter2": "-",
+    "description": "DU 3 Status",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU)",
+    "nomFdr": "DU4 status",
+    "alphaCallUp": "DU4S",
+    "parameter1": "DU4S",
+    "parameter2": "-",
+    "description": "DU 4 Status",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU)",
+    "nomFdr": "DU5 status",
+    "alphaCallUp": "DU5S",
+    "parameter1": "DU5S",
+    "parameter2": "-",
+    "description": "DU 5 Status",
+    "ata": "31"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left Flight Time as PW127M",
+    "alphaCallUp": "E1MRT",
+    "parameter1": "ENG1_127M_FH",
+    "parameter2": "-",
+    "description": "EEC Engine left Flight Time as PW127M",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left number of flights",
+    "alphaCallUp": "E1NFL",
+    "parameter1": "ENG1_NFLIGHT",
+    "parameter2": "-",
+    "description": "EEC Engine left number of flights",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left number of starts",
+    "alphaCallUp": "E1NST",
+    "parameter1": "ENG1_NSTARTS",
+    "parameter2": "-",
+    "description": "EEC Engine left number of starts",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left Reduction Gear Box S/N part 1&2",
+    "alphaCallUp": "E1RGB",
+    "parameter1": "ENG1_RGB_SN1",
+    "parameter2": "ENG1_RGB_SN2",
+    "description": "EEC Engine left Reduction Gear Box S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left S/N part 1&2",
+    "alphaCallUp": "E1SN",
+    "parameter1": "ENG1_SN1",
+    "parameter2": "ENG1_SN2",
+    "description": "EEC Engine left S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left Turbo Machine S/N part 1&2",
+    "alphaCallUp": "E1TM",
+    "parameter1": "ENG1_TM_SN1",
+    "parameter2": "ENG1_TM_SN2",
+    "description": "EEC Engine left Turbo Machine S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine left Total Flight Time all engine models",
+    "alphaCallUp": "E1TRT",
+    "parameter1": "ENG1_TOT_FH",
+    "parameter2": "-",
+    "description": "EEC Engine left Total Flight Time all engine models",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right Flight Time as PW127M",
+    "alphaCallUp": "E2MRT",
+    "parameter1": "ENG2_127M_FH",
+    "parameter2": "-",
+    "description": "EEC Engine right Flight Time as PW127M",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right number of flights",
+    "alphaCallUp": "E2NFL",
+    "parameter1": "ENG2_NFLIGHT",
+    "parameter2": "-",
+    "description": "EEC Engine right number of flights",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right number of starts",
+    "alphaCallUp": "E2NST",
+    "parameter1": "ENG2_NSTARTS",
+    "parameter2": "-",
+    "description": "EEC Engine right number of starts",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right Reduction Gear Box S/N part 1&2",
+    "alphaCallUp": "E2RGB",
+    "parameter1": "ENG2_RGB_SN1",
+    "parameter2": "ENG2_RGB_SN2",
+    "description": "EEC Engine right Reduction Gear Box S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right S/N part 1&2",
+    "alphaCallUp": "E2SN",
+    "parameter1": "ENG2_SN1",
+    "parameter2": "ENG2_SN2",
+    "description": "EEC Engine right S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right Turbo Machine S/N part 1&2",
+    "alphaCallUp": "E2TM",
+    "parameter1": "ENG2_TM_SN1",
+    "parameter2": "ENG2_TM_SN2",
+    "description": "EEC Engine right Turbo Machine S/N part 1&2",
+    "ata": "70"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "EEC Engine right Total Flight Time all engine models",
+    "alphaCallUp": "E2TRT",
+    "parameter1": "ENG2_TOT_FH",
+    "parameter2": "-",
+    "description": "EEC Engine right Total Flight Time all engine models",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "EEC 1 Fault",
+    "alphaCallUp": "EEC1F",
+    "parameter1": "EEC1_FAULT",
+    "parameter2": "-",
+    "description": "EEC 1 Fault",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "EEC 2 Fault",
+    "alphaCallUp": "EEC2F",
+    "parameter1": "EEC2_FAULT",
+    "parameter2": "-",
+    "description": "EEC 2 Fault",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "ENG mode 1 Left",
+    "alphaCallUp": "ENGM1",
+    "parameter1": "ENG_MOD1_L",
+    "parameter2": "ENG_MOD1_R",
+    "description": "ENG mode 1 Left",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "ENG mode 2 Left",
+    "alphaCallUp": "ENGM2",
+    "parameter1": "ENG_MOD2_L",
+    "parameter2": "ENG_MOD2_R",
+    "description": "ENG mode 2 Left",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Eng Overtemp Left / Right",
+    "alphaCallUp": "ENOVT",
+    "parameter1": "ENG_OVERT_L",
+    "parameter2": "ENG_OVERT_R",
+    "description": "Eng Overtemp Left / Right",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "FMS Estimated Position Error",
+    "alphaCallUp": "EPE",
+    "parameter1": "EPE1",
+    "parameter2": "EPE2",
+    "description": "FMS Estimated Position Error",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Event Marker",
+    "alphaCallUp": "EVMKR",
+    "parameter1": "EVENT",
+    "parameter2": "-",
+    "description": "Event Marker",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "E/W velocity",
+    "alphaCallUp": "EWVEL",
+    "parameter1": "EWVEL1",
+    "parameter2": "EWVEL2",
+    "description": "E/W velocity",
+    "ata": "34"
+  },
+  {
+    "source": "FCU",
+    "nomFdr": "FCU configuration",
+    "alphaCallUp": "FCUC",
+    "parameter1": "FCU_CFG_L",
+    "parameter2": "FCU_CFG_R",
+    "description": "FCU configuration",
+    "ata": "28"
+  },
+  {
+    "source": "DMU (FCU)",
+    "nomFdr": "Fuel Flow (normalized in Kg)",
+    "alphaCallUp": "FF",
+    "parameter1": "FF_L",
+    "parameter2": "FF_R",
+    "description": "Fuel Flow (normalized in Kg)",
+    "ata": "28"
+  },
+  {
+    "source": "FCU",
+    "nomFdr": "Fuel Flow (KPH)",
+    "alphaCallUp": "FFKH",
+    "parameter1": "FF_KG_L",
+    "parameter2": "FF_KG_R",
+    "description": "Fuel Flow (KPH)",
+    "ata": "28"
+  },
+  {
+    "source": "FCU",
+    "nomFdr": "Fuel Flow (PPH)",
+    "alphaCallUp": "FFPH",
+    "parameter1": "FF_LBS_L",
+    "parameter2": "FF_LBS_R",
+    "description": "Fuel Flow (PPH)",
+    "ata": "28"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Flight count (computed parameter)",
+    "alphaCallUp": "FLCNT",
+    "parameter1": "FLCNT",
+    "parameter2": "-",
+    "description": "Flight count (computed parameter)",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Flap Command 0°",
+    "alphaCallUp": "FLP0",
+    "parameter1": "FLAP_0",
+    "parameter2": "-",
+    "description": "Flap Command 0°",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Flap Command 15°",
+    "alphaCallUp": "FLP15",
+    "parameter1": "FLAP_15",
+    "parameter2": "-",
+    "description": "Flap Command 15°",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Flap Command 25°/28°",
+    "alphaCallUp": "FLP28",
+    "parameter1": "FLAP_28",
+    "parameter2": "-",
+    "description": "Flap Command 25°/28°",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Flap Command 33°",
+    "alphaCallUp": "FLP33",
+    "parameter1": "FLAP_33",
+    "parameter2": "-",
+    "description": "Flap Command 33°",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Trailing Edge Flap Assym",
+    "alphaCallUp": "FLPAS",
+    "parameter1": "FLAP_ASSY",
+    "parameter2": "-",
+    "description": "Trailing Edge Flap Assym",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Computed Flight Number",
+    "alphaCallUp": "FLT",
+    "parameter1": "FLINUM",
+    "parameter2": "-",
+    "description": "Computed Flight Number",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Flight Number (characters 1 & 2)",
+    "alphaCallUp": "FLT1",
+    "parameter1": "FLINUM1",
+    "parameter2": "FLINUM2",
+    "description": "Flight Number (characters 1 & 2)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Flight Number (characters 3 & 4)",
+    "alphaCallUp": "FLT2",
+    "parameter1": "FLINUM3",
+    "parameter2": "FLINUM4",
+    "description": "Flight Number (characters 3 & 4)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Flight Number (characters 5 & 6)",
+    "alphaCallUp": "FLT3",
+    "parameter1": "FLINUM5",
+    "parameter2": "FLINUM6",
+    "description": "Flight Number (characters 5 & 6)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Flight Number (characters 7 & 8)",
+    "alphaCallUp": "FLT4",
+    "parameter1": "FLINUM7",
+    "parameter2": "FLINUM8",
+    "description": "Flight Number (characters 7 & 8)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DU/FMS)",
+    "nomFdr": "Flight Number (characters 9 & 10)",
+    "alphaCallUp": "FLT5",
+    "parameter1": "FLINUM9",
+    "parameter2": "FLINUM10",
+    "description": "Flight Number (characters 9 & 10)",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Flight mode (computed parameter)",
+    "alphaCallUp": "FM",
+    "parameter1": "FLIMOD",
+    "parameter2": "-",
+    "description": "Flight mode (computed parameter)",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "ADC selection F/O",
+    "alphaCallUp": "FOADC",
+    "parameter1": "FOADC1",
+    "parameter2": "FOADC2",
+    "description": "ADC selection F/O",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "AHRS selection F/O",
+    "alphaCallUp": "FOAHR",
+    "parameter1": "FOAHRS1",
+    "parameter2": "FOAHRS2",
+    "description": "AHRS selection F/O",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "F/O LH Pedal Brake Application",
+    "alphaCallUp": "FOLBK",
+    "parameter1": "PBK_FO_L",
+    "parameter2": "-",
+    "description": "F/O LH Pedal Brake Application",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Effort Pitch Axis (F/O Down)",
+    "alphaCallUp": "FONDN",
+    "parameter1": "EF_FO_N_DO",
+    "parameter2": "-",
+    "description": "Effort Pitch Axis (F/O Down)",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Effort Pitch Axis (F/O Up)",
+    "alphaCallUp": "FONUP",
+    "parameter1": "EF_FO_N_UP",
+    "parameter2": "-",
+    "description": "Effort Pitch Axis (F/O Up)",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (FTU)",
+    "nomFdr": "Pitch F/O Axis Effort",
+    "alphaCallUp": "FOPEF",
+    "parameter1": "FOPEF",
+    "parameter2": "-",
+    "description": "Pitch F/O Axis Effort",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "F/O Probes De-Ice Selection",
+    "alphaCallUp": "FOPRB",
+    "parameter1": "FO_DEICE_SEL",
+    "parameter2": "-",
+    "description": "F/O Probes De-Ice Selection",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Down Command F/O",
+    "alphaCallUp": "FOPTD",
+    "parameter1": "FO_TRIM_DOWN",
+    "parameter2": "-",
+    "description": "Pitch Trim Down Command F/O",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Up Command F/O",
+    "alphaCallUp": "FOPTU",
+    "parameter1": "FO_TRIM_UP",
+    "parameter2": "-",
+    "description": "Pitch Trim Up Command F/O",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "F/O RH Pedal Brake Application",
+    "alphaCallUp": "FORBK",
+    "parameter1": "PBK_FO_R",
+    "parameter2": "-",
+    "description": "F/O RH Pedal Brake Application",
+    "ata": "32"
+  },
+  {
+    "source": "FCU FQK42",
+    "nomFdr": "Fuel Quantity (ATR42, KG)",
+    "alphaCallUp": "FQ42_KG_L",
+    "parameter1": "-",
+    "parameter2": "-",
+    "description": "Fuel Quantity (ATR42, KG)",
+    "ata": "28"
+  },
+  {
+    "source": "FCU FQP42",
+    "nomFdr": "Fuel Quantity (ATR42, LBS)",
+    "alphaCallUp": "FQ42_LBS_L",
+    "parameter1": "-",
+    "parameter2": "-",
+    "description": "Fuel Quantity (ATR42, LBS)",
+    "ata": "28"
+  },
+  {
+    "source": "FCU FQK72",
+    "nomFdr": "Fuel Quantity (ATR72, KG)",
+    "alphaCallUp": "FQ72_KG_L",
+    "parameter1": "-",
+    "parameter2": "-",
+    "description": "Fuel Quantity (ATR72, KG)",
+    "ata": "28"
+  },
+  {
+    "source": "FCU FQP72",
+    "nomFdr": "Fuel Quantity (ATR72, LBS)",
+    "alphaCallUp": "FQ72_LBS_L",
+    "parameter1": "-",
+    "parameter2": "-",
+    "description": "Fuel Quantity (ATR72, LBS)",
+    "ata": "28"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Lateral Acceleration",
+    "alphaCallUp": "GLAT",
+    "parameter1": "GLAT",
+    "parameter2": "-",
+    "description": "Lateral Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Lateral Acceleration",
+    "alphaCallUp": "GLAT2",
+    "parameter1": "GLAT_AHRS1",
+    "parameter2": "GLAT_AHRS2",
+    "description": "Lateral Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Longitudinal Acceleration",
+    "alphaCallUp": "GLON",
+    "parameter1": "GLON",
+    "parameter2": "-",
+    "description": "Longitudinal Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Longitudinal Acceleration",
+    "alphaCallUp": "GLON2",
+    "parameter1": "GLON_AHRS1",
+    "parameter2": "GLON_AHRS2",
+    "description": "Longitudinal Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU",
+    "nomFdr": "Time (GPS/CLOCK/DMU/RTC)",
+    "alphaCallUp": "GMT",
+    "parameter1": "FDAU_UTC",
+    "parameter2": "-",
+    "description": "Time (GPS/CLOCK/DMU/RTC)",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Gpws Status",
+    "alphaCallUp": "GPWSS",
+    "parameter1": "GPWS_STATUS",
+    "parameter2": "-",
+    "description": "Gpws Status",
+    "ata": "34"
+  },
+  {
+    "source": "FDRALL (VOR)",
+    "nomFdr": "ILS/Glide Deviation",
+    "alphaCallUp": "GSLOP",
+    "parameter1": "GSLOP1",
+    "parameter2": "GSLOP2",
+    "description": "ILS/Glide Deviation",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "speed",
+    "alphaCallUp": "GSPD",
+    "parameter1": "GSPD1",
+    "parameter2": "GSPD2",
+    "description": "speed",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Vertical Acceleration",
+    "alphaCallUp": "GVER",
+    "parameter1": "GVER",
+    "parameter2": "-",
+    "description": "Vertical Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Vertical Acceleration",
+    "alphaCallUp": "GVER2",
+    "parameter1": "GVER_AHRS1",
+    "parameter2": "GVER_AHRS2",
+    "description": "Vertical Acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Gross Weight",
+    "alphaCallUp": "GW",
+    "parameter1": "GW1",
+    "parameter2": "GW2",
+    "description": "Gross Weight",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (APM)",
+    "nomFdr": "Weight Selection (gross weight)",
+    "alphaCallUp": "GWT",
+    "parameter1": "APMTOW",
+    "parameter2": "-",
+    "description": "Weight Selection (gross weight)",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Hydraulic aux. low press.",
+    "alphaCallUp": "HALP",
+    "parameter1": "HYD_AUX",
+    "parameter2": "-",
+    "description": "Discrete Hyd Low Press Aux",
+    "ata": "29"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Hydraulic blue low press.",
+    "alphaCallUp": "HBLP",
+    "parameter1": "HYD_BLUE",
+    "parameter2": "-",
+    "description": "Discrete Hyd Low Press Blue",
+    "ata": "29"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "HF",
+    "alphaCallUp": "HF",
+    "parameter1": "HF",
+    "parameter2": "-",
+    "description": "HF",
+    "ata": "23"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "AIR FLOW CONTROL",
+    "alphaCallUp": "HFCTL",
+    "parameter1": "HIGH_FLOW_CT",
+    "parameter2": "-",
+    "description": "AIR FLOW CONTROL",
+    "ata": "21"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "HORIZ_FIGURE_OF_MERIT",
+    "alphaCallUp": "HFOM",
+    "parameter1": "HFOM1",
+    "parameter2": "HFOM2",
+    "description": "HORIZ_FIGURE_OF_MERIT",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Hydraulic green low press.",
+    "alphaCallUp": "HGLP",
+    "parameter1": "HYD_GREEN",
+    "parameter2": "-",
+    "description": "Discrete Hyd Low Press Green",
+    "ata": "29"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "AUT_HORIZ_INTEG_LIMIT",
+    "alphaCallUp": "HIL",
+    "parameter1": "HIL1",
+    "parameter2": "HIL2",
+    "description": "AUT_HORIZ_INTEG_LIMIT",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "HOT Emergency Bat Bus",
+    "alphaCallUp": "HOTEB",
+    "parameter1": "HOTEB",
+    "parameter2": "-",
+    "description": "HOT Emergency Bat Bus",
+    "ata": "24"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "HOT Main Bat. Bus",
+    "alphaCallUp": "HOTMB",
+    "parameter1": "HOT_MBAT_BUS",
+    "parameter2": "-",
+    "description": "HOT Main Bat. Bus",
+    "ata": "24"
+  },
+  {
+    "source": "FDAU (MFC)",
+    "nomFdr": "HP Air Bleed",
+    "alphaCallUp": "HPBLD",
+    "parameter1": "HP_VALVE_L",
+    "parameter2": "HP_VALVE_R",
+    "description": "HP Air Bleed",
+    "ata": "36"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Hydraulic Blue Pressure",
+    "alphaCallUp": "HYBPR",
+    "parameter1": "HYD_BLUE_PR",
+    "parameter2": "-",
+    "description": "Hydraulic Blue Pressure",
+    "ata": "29"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Hydraulic Green Pressure",
+    "alphaCallUp": "HYGPR",
+    "parameter1": "HYD_GREEN_PR",
+    "parameter2": "-",
+    "description": "Hydraulic Green Pressure",
+    "ata": "29"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Icing AOA",
+    "alphaCallUp": "IAOA",
+    "parameter1": "ICING_AOA",
+    "parameter2": "-",
+    "description": "Icing AOA",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (ADC)",
+    "nomFdr": "IAS",
+    "alphaCallUp": "IAS",
+    "parameter1": "IAS1",
+    "parameter2": "IAS2",
+    "description": "IAS",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Ice Detection",
+    "alphaCallUp": "ICE",
+    "parameter1": "ICE_DETECT",
+    "parameter2": "-",
+    "description": "Ice Detection",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Ice Propellers Slow",
+    "alphaCallUp": "ICPPS",
+    "parameter1": "ICE_PROP_SLW",
+    "parameter2": "-",
+    "description": "Ice Propellers Slow",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "ICE_BOOTS_SL Ice-Mode Auto Selection Ice-Boots Mode Selection",
+    "alphaCallUp": "ICSEL",
+    "parameter1": "ICE_MODE_SEL",
+    "parameter2": "-",
+    "description": "ICE_BOOTS_SL Ice-Mode Auto Selection Ice-Boots Mode Selection",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (VOR)",
+    "nomFdr": "Discrete Inner",
+    "alphaCallUp": "IMKR",
+    "parameter1": "IMKR1",
+    "parameter2": "IMKR2",
+    "description": "Discrete Inner",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Intruder number",
+    "alphaCallUp": "INTNO",
+    "parameter1": "INTNO",
+    "parameter2": "-",
+    "description": "Intruder number",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Intruder sensibility level",
+    "alphaCallUp": "INTSL",
+    "parameter1": "INTSL",
+    "parameter2": "-",
+    "description": "Intruder sensibility level",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Intruder range",
+    "alphaCallUp": "ITRNG",
+    "parameter1": "ITRNG",
+    "parameter2": "-",
+    "description": "Intruder range",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "ITT 1 Left",
+    "alphaCallUp": "ITT1",
+    "parameter1": "ITT1_IOMA12",
+    "parameter2": "ITT1_IOMA13",
+    "description": "ITT 1 Left",
+    "ata": "70"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "ITT 2 Right",
+    "alphaCallUp": "ITT2",
+    "parameter1": "ITT2_IOMA22",
+    "parameter2": "ITT2_IOMA23",
+    "description": "ITT 2 Right",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Ice-LH Side Windows",
+    "alphaCallUp": "IWINL",
+    "parameter1": "ICE_WIN_L",
+    "parameter2": "-",
+    "description": "Ice-LH Side Windows",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Ice-RH Side Windows",
+    "alphaCallUp": "IWINR",
+    "parameter1": "ICE_WIN_R",
+    "parameter2": "-",
+    "description": "Ice-RH Side Windows",
+    "ata": "30"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "Latitude",
+    "alphaCallUp": "LAT",
+    "parameter1": "LAT1",
+    "parameter2": "LAT2",
+    "description": "Latitude",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "Latitude Fine",
+    "alphaCallUp": "LATF",
+    "parameter1": "LATF1",
+    "parameter2": "LATF2",
+    "description": "Latitude Fine",
+    "ata": "34"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Result of lateral acceleration test at end of flight",
+    "alphaCallUp": "LATST",
+    "parameter1": "LAT_R15_VAL",
+    "parameter2": "-",
+    "description": "Result of lateral acceleration test at end of flight",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Lateral deviation from FMS",
+    "alphaCallUp": "LDEV",
+    "parameter1": "LDEV1",
+    "parameter2": "LDEV2",
+    "description": "Lateral deviation from FMS",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "MW L/G Not Down",
+    "alphaCallUp": "LGNDN",
+    "parameter1": "LG_NOT_DOWN",
+    "parameter2": "-",
+    "description": "MW L/G Not Down",
+    "ata": "32"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "L/G Selector",
+    "alphaCallUp": "LGSEL",
+    "parameter1": "LANDING_GEAR",
+    "parameter2": "-",
+    "description": "L/G Selector",
+    "ata": "32"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Light test",
+    "alphaCallUp": "LIGHT",
+    "parameter1": "LIGHT_TEST",
+    "parameter2": "-",
+    "description": "Light test",
+    "ata": "33"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Lower_Antenna",
+    "alphaCallUp": "LOANT",
+    "parameter1": "LOANT",
+    "parameter2": "-",
+    "description": "Lower_Antenna",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (VOR)",
+    "nomFdr": "VOR/Loc Deviation",
+    "alphaCallUp": "LOC",
+    "parameter1": "LOC1",
+    "parameter2": "LOC2",
+    "description": "VOR/Loc Deviation",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "Longitude Fine",
+    "alphaCallUp": "LONF",
+    "parameter1": "LONF1",
+    "parameter2": "LONF2",
+    "description": "Longitude Fine",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "Longitude",
+    "alphaCallUp": "LONG",
+    "parameter1": "LONG1",
+    "parameter2": "LONG2",
+    "description": "Longitude",
+    "ata": "34"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Result of longitudinal acceleration test at end of flight",
+    "alphaCallUp": "LONGST",
+    "parameter1": "LON_R15_VAL",
+    "parameter2": "-",
+    "description": "Result of longitudinal acceleration test at end of flight",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Discrete Low pitch 1",
+    "alphaCallUp": "LOPIT",
+    "parameter1": "LOW_PITCH_LH",
+    "parameter2": "LOW_PITCH_RH",
+    "description": "Discrete Low pitch 1",
+    "ata": "61"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Course Left",
+    "alphaCallUp": "LSCRS",
+    "parameter1": "LSCRS1",
+    "parameter2": "LSCRS2",
+    "description": "Selected Course Left",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Left Spoiler Position",
+    "alphaCallUp": "LSPLR",
+    "parameter1": "SPOILER_L",
+    "parameter2": "-",
+    "description": "Left Spoiler Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "LH Trailing Edge Flap",
+    "alphaCallUp": "LTRAI",
+    "parameter1": "TRAILINGEDGE",
+    "parameter2": "-",
+    "description": "LH Trailing Edge Flap Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (ADC)",
+    "nomFdr": "Mach Number",
+    "alphaCallUp": "MACH",
+    "parameter1": "MACH1",
+    "parameter2": "MACH2",
+    "description": "Mach Number",
+    "ata": "34"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Master Caution status Master Warning status",
+    "alphaCallUp": "MALAR",
+    "parameter1": "MC_STATUS",
+    "parameter2": "MW_STATUS",
+    "description": "Master Caution status Master Warning status",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Master Caution status raw Master Warning status raw",
+    "alphaCallUp": "MARAW",
+    "parameter1": "MC_STAT_RAW",
+    "parameter2": "MW_STAT_RAW",
+    "description": "Master Caution status raw Master Warning status raw",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "MFC1-A STATUS 1",
+    "alphaCallUp": "MFC1A",
+    "parameter1": "MFC1A_STATUS",
+    "parameter2": "-",
+    "description": "Status MFC1-A",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "MFC1-B STATUS",
+    "alphaCallUp": "MFC1B",
+    "parameter1": "MFC1B_STATUS",
+    "parameter2": "-",
+    "description": "Status MFC1-B",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "MFC2-A STATUS 1",
+    "alphaCallUp": "MFC2A",
+    "parameter1": "MFC2A_STATUS",
+    "parameter2": "-",
+    "description": "Status MFC2-A",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "MFC2-B STATUS",
+    "alphaCallUp": "MFC2B",
+    "parameter1": "MFC2B_STATUS",
+    "parameter2": "-",
+    "description": "Status MFC2-B",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Discrete main gear",
+    "alphaCallUp": "MGEAR",
+    "parameter1": "MAIN_GEAR_SQ",
+    "parameter2": "-",
+    "description": "Discrete main gear",
+    "ata": "32"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Magnetic Heading",
+    "alphaCallUp": "MHDG",
+    "parameter1": "HEADING_MH1",
+    "parameter2": "HEADING_MH2",
+    "description": "Magnetic Heading",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Magnetic_Heading_Input_Bus",
+    "alphaCallUp": "MHIN",
+    "parameter1": "MHIN",
+    "parameter2": "-",
+    "description": "Magnetic_Heading_Input_Bus",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (VOR)",
+    "nomFdr": "Discrete Middle",
+    "alphaCallUp": "MMKR",
+    "parameter1": "MMKR1",
+    "parameter2": "MMKR2",
+    "description": "Discrete Middle",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "MASTER WARNING",
+    "alphaCallUp": "MWARN",
+    "parameter1": "MAST_WARNING",
+    "parameter2": "-",
+    "description": "MASTER WARNING",
+    "ata": "31"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "MW new",
+    "alphaCallUp": "MWNEW",
+    "parameter1": "MWNEW1",
+    "parameter2": "MWNEW2",
+    "description": "MW new",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "MW Prop Brake",
+    "alphaCallUp": "MWPBK",
+    "parameter1": "PBMFC",
+    "parameter2": "-",
+    "description": "MW Prop Brake",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Navigation Mode",
+    "alphaCallUp": "NAVM",
+    "parameter1": "NAVM1",
+    "parameter2": "NAVM2",
+    "description": "Navigation Mode",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "A/C Navigation Performance",
+    "alphaCallUp": "NAVP",
+    "parameter1": "NAVP1",
+    "parameter2": "NAVP2",
+    "description": "A/C Navigation Performance",
+    "ata": "34"
+  },
+  {
+    "source": "DMU (EEC)",
+    "nomFdr": "NH Left / Right (EEC)",
+    "alphaCallUp": "NH",
+    "parameter1": "NH_L",
+    "parameter2": "NH_R",
+    "description": "NH Left / Right (EEC)",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (FREQ)",
+    "nomFdr": "NL1 and NL2",
+    "alphaCallUp": "NL",
+    "parameter1": "NL_L_FREQ",
+    "parameter2": "NL_R_FREQ",
+    "description": "NL1 and NL2",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (FREQ)",
+    "nomFdr": "NP Left / Right (frequency)",
+    "alphaCallUp": "NP",
+    "parameter1": "NP_L_FREQ",
+    "parameter2": "NP_R_FREQ",
+    "description": "NP Left / Right (frequency)",
+    "ata": "61"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "NP Left / Right (EEC)",
+    "alphaCallUp": "NPEEC",
+    "parameter1": "NP_L_EEC",
+    "parameter2": "NP_R_EEC",
+    "description": "NP Left / Right (EEC)",
+    "ata": "61"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "N/S velocity",
+    "alphaCallUp": "NSVEL",
+    "parameter1": "NSVEL1",
+    "parameter2": "NSVEL2",
+    "description": "N/S velocity",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Oil Pressure",
+    "alphaCallUp": "OILPR",
+    "parameter1": "OILPR_L",
+    "parameter2": "OILPR_R",
+    "description": "Oil Pressure",
+    "ata": "70"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Oil Temp",
+    "alphaCallUp": "OILT",
+    "parameter1": "OILTP_L",
+    "parameter2": "OILTP_R",
+    "description": "Oil Temp",
+    "ata": "70"
+  },
+  {
+    "source": "FDR (VOR)",
+    "nomFdr": "Discrete Outer",
+    "alphaCallUp": "OMKR",
+    "parameter1": "OMKR1",
+    "parameter2": "OMKR2",
+    "description": "Discrete Outer",
+    "ata": "34"
+  },
+  {
+    "source": "DMU (EEC)",
+    "nomFdr": "Objective Torque Left / Right",
+    "alphaCallUp": "OTORQ",
+    "parameter1": "OTQ_L",
+    "parameter2": "OTQ_R",
+    "description": "Objective Torque Left / Right",
+    "ata": "70"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "PACK AIR FLOW 1",
+    "alphaCallUp": "PACKL",
+    "parameter1": "PACK_AIR_L",
+    "parameter2": "-",
+    "description": "PACK AIR FLOW 1",
+    "ata": "21"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "PACK AIR FLOW 2",
+    "alphaCallUp": "PACKR",
+    "parameter1": "PACK_AIR_R",
+    "parameter2": "-",
+    "description": "PACK AIR FLOW 2",
+    "ata": "21"
+  },
+  {
+    "source": "FDAU (ADC)",
+    "nomFdr": "Press Alt",
+    "alphaCallUp": "PALT",
+    "parameter1": "ALT1",
+    "parameter2": "ALT2",
+    "description": "Press Alt",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Propeller Brake lock",
+    "alphaCallUp": "PBLCK",
+    "parameter1": "PB_LOCK",
+    "parameter2": "-",
+    "description": "Prop Brake Lock",
+    "ata": "61"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Propeller Brake unlock",
+    "alphaCallUp": "PBUNL",
+    "parameter1": "PB_UNLOCK",
+    "parameter2": "-",
+    "description": "Prop Brake Unlock",
+    "ata": "61"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Proc Displayed ID",
+    "alphaCallUp": "PDID",
+    "parameter1": "PDID1",
+    "parameter2": "PDID2",
+    "description": "Proc Displayed ID",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "PEC 1 fault",
+    "alphaCallUp": "PEC1F",
+    "parameter1": "PEC1_FAULT",
+    "parameter2": "-",
+    "description": "PEC 1 Fault",
+    "ata": "61"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "PEC 2 Fault",
+    "alphaCallUp": "PEC2F",
+    "parameter1": "PEC2_FAULT",
+    "parameter2": "-",
+    "description": "PEC 2 Fault",
+    "ata": "61"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "PEC 1 & 2 Status",
+    "alphaCallUp": "PECS",
+    "parameter1": "PEC1_STATUS",
+    "parameter2": "PEC2_STATUS",
+    "description": "PEC 1 & 2 Status",
+    "ata": "61"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "LH Pitch Ctl Position",
+    "alphaCallUp": "PICPL",
+    "parameter1": "PITCH_CONT_L",
+    "parameter2": "-",
+    "description": "LH Pitch Ctl Column Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "RH Pitch Ctl Position",
+    "alphaCallUp": "PICPR",
+    "parameter1": "PITCH_CONT_R",
+    "parameter2": "-",
+    "description": "RH Pitch Ctl Column Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "PITCH Surf. pos. LH",
+    "alphaCallUp": "PISPL",
+    "parameter1": "PITCH_SURF_L",
+    "parameter2": "-",
+    "description": "LH Pitch Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "PITCH Surf. pos. RH",
+    "alphaCallUp": "PISPR",
+    "parameter1": "PITCH_SURF_R",
+    "parameter2": "-",
+    "description": "RH Pitch Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Pitch Attitude",
+    "alphaCallUp": "PITAT",
+    "parameter1": "PITCHANGL1",
+    "parameter2": "PITCHANGL2",
+    "description": "Pitch Attitude",
+    "ata": "31"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Pitch Trim Surface Position",
+    "alphaCallUp": "PITRM",
+    "parameter1": "PITCH_TRIM_P",
+    "parameter2": "-",
+    "description": "Pitch Trim Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "PLA",
+    "alphaCallUp": "PLA",
+    "parameter1": "PLA_L",
+    "parameter2": "PLA_R",
+    "description": "PLA",
+    "ata": "70"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "R02 status for ECTM recording",
+    "alphaCallUp": "R02EC",
+    "parameter1": "R02_ECTMSTAT",
+    "parameter2": "-",
+    "description": "R02 status for ECTM recording",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "R02 flag TRUE if ECTM time is new R02 ECTM recording time ref",
+    "alphaCallUp": "R02NT",
+    "parameter1": "R02_FGNEWTIM",
+    "parameter2": "R02_ECTIMREF",
+    "description": "R02 flag TRUE if ECTM time is new R02 ECTM recording time ref",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "R02 quality of last ECTM recording",
+    "alphaCallUp": "R02RQ",
+    "parameter1": "R02_REP_QUAL",
+    "parameter2": "-",
+    "description": "R02 quality of last ECTM recording",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "R02 stability status",
+    "alphaCallUp": "R02ST",
+    "parameter1": "R02_STAB_ST",
+    "parameter2": "-",
+    "description": "R02 stability status",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "R02 stability time in second",
+    "alphaCallUp": "R02TI",
+    "parameter1": "R02_MON_TIME",
+    "parameter2": "-",
+    "description": "R02 stability time in second",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "eport 3 troubleshooting exceedance status",
+    "alphaCallUp": "R03ST",
+    "parameter1": "EXC_STAT_R03",
+    "parameter2": "-",
+    "description": "Report 3 troubleshooting exceedance status",
+    "ata": "31"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "RA_1_Display_Fail_Discrete",
+    "alphaCallUp": "RA1DF",
+    "parameter1": "RA1DF",
+    "parameter2": "-",
+    "description": "RA_1_Display_Fail_Discrete",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "RA_2_Display_Fail_Discrete",
+    "alphaCallUp": "RA2DF",
+    "parameter1": "RA2DF",
+    "parameter2": "-",
+    "description": "RA_2_Display_Fail_Discrete",
+    "ata": "34"
+  },
+  {
+    "source": "RADALT (RADALT)",
+    "nomFdr": "Radio Altitude 1",
+    "alphaCallUp": "RABCD",
+    "parameter1": "RABCD1",
+    "parameter2": "RABCD2",
+    "description": "Radio Altitude 1",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (RADALT)",
+    "nomFdr": "Radio Altitude 1",
+    "alphaCallUp": "RABNR",
+    "parameter1": "RALT1",
+    "parameter2": "RALT2",
+    "description": "Radio Altitude 1",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Radio_Alt_Input_Bus_1",
+    "alphaCallUp": "RALT1",
+    "parameter1": "RALT_BUS1",
+    "parameter2": "-",
+    "description": "Radio_Alt_Input_Bus_1",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Radio_Alt_Input_Bus_2",
+    "alphaCallUp": "RALT2",
+    "parameter1": "RALT_BUS2",
+    "parameter2": "-",
+    "description": "Radio_Alt_Input_Bus_2",
+    "ata": "34"
+  },
+  {
+    "source": "RADALT",
+    "nomFdr": "Filtered value of RALT",
+    "alphaCallUp": "RALTF",
+    "parameter1": "RALT_F",
+    "parameter2": "-",
+    "description": "Filtered value of RALT",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "ROLL control wheel pos.",
+    "alphaCallUp": "ROCWP",
+    "parameter1": "ROLL_CONT_WH",
+    "parameter2": "-",
+    "description": "Roll Ctl wheel Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "Roll Attitude",
+    "alphaCallUp": "ROLAT",
+    "parameter1": "ROL_ATTITUD1",
+    "parameter2": "ROL_ATTITUD2",
+    "description": "Roll Attitude",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (FTU)",
+    "nomFdr": "Roll Axis Effort",
+    "alphaCallUp": "ROLEF",
+    "parameter1": "ROLEF",
+    "parameter2": "-",
+    "description": "Roll Axis Effort",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Roll Trim Surface Position",
+    "alphaCallUp": "ROLSP",
+    "parameter1": "ROLL_TRIM_P",
+    "parameter2": "-",
+    "description": "Roll Trim Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Roll Trim LH Command",
+    "alphaCallUp": "ROLTL",
+    "parameter1": "ROLL_TL_CMD",
+    "parameter2": "-",
+    "description": "Roll Trim LH Command",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Roll Trim RH Command",
+    "alphaCallUp": "ROLTR",
+    "parameter1": "ROLL_TR_CMD",
+    "parameter2": "-",
+    "description": "Roll Trim RH Command",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "ROLL Surf. pos. LH",
+    "alphaCallUp": "ROSPL",
+    "parameter1": "ROLL_SURF_LH",
+    "parameter2": "-",
+    "description": "LH Roll Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "ROLL Surf. pos. RH",
+    "alphaCallUp": "ROSPR",
+    "parameter1": "ROLL_SURF_RH",
+    "parameter2": "-",
+    "description": "RH Roll Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Course Right",
+    "alphaCallUp": "RSCRS",
+    "parameter1": "RSCRS1",
+    "parameter2": "RSCRS2",
+    "description": "Selected Course Right",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Right Spoiler Position",
+    "alphaCallUp": "RSPLR",
+    "parameter1": "SPOILER_R",
+    "parameter2": "-",
+    "description": "Right Spoiler Position",
+    "ata": "27"
+  },
+  {
+    "source": "MFC",
+    "nomFdr": "RH Trailing Edge Flap Position",
+    "alphaCallUp": "RTRAI",
+    "parameter1": "TRAILING_R",
+    "parameter2": "-",
+    "description": "RH Trailing Edge Flap Position",
+    "ata": "27"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Altitude",
+    "alphaCallUp": "SALT",
+    "parameter1": "SALT1",
+    "parameter2": "SALT2",
+    "description": "Selected Altitude",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (ADC)",
+    "nomFdr": "Selected Baro-Setting",
+    "alphaCallUp": "SBARO",
+    "parameter1": "BAROSELEC1",
+    "parameter2": "BAROSELEC2",
+    "description": "Selected Baro-Setting",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Selected_Mode_S_Transponder",
+    "alphaCallUp": "SEMST",
+    "parameter1": "SEMST",
+    "parameter2": "-",
+    "description": "Selected_Mode_S_Transponder",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "DISPLAY_CONTROL",
+    "alphaCallUp": "SENDC",
+    "parameter1": "SENDC",
+    "parameter2": "-",
+    "description": "DISPLAY_CONTROL",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Heading",
+    "alphaCallUp": "SHDG",
+    "parameter1": "SHDG1",
+    "parameter2": "SHDG2",
+    "description": "Selected Heading",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Left DH",
+    "alphaCallUp": "SLDH",
+    "parameter1": "SLDH",
+    "parameter2": "-",
+    "description": "Selected Left DH",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Sensibility level",
+    "alphaCallUp": "SLVLC",
+    "parameter1": "SLVLC",
+    "parameter2": "-",
+    "description": "Sensibility level",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Special Pulse Identifier",
+    "alphaCallUp": "SPI",
+    "parameter1": "SPI",
+    "parameter2": "-",
+    "description": "Special Pulse Identifier",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Right DH",
+    "alphaCallUp": "SRDH",
+    "parameter1": "SRDH",
+    "parameter2": "-",
+    "description": "Selected Right DH",
+    "ata": "34"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Speed",
+    "alphaCallUp": "SSPD",
+    "parameter1": "SSPD1",
+    "parameter2": "SSPD2",
+    "description": "Selected Speed",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Stick shaker captain",
+    "alphaCallUp": "STICP",
+    "parameter1": "STICK_CAPT",
+    "parameter2": "-",
+    "description": "Discrete Stick Shaker Captain",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (MFC)",
+    "nomFdr": "Stick shaker first officer",
+    "alphaCallUp": "STIFO",
+    "parameter1": "STICK_OFFI",
+    "parameter2": "-",
+    "description": "Discrete Stick Shaker F/O",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Stick Pusher",
+    "alphaCallUp": "STKPU",
+    "parameter1": "STICK_PUSHER",
+    "parameter2": "-",
+    "description": "Discrete Stick Pusher",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "STBY Probes De-Ice",
+    "alphaCallUp": "STPRB",
+    "parameter1": "STBY_PRB",
+    "parameter2": "-",
+    "description": "STBY Probes De-Ice",
+    "ata": "30"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Down Command Stand By",
+    "alphaCallUp": "STPTD",
+    "parameter1": "STBY_TRIM_DOWN",
+    "parameter2": "-",
+    "description": "Pitch Trim Down Command Stand By",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Pitch Trim Up Command Stand By",
+    "alphaCallUp": "STPTU",
+    "parameter1": "STBY_TRIM_UP",
+    "parameter2": "-",
+    "description": "Pitch Trim Up Command Stand By",
+    "ata": "27"
+  },
+  {
+    "source": "CAC",
+    "nomFdr": "Selected Vertical Speed",
+    "alphaCallUp": "SVSPD",
+    "parameter1": "SVSPD1",
+    "parameter2": "SVSPD2",
+    "description": "Selected Vertical Speed",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "TA_1_Display_Fail_Discrete",
+    "alphaCallUp": "TA1DF",
+    "parameter1": "TA1DF",
+    "parameter2": "-",
+    "description": "TA_1_Display_Fail_Discrete",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "TA_2_Display_Fail_Discrete",
+    "alphaCallUp": "TA2DF",
+    "parameter1": "TA2DF",
+    "parameter2": "-",
+    "description": "TA_2_Display_Fail_Discrete",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (ADC)",
+    "nomFdr": "True Airspeed",
+    "alphaCallUp": "TAS",
+    "parameter1": "TAS1",
+    "parameter2": "TAS2",
+    "description": "True Airspeed",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (ADC)",
+    "nomFdr": "TAT",
+    "alphaCallUp": "TAT",
+    "parameter1": "TAT1",
+    "parameter2": "TAT2",
+    "description": "TAT",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "TCAS_System_Failure",
+    "alphaCallUp": "TCASF",
+    "parameter1": "TCASF",
+    "parameter2": "-",
+    "description": "TCAS_System_Failure",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "TCAS_Computer_Unit",
+    "alphaCallUp": "TCUFT",
+    "parameter1": "TCUFT",
+    "parameter2": "-",
+    "description": "TCAS_Computer_Unit",
+    "ata": "34"
+  },
+  {
+    "source": "ANALOG",
+    "nomFdr": "Temperature gauge 1 (Provision)",
+    "alphaCallUp": "TGAUG",
+    "parameter1": "TEMP1",
+    "parameter2": "TEMP2",
+    "description": "Temperature gauge 1",
+    "ata": "0"
+  },
+  {
+    "source": "FDR (AHRS)",
+    "nomFdr": "True Heading",
+    "alphaCallUp": "THDG",
+    "parameter1": "HEADING_TH1",
+    "parameter2": "HEADING_TH2",
+    "description": "True Heading",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (TIME)",
+    "nomFdr": "Time (GPS/CLOCK/DMU/RTC)",
+    "alphaCallUp": "TIME",
+    "parameter1": "FDAU_UTC",
+    "parameter2": "-",
+    "description": "Time (GPS/CLOCK/DMU/RTC)",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "MW T.O Config",
+    "alphaCallUp": "TOCNF",
+    "parameter1": "TCONFIG_WARN",
+    "parameter2": "-",
+    "description": "MW T.O Config",
+    "ata": "31"
+  },
+  {
+    "source": "EEC",
+    "nomFdr": "Torque Left / Right",
+    "alphaCallUp": "TORQ",
+    "parameter1": "TORQUE_L",
+    "parameter2": "TORQUE_R",
+    "description": "Torque Left / Right",
+    "ata": "61"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "True Track Angle",
+    "alphaCallUp": "TRUTK",
+    "parameter1": "TRUTK1",
+    "parameter2": "TRUTK2",
+    "description": "True Track Angle",
+    "ata": "34"
+  },
+  {
+    "source": "TAWS",
+    "nomFdr": "TAWS status 1 (part 1)",
+    "alphaCallUp": "TWSPU",
+    "parameter1": "TWSPU",
+    "parameter2": "-",
+    "description": "TAWSstatus pull-up",
+    "ata": "34"
+  },
+  {
+    "source": "TAWS",
+    "nomFdr": "TAWS status 2 (part 1)",
+    "alphaCallUp": "TWSSR",
+    "parameter1": "TWSSR",
+    "parameter2": "-",
+    "description": "TAWS status sink rate",
+    "ata": "34"
+  },
+  {
+    "source": "TAWS",
+    "nomFdr": "Terrain Display Status part I",
+    "alphaCallUp": "TWSTT",
+    "parameter1": "TWSTT",
+    "parameter2": "-",
+    "description": "TAWS status terrain-terrain",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Resolution Advisory",
+    "alphaCallUp": "UPAD",
+    "parameter1": "UPAD",
+    "parameter2": "-",
+    "description": "Resolution Advisory",
+    "ata": "34"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Upper_Antenna",
+    "alphaCallUp": "UPANT",
+    "parameter1": "UPANT",
+    "parameter2": "-",
+    "description": "Upper_Antenna",
+    "ata": "34"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "UTC of max vrtg on air UTC of min vrtg on air",
+    "alphaCallUp": "UTAIR",
+    "parameter1": "UTC_AIR_MAX",
+    "parameter2": "UTC_AIR_MIN",
+    "description": "UTC of max vrtg on air UTC of min vrtg on air",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "UTC of max vrtg on ground",
+    "alphaCallUp": "UTGND",
+    "parameter1": "UTC_GND_MAX",
+    "parameter2": "-",
+    "description": "UTC of max vrtg on ground",
+    "ata": "31"
+  },
+  {
+    "source": "TCAS",
+    "nomFdr": "Resolution Advisory",
+    "alphaCallUp": "VCTL",
+    "parameter1": "VCTL",
+    "parameter2": "-",
+    "description": "Resolution Advisory",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Vertical deviation from FMS",
+    "alphaCallUp": "VDEV",
+    "parameter1": "VDEV1",
+    "parameter2": "VDEV2",
+    "description": "Vertical deviation from FMS",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (GPS)",
+    "nomFdr": "VERT_FIGURE_OF_MERIT",
+    "alphaCallUp": "VFOM",
+    "parameter1": "VFOM1",
+    "parameter2": "VFOM2",
+    "description": "VERT_FIGURE_OF_MERIT",
+    "ata": "34"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "VHF 1",
+    "alphaCallUp": "VHF1",
+    "parameter1": "VHF1",
+    "parameter2": "-",
+    "description": "VHF1",
+    "ata": "23"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "0,,,,,0",
+    "alphaCallUp": "VHF2",
+    "parameter1": "VHF2",
+    "parameter2": "-",
+    "description": "VHF2",
+    "ata": "23"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "VHF 3",
+    "alphaCallUp": "VHF3",
+    "parameter1": "VHF3",
+    "parameter2": "-",
+    "description": "VHF3",
+    "ata": "23"
+  },
+  {
+    "source": "VOR",
+    "nomFdr": "VOR Selected Frequency",
+    "alphaCallUp": "VORFQ",
+    "parameter1": "VORFQ1",
+    "parameter2": "VORFQ2",
+    "description": "VOR Selected Frequency",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (ADC)",
+    "nomFdr": "Vertical Rate",
+    "alphaCallUp": "VRATE",
+    "parameter1": "VRATE1",
+    "parameter2": "VRATE2",
+    "description": "Vertical Rate",
+    "ata": "34"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Result of vertical acceleration test at end of flight",
+    "alphaCallUp": "VRTST",
+    "parameter1": "VERT_R15_VAL",
+    "parameter2": "-",
+    "description": "Result of vertical acceleration test at end of flight",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Max “in flight” vertical acceleration Min “in flight” vertical acceleration",
+    "alphaCallUp": "VTAIR",
+    "parameter1": "VRTG_AIR_MAX",
+    "parameter2": "VRTG_AIR_MIN",
+    "description": "Max “in flight” vertical acceleration Min “in flight” vertical acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "DMU",
+    "nomFdr": "Max “landing” vertical acceleration",
+    "alphaCallUp": "VTGND",
+    "parameter1": "VRTG_GND_MAX",
+    "parameter2": "-",
+    "description": "Max “landing” vertical acceleration",
+    "ata": "31"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Wind direction",
+    "alphaCallUp": "WDIR",
+    "parameter1": "WDIR1",
+    "parameter2": "WDIR2",
+    "description": "Wind direction",
+    "ata": "34"
+  },
+  {
+    "source": "FDR (DU/FMS)",
+    "nomFdr": "Wind speed",
+    "alphaCallUp": "WSPD",
+    "parameter1": "WSPD1",
+    "parameter2": "WSPD2",
+    "description": "Wind speed",
+    "ata": "34"
+  },
+  {
+    "source": "DISCRETE",
+    "nomFdr": "X Feed Valve Position",
+    "alphaCallUp": "XFVLV",
+    "parameter1": "XFEED_VLV",
+    "parameter2": "-",
+    "description": "X Feed Valve Position",
+    "ata": "36"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "YAW control ped. pos.",
+    "alphaCallUp": "YAWCP",
+    "parameter1": "YAW_CTR_PED",
+    "parameter2": "-",
+    "description": "Yaw Ctl pedal Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDR (FTU)",
+    "nomFdr": "Yaw Axis Effort",
+    "alphaCallUp": "YAWEF",
+    "parameter1": "YAWEF",
+    "parameter2": "-",
+    "description": "Yaw Axis Effort",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "YAW Surface position",
+    "alphaCallUp": "YAWSP",
+    "parameter1": "YAW_SURF_POS",
+    "parameter2": "-",
+    "description": "Yaw Surface Position",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Yaw Trim LH Command",
+    "alphaCallUp": "YAWTL",
+    "parameter1": "YAW_TL_CMD",
+    "parameter2": "-",
+    "description": "Yaw Trim LH Command",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (DISCRETE)",
+    "nomFdr": "Yaw Trim RH Command",
+    "alphaCallUp": "YAWTR",
+    "parameter1": "YAW_TR_CMD",
+    "parameter2": "-",
+    "description": "Yaw Trim RH Command",
+    "ata": "27"
+  },
+  {
+    "source": "FDAU (ANALOG)",
+    "nomFdr": "Yaw Trim Surface Position",
+    "alphaCallUp": "YWTSP",
+    "parameter1": "YAW_TSURF_POS",
+    "parameter2": "-",
+    "description": "Yaw Trim Surface Position",
+    "ata": "27"
+  }
+]

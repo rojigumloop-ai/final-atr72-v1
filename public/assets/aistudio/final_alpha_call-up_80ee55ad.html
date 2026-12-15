@@ -1,0 +1,4199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALPHA CALL UP ATR 72-600</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00d4ff;
+            --secondary: #005bbd;
+            --dark-bg: #050a14;
+            --card-bg: rgba(16, 33, 60, 0.6);
+            --text-light: #ffffff;
+            --text-muted: #a0aab5;
+            --border: rgba(0, 212, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        /* Background Effect */
+        .bg-effect {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 30%, rgba(0, 91, 189, 0.2) 0%, rgba(5, 10, 20, 0) 60%);
+            z-index: -1;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: rgba(5, 10, 20, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-light);
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+
+        .aircraft-img {
+            width: 90%;
+            max-width: 650px; /* Ukuran diperbesar dari sebelumnya 300px */
+            height: auto;
+            margin-bottom: -90px; /* Penyesuaian jarak agar proporsional dengan judul */
+            filter: drop-shadow(0 20px 50px rgba(0, 212, 255, 0.25));
+            animation: float 6s ease-in-out infinite;
+            z-index: 1;
+            border-radius: 12px;
+            transition: transform 0.4s ease;
+        }
+
+        .aircraft-img:hover {
+            transform: scale(1.02);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero-content {
+            background: linear-gradient(180deg, transparent 0%, var(--dark-bg) 40%);
+            padding-top: 60px;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #ffffff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+        }
+
+        /* Navigation Cards / Buttons */
+        .nav-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .btn-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(10px);
+            padding: 20px 40px;
+            border-radius: 12px;
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-width: 200px;
+            justify-content: center;
+        }
+
+        .btn-card:hover {
+            background: rgba(0, 212, 255, 0.1);
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .btn-card svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--primary);
+        }
+
+        /* Search Section */
+        .search-section {
+            max-width: 1000px;
+            margin: 0 auto 40px;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .search-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .search-box {
+            position: relative;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 15px 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            color: var(--text-light);
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+        }
+
+        .search-box input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            stroke: var(--primary);
+            pointer-events: none;
+        }
+
+        /* Results Table */
+        .results-container {
+            max-width: 1400px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            min-width: 1000px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            white-space: nowrap;
+        }
+
+        td:nth-child(2), td:nth-child(6) {
+            white-space: normal;
+        }
+
+        th {
+            background: rgba(0, 91, 189, 0.3);
+            color: var(--primary);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            position: sticky;
+            top: 0;
+        }
+
+        td {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        td.highlight {
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        tr:hover td {
+            background: rgba(0, 212, 255, 0.05);
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .btn-card { min-width: 100%; }
+            .aircraft-img { margin-bottom: -50px; max-width: 95%; }
+            nav { padding: 15px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-effect"></div>
+
+    <nav>
+        <div class="logo">ATR <span>72-600</span></div>
+        <div style="font-size: 0.9rem; color: var(--text-muted);">Maintenance Digital Handbook</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://z-cdn-media.chatglm.cn/files/a8e81b3d-5e26-40c9-aa41-c83cf882a242.jpeg?auth_key=1884936236-daea4ff633cc4ded9943fd1fd68e6e08-0-50a29f2494eac4cc784f04820fcfb187" alt="ATR 72-600 Side View Diagram" class="aircraft-img">
+
+        <div class="hero-content">
+            <h1>ALPHA CALL UP ATR 72-600</h1>
+            <p>Aircraft Maintenance Reference — Digital Handbook</p>
+
+            <div class="nav-buttons">
+                <button class="btn-card" onclick="scrollToSearch()">
+                    <svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>
+                    Alpha Call Up
+                </button>
+                <button class="btn-card" onclick="filterData('ATA')">
+                    <svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+                    ATA Chapter
+                </button>
+                <button class="btn-card" onclick="filterData('SYSTEM')">
+                    <svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25A2.25 2.25 0 0113.5 8.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+                    List System Index
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section" id="searchSection">
+        <h2 class="search-title">System Search</h2>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search source, alpha call-up, description, or ATA..." onkeyup="searchData()">
+            <svg class="search-icon" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Results Table -->
+    <div class="results-container">
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>Source</th>
+                    <th>Nom FDR</th>
+                    <th>Alpha Call-Up</th>
+                    <th>Parameter 1</th>
+                    <th>Parameter 2</th>
+                    <th>Description</th>
+                    <th>ATA</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>26VAC Bus 2 Status</td>
+                    <td class="highlight">26AC2</td>
+                    <td>BUS2_26VAC</td>
+                    <td>-</td>
+                    <td>26VAC Bus 2 Status </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>26VAC STBY Bus Status</td>
+                    <td class="highlight">26ACS</td>
+                    <td>BUS_STBYAC</td>
+                    <td>-</td>
+                    <td>26VAC STBY Bus Status </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>AC 1 BUS STATUS</td>
+                    <td class="highlight">AC1BS</td>
+                    <td>AC1BS</td>
+                    <td>-</td>
+                    <td>AC 1 BUS STATUS </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>AC Bus 1 OFF</td>
+                    <td class="highlight">AC1OF</td>
+                    <td>AC_BUS1</td>
+                    <td>-</td>
+                    <td>AC Bus 1 OFF </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>AC 2 BUS STATUS</td>
+                    <td class="highlight">AC2BS</td>
+                    <td>AC2BS</td>
+                    <td>-</td>
+                    <td>AC 2 BUS STATUS </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>AC Bus 2 OFF</td>
+                    <td class="highlight">AC2OF</td>
+                    <td>AC_BUS2</td>
+                    <td>-</td>
+                    <td>AC Bus 2 OFF </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>A/C Ident [1, 2 3 4 5 6 7 8 9]</td>
+                    <td class="highlight">ACNUM</td>
+                    <td>ACNUM</td>
+                    <td>-</td>
+                    <td>A/C Ident [1, 2 3 4 5 6 7 8 9] </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>DMU computed parameters</td>
+                    <td class="highlight">ACTAI</td>
+                    <td>ACTAIL1</td>
+                    <td>ACTAIL2</td>
+                    <td>DMU computed parameters </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>A/C Type [1, 2 3 4]</td>
+                    <td class="highlight">ACTYP</td>
+                    <td>ACTYPE</td>
+                    <td>-</td>
+                    <td>A/C Type [1, 2 3 4] </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>ACW Bus 1 OFF</td>
+                    <td class="highlight">ACWB1</td>
+                    <td>ACW_BUS1</td>
+                    <td>-</td>
+                    <td>ACW Bus 1 OFF </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>ACW Bus 2 OFF</td>
+                    <td class="highlight">ACWB2</td>
+                    <td>ACW_BUS2</td>
+                    <td>-</td>
+                    <td>ACW Bus 2 OFF </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>ACW Generatrice 1 Fault</td>
+                    <td class="highlight">ACWG1</td>
+                    <td>ACW_GEN1</td>
+                    <td>-</td>
+                    <td>ACW Generatrice 1 Fault </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>ACW Generatrice 2 Fault</td>
+                    <td class="highlight">ACWG2</td>
+                    <td>ACW_GEN2</td>
+                    <td>-</td>
+                    <td>ACW Generatrice 2 Fault </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Advisory rate</td>
+                    <td class="highlight">ADRTM</td>
+                    <td>ADRTM</td>
+                    <td>-</td>
+                    <td>Advisory rate </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>De-Icing Airframe FAULT</td>
+                    <td class="highlight">AFRFT</td>
+                    <td>AIRFRAME_FLT</td>
+                    <td>-</td>
+                    <td>De-Icing Airframe FAULT </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>De-Icing Airframe ON</td>
+                    <td class="highlight">AFRON</td>
+                    <td>AIRFRAME</td>
+                    <td>-</td>
+                    <td>De-Icing Airframe ON </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Discrete all gear</td>
+                    <td class="highlight">AGEAR</td>
+                    <td>ALL_GEAR</td>
+                    <td>-</td>
+                    <td>Discrete all gear </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Propeller Anti-Ice 1/2</td>
+                    <td class="highlight">AIPRP</td>
+                    <td>ANTI_ICEPRO1</td>
+                    <td>ANTI_ICEPRO2</td>
+                    <td>Propeller Anti-Ice 1/2 </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>DMU AIR</td>
+                    <td>Air-Ground condition (MAIN_GEAR_SQ)</td>
+                    <td class="highlight">AIR_GROUND</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>Air-Ground condition (MAIN_GEAR_SQ) </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Altitude capture mode</td>
+                    <td class="highlight">ALTCA</td>
+                    <td>ALTCAPT1</td>
+                    <td>ALTCAPT2</td>
+                    <td>Altitude capture mode </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>GPS altitude</td>
+                    <td class="highlight">ALTI</td>
+                    <td>ALTI_GPS1</td>
+                    <td>ALTI_GPS2</td>
+                    <td>GPS altitude </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>AOA1</td>
+                    <td class="highlight">AOAL</td>
+                    <td>AOA_L</td>
+                    <td>-</td>
+                    <td>AOA 1 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>AOA2</td>
+                    <td class="highlight">AOAR</td>
+                    <td>AOA_R</td>
+                    <td>-</td>
+                    <td>AOA 2 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>Cruise Speed Low</td>
+                    <td class="highlight">APMCS</td>
+                    <td>APM_CSL</td>
+                    <td>-</td>
+                    <td>Cruise Speed Low </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM CXa/x60s APM CXth60s</td>
+                    <td class="highlight">APMCX</td>
+                    <td>APMCXAC60S</td>
+                    <td>APMCXTH60S</td>
+                    <td>APM CXa/x60s APM CXth60s </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM CZz APM Gamma</td>
+                    <td class="highlight">APMCZ</td>
+                    <td>APMCZ</td>
+                    <td>APMGAMMA</td>
+                    <td>APM CZz APM Gamma </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM Altitude Capture APM Anti-Icing</td>
+                    <td class="highlight">APMD1</td>
+                    <td>APMALTICAPT</td>
+                    <td>APMANTIICING</td>
+                    <td>APM Altitude Capture APM Anti-Icing </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM De-Icing APM Ice detector</td>
+                    <td class="highlight">APMD2</td>
+                    <td>APMDEICING</td>
+                    <td>APMICEDETECT</td>
+                    <td>APM De-Icing APM Ice detector </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM_ Degraded Perf</td>
+                    <td class="highlight">APMDP</td>
+                    <td>APM_DP</td>
+                    <td>-</td>
+                    <td>APM_ Degraded Perf </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM FAULT discrete coming from FDAU bite (BITE2)</td>
+                    <td class="highlight">APMFA</td>
+                    <td>APM_FAULT</td>
+                    <td>-</td>
+                    <td>APM FAULT discrete coming from FDAU bite (BITE2) </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM Fuel Flow 1+2</td>
+                    <td class="highlight">APMFF</td>
+                    <td>APMFF</td>
+                    <td>-</td>
+                    <td>APM Fuel Flow 1+2 </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM Flaps</td>
+                    <td class="highlight">APMFG</td>
+                    <td>APMFLAPS</td>
+                    <td>-</td>
+                    <td>APM Flaps </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>APM FAULT</td>
+                    <td class="highlight">APMFT</td>
+                    <td>APM_FAULT_CAC</td>
+                    <td>-</td>
+                    <td>APM FAULT </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM IAS</td>
+                    <td class="highlight">APMIA</td>
+                    <td>APMIAS</td>
+                    <td>-</td>
+                    <td>APM IAS </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>Increase Speed</td>
+                    <td class="highlight">APMIS</td>
+                    <td>APM_IS</td>
+                    <td>-</td>
+                    <td>Increase Speed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM JX</td>
+                    <td class="highlight">APMJX</td>
+                    <td>APMJX</td>
+                    <td>-</td>
+                    <td>APM JX </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (BITE)</td>
+                    <td>Maintenance word MPC (APM)</td>
+                    <td class="highlight">APMMW</td>
+                    <td>MWMPC_MSB</td>
+                    <td>MWMPC_LSB</td>
+                    <td>Maintenance word MPC (APM) </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM NP1/NP2</td>
+                    <td class="highlight">APMNP</td>
+                    <td>APMNP1</td>
+                    <td>APMNP2</td>
+                    <td>APM NP1/NP2 </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>APM ON/OFF</td>
+                    <td class="highlight">APMON</td>
+                    <td>APM_APM_ON</td>
+                    <td>-</td>
+                    <td>APM ON/OFF </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM SAT</td>
+                    <td class="highlight">APMSA</td>
+                    <td>APMSAT</td>
+                    <td>-</td>
+                    <td>APM SAT </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APMIASth APM MSIS</td>
+                    <td class="highlight">APMSP</td>
+                    <td>APMIASTH</td>
+                    <td>APMMSIS</td>
+                    <td>APMIASth APM MSIS </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM TAS APM Traction</td>
+                    <td class="highlight">APMTA</td>
+                    <td>APMTAS</td>
+                    <td>APMTRACTION</td>
+                    <td>APM TAS APM Traction </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>APM Test enable discrete</td>
+                    <td class="highlight">APMTE</td>
+                    <td>APM_TEST_EN</td>
+                    <td>-</td>
+                    <td>APM Test enable discrete </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM TQ1/TQ2</td>
+                    <td class="highlight">APMTQ</td>
+                    <td>APMTQ1</td>
+                    <td>APMTQ2</td>
+                    <td>APM TQ1/TQ2 </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM version</td>
+                    <td class="highlight">APMV</td>
+                    <td>APMVERSION</td>
+                    <td>-</td>
+                    <td>APM version </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM TOW APM Weight</td>
+                    <td class="highlight">APMW</td>
+                    <td>APMTOW</td>
+                    <td>APMWEIGHT</td>
+                    <td>APM TOW APM Weight </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>APM altitude pressure</td>
+                    <td class="highlight">APMZP</td>
+                    <td>APMZP</td>
+                    <td>-</td>
+                    <td>APM altitude pressure </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>4096 Ident Code</td>
+                    <td class="highlight">ATCID</td>
+                    <td>ATCID</td>
+                    <td>-</td>
+                    <td>4096 Ident Code </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>ATC_Mode_S_Input_Bus_1</td>
+                    <td class="highlight">ATCS1</td>
+                    <td>ATCS1</td>
+                    <td>-</td>
+                    <td>ATC_Mode_S_Input_Bus_1 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>ATC_Mode_S_Input_Bus_2</td>
+                    <td class="highlight">ATCS2</td>
+                    <td>ATCS2</td>
+                    <td>-</td>
+                    <td>ATC_Mode_S_Input_Bus_2 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Attitude_Input_Bus</td>
+                    <td class="highlight">ATTIN</td>
+                    <td>ATTIN</td>
+                    <td>-</td>
+                    <td>Attitude_Input_Bus </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>PEC</td>
+                    <td>Beta</td>
+                    <td class="highlight">BETA</td>
+                    <td>BETA1</td>
+                    <td>BETA2</td>
+                    <td>Beta </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>Maintenance code EEC1 Maintenance code EEC2</td>
+                    <td class="highlight">BICOE</td>
+                    <td>EEC1_CODE</td>
+                    <td>EEC2_CODE</td>
+                    <td>Maintenance code EEC1 Maintenance code EEC2 </td>
+                    <td class="highlight">45</td>
+                </tr>
+                <tr>
+                    <td>PEC</td>
+                    <td>Maintenance code PEC1 Maintenance code PEC2</td>
+                    <td class="highlight">BICOP</td>
+                    <td>PEC1_CODE</td>
+                    <td>PEC2_CODE</td>
+                    <td>Maintenance code PEC1 Maintenance code PEC2 </td>
+                    <td class="highlight">45</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>TRIM code EEC1 TRIM code EEC2</td>
+                    <td class="highlight">BITRE</td>
+                    <td>EEC1_TRIM</td>
+                    <td>EEC2_TRIM</td>
+                    <td>TRIM code EEC1 TRIM code EEC2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>PEC</td>
+                    <td>TRIM code PEC1 TRIM code PEC2</td>
+                    <td class="highlight">BITRP</td>
+                    <td>PECEEC1_TRIM</td>
+                    <td>PECEEC2_TRIM</td>
+                    <td>TRIM code PEC1 TRIM code PEC2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Brake Pressure 1</td>
+                    <td class="highlight">BKPR1</td>
+                    <td>BKPR1</td>
+                    <td>-</td>
+                    <td>Brake Pressure 1 </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Brake Pressure 2</td>
+                    <td class="highlight">BKPR2</td>
+                    <td>BKPR2</td>
+                    <td>-</td>
+                    <td>Brake Pressure 2 </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Brake Pressure 3</td>
+                    <td class="highlight">BKPR3</td>
+                    <td>BKPR3</td>
+                    <td>-</td>
+                    <td>Brake Pressure 3 </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Brake Pressure 4</td>
+                    <td class="highlight">BKPR4</td>
+                    <td>BKPR4</td>
+                    <td>-</td>
+                    <td>Brake Pressure 4 </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Eng Bleed Valve Position LH</td>
+                    <td class="highlight">BLVLL</td>
+                    <td>BL_VALVE_L</td>
+                    <td>-</td>
+                    <td>Eng Bleed Valve Position LH </td>
+                    <td class="highlight">36</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Eng Bleed Valve Position RH</td>
+                    <td class="highlight">BLVLR</td>
+                    <td>BL_VALVE_R</td>
+                    <td>-</td>
+                    <td>Eng Bleed Valve Position RH </td>
+                    <td class="highlight">36</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Boost PW127M</td>
+                    <td class="highlight">BOOST</td>
+                    <td>BOOST_PW127M</td>
+                    <td>-</td>
+                    <td>Boost PW127M </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (VOR)</td>
+                    <td>VOR_bearing</td>
+                    <td class="highlight">BRG</td>
+                    <td>BRG1</td>
+                    <td>BRG2</td>
+                    <td>VOR_bearing </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>BITE_Test_Inhibit</td>
+                    <td class="highlight">BTINH</td>
+                    <td>BTINH</td>
+                    <td>-</td>
+                    <td>BITE_Test_Inhibit </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 1 P/N part 1&2</td>
+                    <td class="highlight">C11PN</td>
+                    <td>ENG1_C1_PN1</td>
+                    <td>ENG1_C1_PN2</td>
+                    <td>EEC Engine left LCF Componant 1 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 1 S/N part 1&2</td>
+                    <td class="highlight">C11SN</td>
+                    <td>ENG1_C1_SN1</td>
+                    <td>ENG1_C1_SN2</td>
+                    <td>EEC Engine left LCF Componant 1 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 1 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C11TC</td>
+                    <td>ENG1_C1_TCYC</td>
+                    <td>ENG1_C1_RL</td>
+                    <td>EEC Engine left LCF Componant 1 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 2 P/N part 1&2</td>
+                    <td class="highlight">C12PN</td>
+                    <td>ENG1_C2_PN1</td>
+                    <td>ENG1_C2_PN2</td>
+                    <td>EEC Engine left LCF Componant 2 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 2 S/N part 1&2</td>
+                    <td class="highlight">C12SN</td>
+                    <td>ENG1_C2_SN1</td>
+                    <td>ENG1_C2_SN2</td>
+                    <td>EEC Engine left LCF Componant 2 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 2 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C12TC</td>
+                    <td>ENG1_C2_TCYC</td>
+                    <td>ENG1_C2_RL</td>
+                    <td>EEC Engine left LCF Componant 2 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 3 P/N part 1&2</td>
+                    <td class="highlight">C13PN</td>
+                    <td>ENG1_C3_PN1</td>
+                    <td>ENG1_C3_PN2</td>
+                    <td>EEC Engine left LCF Componant 3 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 3 S/N part 1&2</td>
+                    <td class="highlight">C13SN</td>
+                    <td>ENG1_C3_SN1</td>
+                    <td>ENG1_C3_SN2</td>
+                    <td>EEC Engine left LCF Componant 3 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 3 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C13TC</td>
+                    <td>ENG1_C3_TCYC</td>
+                    <td>ENG1_C3_RL</td>
+                    <td>EEC Engine left LCF Componant 3 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 4 P/N part 1&2</td>
+                    <td class="highlight">C14PN</td>
+                    <td>ENG1_C4_PN1</td>
+                    <td>ENG1_C4_PN2</td>
+                    <td>EEC Engine left LCF Componant 4 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 4 S/N part 1&2</td>
+                    <td class="highlight">C14SN</td>
+                    <td>ENG1_C4_SN1</td>
+                    <td>ENG1_C4_SN2</td>
+                    <td>EEC Engine left LCF Componant 4 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 4 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C14TC</td>
+                    <td>ENG1_C4_TCYC</td>
+                    <td>ENG1_C4_RL</td>
+                    <td>EEC Engine left LCF Componant 4 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 5 P/N part 1&2</td>
+                    <td class="highlight">C15PN</td>
+                    <td>ENG1_C5_PN1</td>
+                    <td>ENG1_C5_PN2</td>
+                    <td>EEC Engine left LCF Componant 5 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 5 S/N part 1&2</td>
+                    <td class="highlight">C15SN</td>
+                    <td>ENG1_C5_SN1</td>
+                    <td>ENG1_C5_SN2</td>
+                    <td>EEC Engine left LCF Componant 5 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 5 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C15TC</td>
+                    <td>ENG1_C5_TCYC</td>
+                    <td>ENG1_C5_RL</td>
+                    <td>EEC Engine left LCF Componant 5 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 6 P/N part 1&2</td>
+                    <td class="highlight">C16PN</td>
+                    <td>ENG1_C6_PN1</td>
+                    <td>ENG1_C6_PN2</td>
+                    <td>EEC Engine left LCF Componant 6 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 6 S/N part 1&2</td>
+                    <td class="highlight">C16SN</td>
+                    <td>ENG1_C6_SN1</td>
+                    <td>ENG1_C6_SN2</td>
+                    <td>EEC Engine left LCF Componant 6 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 6 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C16TC</td>
+                    <td>ENG1_C6_TCYC</td>
+                    <td>ENG1_C6_RL</td>
+                    <td>EEC Engine left LCF Componant 6 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 7 P/N part 1&2</td>
+                    <td class="highlight">C17PN</td>
+                    <td>ENG1_C7_PN1</td>
+                    <td>ENG1_C7_PN2</td>
+                    <td>EEC Engine left LCF Componant 7 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 7 S/N part 1&2</td>
+                    <td class="highlight">C17SN</td>
+                    <td>ENG1_C7_SN1</td>
+                    <td>ENG1_C7_SN2</td>
+                    <td>EEC Engine left LCF Componant 7 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 7 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C17TC</td>
+                    <td>ENG1_C7_TCYC</td>
+                    <td>ENG1_C7_RL</td>
+                    <td>EEC Engine left LCF Componant 7 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 8 P/N part 1&2</td>
+                    <td class="highlight">C18PN</td>
+                    <td>ENG1_C8_PN1</td>
+                    <td>ENG1_C8_PN2</td>
+                    <td>EEC Engine left LCF Componant 8 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 8 S/N part 1&2</td>
+                    <td class="highlight">C18SN</td>
+                    <td>ENG1_C8_SN1</td>
+                    <td>ENG1_C8_SN2</td>
+                    <td>EEC Engine left LCF Componant 8 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 8 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C18TC</td>
+                    <td>ENG1_C8_TCYC</td>
+                    <td>ENG1_C8_RL</td>
+                    <td>EEC Engine left LCF Componant 8 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 9 P/N part 1&2</td>
+                    <td class="highlight">C19PN</td>
+                    <td>ENG1_C9_PN1</td>
+                    <td>ENG1_C9_PN2</td>
+                    <td>EEC Engine left LCF Componant 9 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 9 S/N part 1&2</td>
+                    <td class="highlight">C19SN</td>
+                    <td>ENG1_C9_SN1</td>
+                    <td>ENG1_C9_SN2</td>
+                    <td>EEC Engine left LCF Componant 9 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left LCF Componant 9 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C19TC</td>
+                    <td>ENG1_C9_TCYC</td>
+                    <td>ENG1_C9_RL</td>
+                    <td>EEC Engine left LCF Componant 9 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 1 P/N part 1&2</td>
+                    <td class="highlight">C21PN</td>
+                    <td>ENG2_C1_PN1</td>
+                    <td>ENG2_C1_PN2</td>
+                    <td>EEC Engine right LCF Componant 1 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 1 S/N part 1&2</td>
+                    <td class="highlight">C21SN</td>
+                    <td>ENG2_C1_SN1</td>
+                    <td>ENG2_C1_SN2</td>
+                    <td>EEC Engine right LCF Componant 1 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 1 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C21TC</td>
+                    <td>ENG2_C1_TCYC</td>
+                    <td>ENG2_C1_RL</td>
+                    <td>EEC Engine right LCF Componant 1 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 2 P/N part 1&2</td>
+                    <td class="highlight">C22PN</td>
+                    <td>ENG2_C2_PN1</td>
+                    <td>ENG2_C2_PN2</td>
+                    <td>EEC Engine right LCF Componant 2 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 2 S/N part 1&2</td>
+                    <td class="highlight">C22SN</td>
+                    <td>ENG2_C2_SN1</td>
+                    <td>ENG2_C2_SN2</td>
+                    <td>EEC Engine right LCF Componant 2 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 2 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C22TC</td>
+                    <td>ENG2_C2_TCYC</td>
+                    <td>ENG2_C2_RL</td>
+                    <td>EEC Engine right LCF Componant 2 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 3 P/N part 1&2</td>
+                    <td class="highlight">C23PN</td>
+                    <td>ENG2_C3_PN1</td>
+                    <td>ENG2_C3_PN2</td>
+                    <td>EEC Engine right LCF Componant 3 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 3 S/N part 1&2</td>
+                    <td class="highlight">C23SN</td>
+                    <td>ENG2_C3_SN1</td>
+                    <td>ENG2_C3_SN2</td>
+                    <td>EEC Engine right LCF Componant 3 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 3 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C23TC</td>
+                    <td>ENG2_C3_TCYC</td>
+                    <td>ENG2_C3_RL</td>
+                    <td>EEC Engine right LCF Componant 3 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 4 P/N part 1&2</td>
+                    <td class="highlight">C24PN</td>
+                    <td>ENG2_C4_PN1</td>
+                    <td>ENG2_C4_PN2</td>
+                    <td>EEC Engine right LCF Componant 4 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 4 S/N part 1&2</td>
+                    <td class="highlight">C24SN</td>
+                    <td>ENG2_C4_SN1</td>
+                    <td>ENG2_C4_SN2</td>
+                    <td>EEC Engine right LCF Componant 4 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 4 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C24TC</td>
+                    <td>ENG2_C4_TCYC</td>
+                    <td>ENG2_C4_RL</td>
+                    <td>EEC Engine right LCF Componant 4 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 5 P/N part 1&2</td>
+                    <td class="highlight">C25PN</td>
+                    <td>ENG2_C5_PN1</td>
+                    <td>ENG2_C5_PN2</td>
+                    <td>EEC Engine right LCF Componant 5 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 5 S/N part 1&2</td>
+                    <td class="highlight">C25SN</td>
+                    <td>ENG2_C5_SN1</td>
+                    <td>ENG2_C5_SN2</td>
+                    <td>EEC Engine right LCF Componant 5 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 5 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C25TC</td>
+                    <td>ENG2_C5_TCYC</td>
+                    <td>ENG2_C5_RL</td>
+                    <td>EEC Engine right LCF Componant 5 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 6 P/N part 1&2</td>
+                    <td class="highlight">C26PN</td>
+                    <td>ENG2_C6_PN1</td>
+                    <td>ENG2_C6_PN2</td>
+                    <td>EEC Engine right LCF Componant 6 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 6 S/N part 1&2</td>
+                    <td class="highlight">C26SN</td>
+                    <td>ENG2_C6_SN1</td>
+                    <td>ENG2_C6_SN2</td>
+                    <td>EEC Engine right LCF Componant 6 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 6 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C26TC</td>
+                    <td>ENG2_C6_TCYC</td>
+                    <td>ENG2_C6_RL</td>
+                    <td>EEC Engine right LCF Componant 6 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 7 P/N part 1&2</td>
+                    <td class="highlight">C27PN</td>
+                    <td>ENG2_C7_PN1</td>
+                    <td>ENG2_C7_PN2</td>
+                    <td>EEC Engine right LCF Componant 7 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 7 S/N part 1&2</td>
+                    <td class="highlight">C27SN</td>
+                    <td>ENG2_C7_SN1</td>
+                    <td>ENG2_C7_SN2</td>
+                    <td>EEC Engine right LCF Componant 7 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 7 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C27TC</td>
+                    <td>ENG2_C7_TCYC</td>
+                    <td>ENG2_C7_RL</td>
+                    <td>EEC Engine right LCF Componant 7 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 8 P/N part 1&2</td>
+                    <td class="highlight">C28PN</td>
+                    <td>ENG2_C8_PN1</td>
+                    <td>ENG2_C8_PN2</td>
+                    <td>EEC Engine right LCF Componant 8 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 8 S/N part 1&2</td>
+                    <td class="highlight">C28SN</td>
+                    <td>ENG2_C8_SN1</td>
+                    <td>ENG2_C8_SN2</td>
+                    <td>EEC Engine right LCF Componant 8 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 8 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C28TC</td>
+                    <td>ENG2_C8_TCYC</td>
+                    <td>ENG2_C8_RL</td>
+                    <td>EEC Engine right LCF Componant 8 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 9 P/N part 1&2</td>
+                    <td class="highlight">C29PN</td>
+                    <td>ENG2_C9_PN1</td>
+                    <td>ENG2_C9_PN2</td>
+                    <td>EEC Engine right LCF Componant 9 P/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 9 S/N part 1&2</td>
+                    <td class="highlight">C29SN</td>
+                    <td>ENG2_C9_SN1</td>
+                    <td>ENG2_C9_SN2</td>
+                    <td>EEC Engine right LCF Componant 9 S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right LCF Componant 9 Total Cycles & Remaining Life</td>
+                    <td class="highlight">C29TC</td>
+                    <td>ENG2_C9_TCYC</td>
+                    <td>ENG2_C9_RL</td>
+                    <td>EEC Engine right LCF Componant 9 Total Cycles & Remaining Life </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>ADC selection Captain</td>
+                    <td class="highlight">CADC</td>
+                    <td>CADC1</td>
+                    <td>CADC2</td>
+                    <td>ADC selection Captain </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>AHRS selection Captain</td>
+                    <td class="highlight">CAHR</td>
+                    <td>CAHR1</td>
+                    <td>CAHR2</td>
+                    <td>AHRS selection Captain </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>COMBINED_CONTROL</td>
+                    <td class="highlight">CCTL</td>
+                    <td>CCTL</td>
+                    <td>-</td>
+                    <td>COMBINED_CONTROL </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Current detector Left</td>
+                    <td class="highlight">CDL</td>
+                    <td>CD_L</td>
+                    <td>-</td>
+                    <td>Current detector Left </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Current detector Right</td>
+                    <td class="highlight">CDR</td>
+                    <td>CD_R</td>
+                    <td>-</td>
+                    <td>Current detector Right </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>CFDIU_Input_Bus</td>
+                    <td class="highlight">CFDIU</td>
+                    <td>CFDIU</td>
+                    <td>-</td>
+                    <td>CFDIU_Input_Bus </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>CLA Fuel Shut Off</td>
+                    <td class="highlight">CLASO</td>
+                    <td>CLA1_FUELOFF</td>
+                    <td>CLA2_FUELOFF</td>
+                    <td>CLA Fuel Shut Off </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>CAPT LH Pedal Brake Application</td>
+                    <td class="highlight">CLBK</td>
+                    <td>CP_L_BK</td>
+                    <td>-</td>
+                    <td>CAPT LH Pedal Brake Application </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>TCAS Fault Summary Word</td>
+                    <td class="highlight">CMDWA</td>
+                    <td>CMDWA</td>
+                    <td>-</td>
+                    <td>TCAS Fault Summary Word </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Effort Pitch Axis (Capt Down)</td>
+                    <td class="highlight">CNDN</td>
+                    <td>EF_CAP_N_DO</td>
+                    <td>-</td>
+                    <td>Effort Pitch Axis (Capt Down) </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Effort Pitch Axis (Capt Up)</td>
+                    <td class="highlight">CNUP</td>
+                    <td>EF_CAP_N_UP</td>
+                    <td>-</td>
+                    <td>Effort Pitch Axis (Capt Up) </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (FTU)</td>
+                    <td>Pitch Captain Axis Effort</td>
+                    <td class="highlight">CPEF</td>
+                    <td>CPEF</td>
+                    <td>-</td>
+                    <td>Pitch Captain Axis Effort </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Captain Probes De-Ice Selection</td>
+                    <td class="highlight">CPRB</td>
+                    <td>CP_PRB_DEICE</td>
+                    <td>-</td>
+                    <td>Captain Probes De-Ice Selection </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Down Command Captain</td>
+                    <td class="highlight">CPTD</td>
+                    <td>CP_TRIM_DOWN</td>
+                    <td>-</td>
+                    <td>Pitch Trim Down Command Captain </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Up Command Captain</td>
+                    <td class="highlight">CPTU</td>
+                    <td>CP_TRIM_UP</td>
+                    <td>-</td>
+                    <td>Pitch Trim Up Command Captain </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>CAPT RH Pedal Brake Application</td>
+                    <td class="highlight">CRBK</td>
+                    <td>CP_R_BK</td>
+                    <td>-</td>
+                    <td>CAPT RH Pedal Brake Application </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Drift angle</td>
+                    <td class="highlight">DA</td>
+                    <td>DRIFT_ANGLE1</td>
+                    <td>DRIFT_ANGLE2</td>
+                    <td>Drift angle </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (Date)</td>
+                    <td>Date (GPS/CLOCK/DMU/RTC)</td>
+                    <td class="highlight">DATE</td>
+                    <td>FDAU_DATE</td>
+                    <td>-</td>
+                    <td>Date (GPS/CLOCK/DMU/RTC) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>DC 1 BUS STATUS</td>
+                    <td class="highlight">DC1BS</td>
+                    <td>DC_BUS1</td>
+                    <td>-</td>
+                    <td>DC 1 BUS STATUS </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>DC 2 BUS STATUS</td>
+                    <td class="highlight">DC2BS</td>
+                    <td>DC_BUS2</td>
+                    <td>-</td>
+                    <td>DC 2 BUS STATUS </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>DC Bus 1</td>
+                    <td class="highlight">DCB1</td>
+                    <td>DC_B1</td>
+                    <td>-</td>
+                    <td>DC Bus 1 </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>DC Bus 2</td>
+                    <td class="highlight">DCB2</td>
+                    <td>DC_B2</td>
+                    <td>-</td>
+                    <td>DC Bus 2 </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>DC Emergency Bus</td>
+                    <td class="highlight">DCEMR</td>
+                    <td>DCEMR</td>
+                    <td>-</td>
+                    <td>DC Emergency Bus </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>DC Essential Bus 1</td>
+                    <td class="highlight">DCES1</td>
+                    <td>DCES1</td>
+                    <td>-</td>
+                    <td>DC Essential Bus 1 </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>DC Essential Bus 2</td>
+                    <td class="highlight">DCES2</td>
+                    <td>DCES2</td>
+                    <td>-</td>
+                    <td>DC Essential Bus 2 </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>DC Generatrice 1 Fault</td>
+                    <td class="highlight">DCG1</td>
+                    <td>DC_GEN1</td>
+                    <td>-</td>
+                    <td>DC Generatrice 1 Fault </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>DC Generatrice 2 Fault</td>
+                    <td class="highlight">DCG2</td>
+                    <td>DC_GEN2</td>
+                    <td>-</td>
+                    <td>DC Generatrice 2 Fault </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>DC Generatrice Utilities 1&2</td>
+                    <td class="highlight">DCGUT</td>
+                    <td>DC_GENUT</td>
+                    <td>-</td>
+                    <td>DC Generatrice Utilities 1&2 </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>DC STBY Bus OFF</td>
+                    <td class="highlight">DCSTY</td>
+                    <td>DC_STANDBY</td>
+                    <td>-</td>
+                    <td>DC STBY Bus OFF </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>De-Icing Engine 1 & 2 Boots Fault</td>
+                    <td class="highlight">DIENG</td>
+                    <td>DEICE_ENG1</td>
+                    <td>DEICE_ENG2</td>
+                    <td>De-Icing Engine 1 & 2 Boots Fault </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Horns Rudder & LH Elevator De-Ice</td>
+                    <td class="highlight">DILEL</td>
+                    <td>DEICE_ELV_L</td>
+                    <td>-</td>
+                    <td>Horns Rudder & LH Elevator De-Ice </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>LH Windshield De-Ice</td>
+                    <td class="highlight">DILWI</td>
+                    <td>WIND_DEICE_L</td>
+                    <td>-</td>
+                    <td>LH Windshield De-Ice </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>De-Ice Propeller Fault 1 & 2</td>
+                    <td class="highlight">DIPRP</td>
+                    <td>DEICE_PROP1</td>
+                    <td>DEICE_PROP2</td>
+                    <td>De-Ice Propeller Fault 1 & 2 </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Horns Aileron & RH Elevator De-Ice</td>
+                    <td class="highlight">DIREL</td>
+                    <td>DEICE_ELV_R</td>
+                    <td>-</td>
+                    <td>Horns Aileron & RH Elevator De-Ice </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>RH Windshield De-Ice</td>
+                    <td class="highlight">DIRWI</td>
+                    <td>WIND_DEICE_R</td>
+                    <td>-</td>
+                    <td>RH Windshield De-Ice </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (DME)</td>
+                    <td>DME Distance</td>
+                    <td class="highlight">DMED</td>
+                    <td>L_DME_DIS1</td>
+                    <td>L_DME_DIS2</td>
+                    <td>DME Distance </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>DOWN_ADVISORY</td>
+                    <td class="highlight">DNAD</td>
+                    <td>DNAD</td>
+                    <td>-</td>
+                    <td>DOWN_ADVISORY </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_1</td>
+                    <td class="highlight">DRW1</td>
+                    <td>DRW1L</td>
+                    <td>DRW1R</td>
+                    <td>Detection_Red_Warning_1 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_10</td>
+                    <td class="highlight">DRW10</td>
+                    <td>DRW10L</td>
+                    <td>DRW10R</td>
+                    <td>Detection_Red_Warning_10 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_11</td>
+                    <td class="highlight">DRW11</td>
+                    <td>DRW11L</td>
+                    <td>DRW11R</td>
+                    <td>Detection_Red_Warning_11 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_12</td>
+                    <td class="highlight">DRW12</td>
+                    <td>DRW12L</td>
+                    <td>DRW12R</td>
+                    <td>Detection_Red_Warning_12 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_13</td>
+                    <td class="highlight">DRW13</td>
+                    <td>DRW13L</td>
+                    <td>DRW13R</td>
+                    <td>Detection_Red_Warning_13 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_14</td>
+                    <td class="highlight">DRW14</td>
+                    <td>DRW14L</td>
+                    <td>DRW14R</td>
+                    <td>Detection_Red_Warning_14 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_15</td>
+                    <td class="highlight">DRW15</td>
+                    <td>DRW15L</td>
+                    <td>DRW15R</td>
+                    <td>Detection_Red_Warning_15 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_16</td>
+                    <td class="highlight">DRW16</td>
+                    <td>DRW16L</td>
+                    <td>DRW16R</td>
+                    <td>Detection_Red_Warning_16 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_17</td>
+                    <td class="highlight">DRW17</td>
+                    <td>DRW17L</td>
+                    <td>DRW17R</td>
+                    <td>Detection_Red_Warning_17 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_18</td>
+                    <td class="highlight">DRW18</td>
+                    <td>DRW18L</td>
+                    <td>DRW18R</td>
+                    <td>Detection_Red_Warning_18 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_19</td>
+                    <td class="highlight">DRW19</td>
+                    <td>DRW19L</td>
+                    <td>DRW19R</td>
+                    <td>Detection_Red_Warning_19 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_2</td>
+                    <td class="highlight">DRW2</td>
+                    <td>DRW2L</td>
+                    <td>DRW2R</td>
+                    <td>Detection_Red_Warning_2 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_20</td>
+                    <td class="highlight">DRW20</td>
+                    <td>DRW20L</td>
+                    <td>DRW20R</td>
+                    <td>Detection_Red_Warning_20 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_21</td>
+                    <td class="highlight">DRW21</td>
+                    <td>DRW21L</td>
+                    <td>DRW21R</td>
+                    <td>Detection_Red_Warning_21 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_22</td>
+                    <td class="highlight">DRW22</td>
+                    <td>DRW22L</td>
+                    <td>DRW22R</td>
+                    <td>Detection_Red_Warning_22 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_23</td>
+                    <td class="highlight">DRW23</td>
+                    <td>DRW23L</td>
+                    <td>DRW23R</td>
+                    <td>Detection_Red_Warning_23 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_24</td>
+                    <td class="highlight">DRW24</td>
+                    <td>DRW24L</td>
+                    <td>DRW24R</td>
+                    <td>Detection_Red_Warning_24 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_25</td>
+                    <td class="highlight">DRW25</td>
+                    <td>DRW25L</td>
+                    <td>DRW25R</td>
+                    <td>Detection_Red_Warning_25 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_26</td>
+                    <td class="highlight">DRW26</td>
+                    <td>DRW26L</td>
+                    <td>DRW26R</td>
+                    <td>Detection_Red_Warning_26 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_27</td>
+                    <td class="highlight">DRW27</td>
+                    <td>DRW27L</td>
+                    <td>DRW27R</td>
+                    <td>Detection_Red_Warning_27 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_28</td>
+                    <td class="highlight">DRW28</td>
+                    <td>DRW28L</td>
+                    <td>DRW28R</td>
+                    <td>Detection_Red_Warning_28 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_29</td>
+                    <td class="highlight">DRW29</td>
+                    <td>DRW29L</td>
+                    <td>DRW29R</td>
+                    <td>Detection_Red_Warning_29 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_3</td>
+                    <td class="highlight">DRW3</td>
+                    <td>DRW3L</td>
+                    <td>DRW3R</td>
+                    <td>Detection_Red_Warning_3 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_30</td>
+                    <td class="highlight">DRW30</td>
+                    <td>DRW30L</td>
+                    <td>DRW30R</td>
+                    <td>Detection_Red_Warning_30 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_31</td>
+                    <td class="highlight">DRW31</td>
+                    <td>DRW31L</td>
+                    <td>DRW31R</td>
+                    <td>Detection_Red_Warning_31 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_4</td>
+                    <td class="highlight">DRW4</td>
+                    <td>DRW4L</td>
+                    <td>DRW4R</td>
+                    <td>Detection_Red_Warning_4 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_5</td>
+                    <td class="highlight">DRW5</td>
+                    <td>DRW5L</td>
+                    <td>DRW5R</td>
+                    <td>Detection_Red_Warning_5 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_6</td>
+                    <td class="highlight">DRW6</td>
+                    <td>DRW6L</td>
+                    <td>DRW6R</td>
+                    <td>Detection_Red_Warning_6 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_7</td>
+                    <td class="highlight">DRW7</td>
+                    <td>DRW7L</td>
+                    <td>DRW7R</td>
+                    <td>Detection_Red_Warning_7 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_8</td>
+                    <td class="highlight">DRW8</td>
+                    <td>DRW8L</td>
+                    <td>DRW8R</td>
+                    <td>Detection_Red_Warning_8 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Detection_Red_Warning_9</td>
+                    <td class="highlight">DRW9</td>
+                    <td>DRW9L</td>
+                    <td>DRW9R</td>
+                    <td>Detection_Red_Warning_9 </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Desired Track</td>
+                    <td class="highlight">DTK</td>
+                    <td>DTK1</td>
+                    <td>DTK2</td>
+                    <td>Desired Track </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Distance to Missed App Point</td>
+                    <td class="highlight">DTM</td>
+                    <td>DTM1</td>
+                    <td>DTM2</td>
+                    <td>Distance to Missed App Point </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU)</td>
+                    <td>DU1 status</td>
+                    <td class="highlight">DU1S</td>
+                    <td>DU1S</td>
+                    <td>-</td>
+                    <td>DU 1 Status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU)</td>
+                    <td>DU2 status</td>
+                    <td class="highlight">DU2S</td>
+                    <td>DU2S</td>
+                    <td>-</td>
+                    <td>DU 2 Status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU)</td>
+                    <td>DU3 status</td>
+                    <td class="highlight">DU3S</td>
+                    <td>DU3S</td>
+                    <td>-</td>
+                    <td>DU 3 Status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU)</td>
+                    <td>DU4 status</td>
+                    <td class="highlight">DU4S</td>
+                    <td>DU4S</td>
+                    <td>-</td>
+                    <td>DU 4 Status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU)</td>
+                    <td>DU5 status</td>
+                    <td class="highlight">DU5S</td>
+                    <td>DU5S</td>
+                    <td>-</td>
+                    <td>DU 5 Status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left Flight Time as PW127M</td>
+                    <td class="highlight">E1MRT</td>
+                    <td>ENG1_127M_FH</td>
+                    <td>-</td>
+                    <td>EEC Engine left Flight Time as PW127M </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left number of flights</td>
+                    <td class="highlight">E1NFL</td>
+                    <td>ENG1_NFLIGHT</td>
+                    <td>-</td>
+                    <td>EEC Engine left number of flights </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left number of starts</td>
+                    <td class="highlight">E1NST</td>
+                    <td>ENG1_NSTARTS</td>
+                    <td>-</td>
+                    <td>EEC Engine left number of starts </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left Reduction Gear Box S/N part 1&2</td>
+                    <td class="highlight">E1RGB</td>
+                    <td>ENG1_RGB_SN1</td>
+                    <td>ENG1_RGB_SN2</td>
+                    <td>EEC Engine left Reduction Gear Box S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left S/N part 1&2</td>
+                    <td class="highlight">E1SN</td>
+                    <td>ENG1_SN1</td>
+                    <td>ENG1_SN2</td>
+                    <td>EEC Engine left S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left Turbo Machine S/N part 1&2</td>
+                    <td class="highlight">E1TM</td>
+                    <td>ENG1_TM_SN1</td>
+                    <td>ENG1_TM_SN2</td>
+                    <td>EEC Engine left Turbo Machine S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine left Total Flight Time all engine models</td>
+                    <td class="highlight">E1TRT</td>
+                    <td>ENG1_TOT_FH</td>
+                    <td>-</td>
+                    <td>EEC Engine left Total Flight Time all engine models </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right Flight Time as PW127M</td>
+                    <td class="highlight">E2MRT</td>
+                    <td>ENG2_127M_FH</td>
+                    <td>-</td>
+                    <td>EEC Engine right Flight Time as PW127M </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right number of flights</td>
+                    <td class="highlight">E2NFL</td>
+                    <td>ENG2_NFLIGHT</td>
+                    <td>-</td>
+                    <td>EEC Engine right number of flights </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right number of starts</td>
+                    <td class="highlight">E2NST</td>
+                    <td>ENG2_NSTARTS</td>
+                    <td>-</td>
+                    <td>EEC Engine right number of starts </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right Reduction Gear Box S/N part 1&2</td>
+                    <td class="highlight">E2RGB</td>
+                    <td>ENG2_RGB_SN1</td>
+                    <td>ENG2_RGB_SN2</td>
+                    <td>EEC Engine right Reduction Gear Box S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right S/N part 1&2</td>
+                    <td class="highlight">E2SN</td>
+                    <td>ENG2_SN1</td>
+                    <td>ENG2_SN2</td>
+                    <td>EEC Engine right S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right Turbo Machine S/N part 1&2</td>
+                    <td class="highlight">E2TM</td>
+                    <td>ENG2_TM_SN1</td>
+                    <td>ENG2_TM_SN2</td>
+                    <td>EEC Engine right Turbo Machine S/N part 1&2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>EEC Engine right Total Flight Time all engine models</td>
+                    <td class="highlight">E2TRT</td>
+                    <td>ENG2_TOT_FH</td>
+                    <td>-</td>
+                    <td>EEC Engine right Total Flight Time all engine models </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>EEC 1 Fault</td>
+                    <td class="highlight">EEC1F</td>
+                    <td>EEC1_FAULT</td>
+                    <td>-</td>
+                    <td>EEC 1 Fault </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>EEC 2 Fault</td>
+                    <td class="highlight">EEC2F</td>
+                    <td>EEC2_FAULT</td>
+                    <td>-</td>
+                    <td>EEC 2 Fault </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>ENG mode 1 Left</td>
+                    <td class="highlight">ENGM1</td>
+                    <td>ENG_MOD1_L</td>
+                    <td>ENG_MOD1_R</td>
+                    <td>ENG mode 1 Left </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>ENG mode 2 Left</td>
+                    <td class="highlight">ENGM2</td>
+                    <td>ENG_MOD2_L</td>
+                    <td>ENG_MOD2_R</td>
+                    <td>ENG mode 2 Left </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Eng Overtemp Left / Right</td>
+                    <td class="highlight">ENOVT</td>
+                    <td>ENG_OVERT_L</td>
+                    <td>ENG_OVERT_R</td>
+                    <td>Eng Overtemp Left / Right </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>FMS Estimated Position Error</td>
+                    <td class="highlight">EPE</td>
+                    <td>EPE1</td>
+                    <td>EPE2</td>
+                    <td>FMS Estimated Position Error </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Event Marker</td>
+                    <td class="highlight">EVMKR</td>
+                    <td>EVENT</td>
+                    <td>-</td>
+                    <td>Event Marker </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>E/W velocity</td>
+                    <td class="highlight">EWVEL</td>
+                    <td>EWVEL1</td>
+                    <td>EWVEL2</td>
+                    <td>E/W velocity </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FCU</td>
+                    <td>FCU configuration</td>
+                    <td class="highlight">FCUC</td>
+                    <td>FCU_CFG_L</td>
+                    <td>FCU_CFG_R</td>
+                    <td>FCU configuration </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>DMU (FCU)</td>
+                    <td>Fuel Flow (normalized in Kg)</td>
+                    <td class="highlight">FF</td>
+                    <td>FF_L</td>
+                    <td>FF_R</td>
+                    <td>Fuel Flow (normalized in Kg) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FCU</td>
+                    <td>Fuel Flow (KPH)</td>
+                    <td class="highlight">FFKH</td>
+                    <td>FF_KG_L</td>
+                    <td>FF_KG_R</td>
+                    <td>Fuel Flow (KPH) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FCU</td>
+                    <td>Fuel Flow (PPH)</td>
+                    <td class="highlight">FFPH</td>
+                    <td>FF_LBS_L</td>
+                    <td>FF_LBS_R</td>
+                    <td>Fuel Flow (PPH) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Flight count (computed parameter)</td>
+                    <td class="highlight">FLCNT</td>
+                    <td>FLCNT</td>
+                    <td>-</td>
+                    <td>Flight count (computed parameter) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Flap Command 0°</td>
+                    <td class="highlight">FLP0</td>
+                    <td>FLAP_0</td>
+                    <td>-</td>
+                    <td>Flap Command 0° </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Flap Command 15°</td>
+                    <td class="highlight">FLP15</td>
+                    <td>FLAP_15</td>
+                    <td>-</td>
+                    <td>Flap Command 15° </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Flap Command 25°/28°</td>
+                    <td class="highlight">FLP28</td>
+                    <td>FLAP_28</td>
+                    <td>-</td>
+                    <td>Flap Command 25°/28° </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Flap Command 33°</td>
+                    <td class="highlight">FLP33</td>
+                    <td>FLAP_33</td>
+                    <td>-</td>
+                    <td>Flap Command 33° </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Trailing Edge Flap Assym</td>
+                    <td class="highlight">FLPAS</td>
+                    <td>FLAP_ASSY</td>
+                    <td>-</td>
+                    <td>Trailing Edge Flap Assym </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Computed Flight Number</td>
+                    <td class="highlight">FLT</td>
+                    <td>FLINUM</td>
+                    <td>-</td>
+                    <td>Computed Flight Number </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Flight Number (characters 1 & 2)</td>
+                    <td class="highlight">FLT1</td>
+                    <td>FLINUM1</td>
+                    <td>FLINUM2</td>
+                    <td>Flight Number (characters 1 & 2) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Flight Number (characters 3 & 4)</td>
+                    <td class="highlight">FLT2</td>
+                    <td>FLINUM3</td>
+                    <td>FLINUM4</td>
+                    <td>Flight Number (characters 3 & 4) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Flight Number (characters 5 & 6)</td>
+                    <td class="highlight">FLT3</td>
+                    <td>FLINUM5</td>
+                    <td>FLINUM6</td>
+                    <td>Flight Number (characters 5 & 6) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Flight Number (characters 7 & 8)</td>
+                    <td class="highlight">FLT4</td>
+                    <td>FLINUM7</td>
+                    <td>FLINUM8</td>
+                    <td>Flight Number (characters 7 & 8) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DU/FMS)</td>
+                    <td>Flight Number (characters 9 & 10)</td>
+                    <td class="highlight">FLT5</td>
+                    <td>FLINUM9</td>
+                    <td>FLINUM10</td>
+                    <td>Flight Number (characters 9 & 10) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Flight mode (computed parameter)</td>
+                    <td class="highlight">FM</td>
+                    <td>FLIMOD</td>
+                    <td>-</td>
+                    <td>Flight mode (computed parameter) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>ADC selection F/O</td>
+                    <td class="highlight">FOADC</td>
+                    <td>FOADC1</td>
+                    <td>FOADC2</td>
+                    <td>ADC selection F/O </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>AHRS selection F/O</td>
+                    <td class="highlight">FOAHR</td>
+                    <td>FOAHRS1</td>
+                    <td>FOAHRS2</td>
+                    <td>AHRS selection F/O </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>F/O LH Pedal Brake Application</td>
+                    <td class="highlight">FOLBK</td>
+                    <td>PBK_FO_L</td>
+                    <td>-</td>
+                    <td>F/O LH Pedal Brake Application </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Effort Pitch Axis (F/O Down)</td>
+                    <td class="highlight">FONDN</td>
+                    <td>EF_FO_N_DO</td>
+                    <td>-</td>
+                    <td>Effort Pitch Axis (F/O Down) </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Effort Pitch Axis (F/O Up)</td>
+                    <td class="highlight">FONUP</td>
+                    <td>EF_FO_N_UP</td>
+                    <td>-</td>
+                    <td>Effort Pitch Axis (F/O Up) </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (FTU)</td>
+                    <td>Pitch F/O Axis Effort</td>
+                    <td class="highlight">FOPEF</td>
+                    <td>FOPEF</td>
+                    <td>-</td>
+                    <td>Pitch F/O Axis Effort </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>F/O Probes De-Ice Selection</td>
+                    <td class="highlight">FOPRB</td>
+                    <td>FO_DEICE_SEL</td>
+                    <td>-</td>
+                    <td>F/O Probes De-Ice Selection </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Down Command F/O</td>
+                    <td class="highlight">FOPTD</td>
+                    <td>FO_TRIM_DOWN</td>
+                    <td>-</td>
+                    <td>Pitch Trim Down Command F/O </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Up Command F/O</td>
+                    <td class="highlight">FOPTU</td>
+                    <td>FO_TRIM_UP</td>
+                    <td>-</td>
+                    <td>Pitch Trim Up Command F/O </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>F/O RH Pedal Brake Application</td>
+                    <td class="highlight">FORBK</td>
+                    <td>PBK_FO_R</td>
+                    <td>-</td>
+                    <td>F/O RH Pedal Brake Application </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FCU FQK42</td>
+                    <td>Fuel Quantity (ATR42, KG)</td>
+                    <td class="highlight">FQ42_KG_L</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>Fuel Quantity (ATR42, KG) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FCU FQP42</td>
+                    <td>Fuel Quantity (ATR42, LBS)</td>
+                    <td class="highlight">FQ42_LBS_L</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>Fuel Quantity (ATR42, LBS) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FCU FQK72</td>
+                    <td>Fuel Quantity (ATR72, KG)</td>
+                    <td class="highlight">FQ72_KG_L</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>Fuel Quantity (ATR72, KG) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FCU FQP72</td>
+                    <td>Fuel Quantity (ATR72, LBS)</td>
+                    <td class="highlight">FQ72_LBS_L</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>Fuel Quantity (ATR72, LBS) </td>
+                    <td class="highlight">28</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Lateral Acceleration</td>
+                    <td class="highlight">GLAT</td>
+                    <td>GLAT</td>
+                    <td>-</td>
+                    <td>Lateral Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Lateral Acceleration</td>
+                    <td class="highlight">GLAT2</td>
+                    <td>GLAT_AHRS1</td>
+                    <td>GLAT_AHRS2</td>
+                    <td>Lateral Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Longitudinal Acceleration</td>
+                    <td class="highlight">GLON</td>
+                    <td>GLON</td>
+                    <td>-</td>
+                    <td>Longitudinal Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Longitudinal Acceleration</td>
+                    <td class="highlight">GLON2</td>
+                    <td>GLON_AHRS1</td>
+                    <td>GLON_AHRS2</td>
+                    <td>Longitudinal Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU</td>
+                    <td>Time (GPS/CLOCK/DMU/RTC)</td>
+                    <td class="highlight">GMT</td>
+                    <td>FDAU_UTC</td>
+                    <td>-</td>
+                    <td>Time (GPS/CLOCK/DMU/RTC) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Gpws Status</td>
+                    <td class="highlight">GPWSS</td>
+                    <td>GPWS_STATUS</td>
+                    <td>-</td>
+                    <td>Gpws Status </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDRALL (VOR)</td>
+                    <td>ILS/Glide Deviation</td>
+                    <td class="highlight">GSLOP</td>
+                    <td>GSLOP1</td>
+                    <td>GSLOP2</td>
+                    <td>ILS/Glide Deviation </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>speed</td>
+                    <td class="highlight">GSPD</td>
+                    <td>GSPD1</td>
+                    <td>GSPD2</td>
+                    <td>speed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Vertical Acceleration</td>
+                    <td class="highlight">GVER</td>
+                    <td>GVER</td>
+                    <td>-</td>
+                    <td>Vertical Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Vertical Acceleration</td>
+                    <td class="highlight">GVER2</td>
+                    <td>GVER_AHRS1</td>
+                    <td>GVER_AHRS2</td>
+                    <td>Vertical Acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Gross Weight</td>
+                    <td class="highlight">GW</td>
+                    <td>GW1</td>
+                    <td>GW2</td>
+                    <td>Gross Weight </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (APM)</td>
+                    <td>Weight Selection (gross weight)</td>
+                    <td class="highlight">GWT</td>
+                    <td>APMTOW</td>
+                    <td>-</td>
+                    <td>Weight Selection (gross weight) </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Hydraulic aux. low press.</td>
+                    <td class="highlight">HALP</td>
+                    <td>HYD_AUX</td>
+                    <td>-</td>
+                    <td>Discrete Hyd Low Press Aux </td>
+                    <td class="highlight">29</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Hydraulic blue low press.</td>
+                    <td class="highlight">HBLP</td>
+                    <td>HYD_BLUE</td>
+                    <td>-</td>
+                    <td>Discrete Hyd Low Press Blue </td>
+                    <td class="highlight">29</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>HF</td>
+                    <td class="highlight">HF</td>
+                    <td>HF</td>
+                    <td>-</td>
+                    <td>HF </td>
+                    <td class="highlight">23</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>AIR FLOW CONTROL</td>
+                    <td class="highlight">HFCTL</td>
+                    <td>HIGH_FLOW_CT</td>
+                    <td>-</td>
+                    <td>AIR FLOW CONTROL </td>
+                    <td class="highlight">21</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>HORIZ_FIGURE_OF_MERIT</td>
+                    <td class="highlight">HFOM</td>
+                    <td>HFOM1</td>
+                    <td>HFOM2</td>
+                    <td>HORIZ_FIGURE_OF_MERIT </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Hydraulic green low press.</td>
+                    <td class="highlight">HGLP</td>
+                    <td>HYD_GREEN</td>
+                    <td>-</td>
+                    <td>Discrete Hyd Low Press Green </td>
+                    <td class="highlight">29</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>AUT_HORIZ_INTEG_LIMIT</td>
+                    <td class="highlight">HIL</td>
+                    <td>HIL1</td>
+                    <td>HIL2</td>
+                    <td>AUT_HORIZ_INTEG_LIMIT </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>HOT Emergency Bat Bus</td>
+                    <td class="highlight">HOTEB</td>
+                    <td>HOTEB</td>
+                    <td>-</td>
+                    <td>HOT Emergency Bat Bus </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>HOT Main Bat. Bus</td>
+                    <td class="highlight">HOTMB</td>
+                    <td>HOT_MBAT_BUS</td>
+                    <td>-</td>
+                    <td>HOT Main Bat. Bus </td>
+                    <td class="highlight">24</td>
+                </tr>
+                <tr>
+                    <td>FDAU (MFC)</td>
+                    <td>HP Air Bleed</td>
+                    <td class="highlight">HPBLD</td>
+                    <td>HP_VALVE_L</td>
+                    <td>HP_VALVE_R</td>
+                    <td>HP Air Bleed </td>
+                    <td class="highlight">36</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Hydraulic Blue Pressure</td>
+                    <td class="highlight">HYBPR</td>
+                    <td>HYD_BLUE_PR</td>
+                    <td>-</td>
+                    <td>Hydraulic Blue Pressure </td>
+                    <td class="highlight">29</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Hydraulic Green Pressure</td>
+                    <td class="highlight">HYGPR</td>
+                    <td>HYD_GREEN_PR</td>
+                    <td>-</td>
+                    <td>Hydraulic Green Pressure </td>
+                    <td class="highlight">29</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Icing AOA</td>
+                    <td class="highlight">IAOA</td>
+                    <td>ICING_AOA</td>
+                    <td>-</td>
+                    <td>Icing AOA </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ADC)</td>
+                    <td>IAS</td>
+                    <td class="highlight">IAS</td>
+                    <td>IAS1</td>
+                    <td>IAS2</td>
+                    <td>IAS </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Ice Detection</td>
+                    <td class="highlight">ICE</td>
+                    <td>ICE_DETECT</td>
+                    <td>-</td>
+                    <td>Ice Detection </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Ice Propellers Slow</td>
+                    <td class="highlight">ICPPS</td>
+                    <td>ICE_PROP_SLW</td>
+                    <td>-</td>
+                    <td>Ice Propellers Slow </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>ICE_BOOTS_SL Ice-Mode Auto Selection Ice-Boots Mode Selection</td>
+                    <td class="highlight">ICSEL</td>
+                    <td>ICE_MODE_SEL</td>
+                    <td>-</td>
+                    <td>ICE_BOOTS_SL Ice-Mode Auto Selection Ice-Boots Mode Selection </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (VOR)</td>
+                    <td>Discrete Inner</td>
+                    <td class="highlight">IMKR</td>
+                    <td>IMKR1</td>
+                    <td>IMKR2</td>
+                    <td>Discrete Inner </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Intruder number</td>
+                    <td class="highlight">INTNO</td>
+                    <td>INTNO</td>
+                    <td>-</td>
+                    <td>Intruder number </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Intruder sensibility level</td>
+                    <td class="highlight">INTSL</td>
+                    <td>INTSL</td>
+                    <td>-</td>
+                    <td>Intruder sensibility level </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Intruder range</td>
+                    <td class="highlight">ITRNG</td>
+                    <td>ITRNG</td>
+                    <td>-</td>
+                    <td>Intruder range </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>ITT 1 Left</td>
+                    <td class="highlight">ITT1</td>
+                    <td>ITT1_IOMA12</td>
+                    <td>ITT1_IOMA13</td>
+                    <td>ITT 1 Left </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>ITT 2 Right</td>
+                    <td class="highlight">ITT2</td>
+                    <td>ITT2_IOMA22</td>
+                    <td>ITT2_IOMA23</td>
+                    <td>ITT 2 Right </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Ice-LH Side Windows</td>
+                    <td class="highlight">IWINL</td>
+                    <td>ICE_WIN_L</td>
+                    <td>-</td>
+                    <td>Ice-LH Side Windows </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Ice-RH Side Windows</td>
+                    <td class="highlight">IWINR</td>
+                    <td>ICE_WIN_R</td>
+                    <td>-</td>
+                    <td>Ice-RH Side Windows </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>Latitude</td>
+                    <td class="highlight">LAT</td>
+                    <td>LAT1</td>
+                    <td>LAT2</td>
+                    <td>Latitude </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>Latitude Fine</td>
+                    <td class="highlight">LATF</td>
+                    <td>LATF1</td>
+                    <td>LATF2</td>
+                    <td>Latitude Fine </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Result of lateral acceleration test at end of flight</td>
+                    <td class="highlight">LATST</td>
+                    <td>LAT_R15_VAL</td>
+                    <td>-</td>
+                    <td>Result of lateral acceleration test at end of flight </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Lateral deviation from FMS</td>
+                    <td class="highlight">LDEV</td>
+                    <td>LDEV1</td>
+                    <td>LDEV2</td>
+                    <td>Lateral deviation from FMS </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>MW L/G Not Down</td>
+                    <td class="highlight">LGNDN</td>
+                    <td>LG_NOT_DOWN</td>
+                    <td>-</td>
+                    <td>MW L/G Not Down </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>L/G Selector</td>
+                    <td class="highlight">LGSEL</td>
+                    <td>LANDING_GEAR</td>
+                    <td>-</td>
+                    <td>L/G Selector </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Light test</td>
+                    <td class="highlight">LIGHT</td>
+                    <td>LIGHT_TEST</td>
+                    <td>-</td>
+                    <td>Light test </td>
+                    <td class="highlight">33</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Lower_Antenna</td>
+                    <td class="highlight">LOANT</td>
+                    <td>LOANT</td>
+                    <td>-</td>
+                    <td>Lower_Antenna </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (VOR)</td>
+                    <td>VOR/Loc Deviation</td>
+                    <td class="highlight">LOC</td>
+                    <td>LOC1</td>
+                    <td>LOC2</td>
+                    <td>VOR/Loc Deviation </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>Longitude Fine</td>
+                    <td class="highlight">LONF</td>
+                    <td>LONF1</td>
+                    <td>LONF2</td>
+                    <td>Longitude Fine </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>Longitude</td>
+                    <td class="highlight">LONG</td>
+                    <td>LONG1</td>
+                    <td>LONG2</td>
+                    <td>Longitude </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Result of longitudinal acceleration test at end of flight</td>
+                    <td class="highlight">LONGST</td>
+                    <td>LON_R15_VAL</td>
+                    <td>-</td>
+                    <td>Result of longitudinal acceleration test at end of flight </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Discrete Low pitch 1</td>
+                    <td class="highlight">LOPIT</td>
+                    <td>LOW_PITCH_LH</td>
+                    <td>LOW_PITCH_RH</td>
+                    <td>Discrete Low pitch 1 </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Course Left</td>
+                    <td class="highlight">LSCRS</td>
+                    <td>LSCRS1</td>
+                    <td>LSCRS2</td>
+                    <td>Selected Course Left </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Left Spoiler Position</td>
+                    <td class="highlight">LSPLR</td>
+                    <td>SPOILER_L</td>
+                    <td>-</td>
+                    <td>Left Spoiler Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>LH Trailing Edge Flap</td>
+                    <td class="highlight">LTRAI</td>
+                    <td>TRAILINGEDGE</td>
+                    <td>-</td>
+                    <td>LH Trailing Edge Flap Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (ADC)</td>
+                    <td>Mach Number</td>
+                    <td class="highlight">MACH</td>
+                    <td>MACH1</td>
+                    <td>MACH2</td>
+                    <td>Mach Number </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Master Caution status Master Warning status</td>
+                    <td class="highlight">MALAR</td>
+                    <td>MC_STATUS</td>
+                    <td>MW_STATUS</td>
+                    <td>Master Caution status Master Warning status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Master Caution status raw Master Warning status raw</td>
+                    <td class="highlight">MARAW</td>
+                    <td>MC_STAT_RAW</td>
+                    <td>MW_STAT_RAW</td>
+                    <td>Master Caution status raw Master Warning status raw </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>MFC1-A STATUS 1</td>
+                    <td class="highlight">MFC1A</td>
+                    <td>MFC1A_STATUS</td>
+                    <td>-</td>
+                    <td>Status MFC1-A </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>MFC1-B STATUS</td>
+                    <td class="highlight">MFC1B</td>
+                    <td>MFC1B_STATUS</td>
+                    <td>-</td>
+                    <td>Status MFC1-B </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>MFC2-A STATUS 1</td>
+                    <td class="highlight">MFC2A</td>
+                    <td>MFC2A_STATUS</td>
+                    <td>-</td>
+                    <td>Status MFC2-A </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>MFC2-B STATUS</td>
+                    <td class="highlight">MFC2B</td>
+                    <td>MFC2B_STATUS</td>
+                    <td>-</td>
+                    <td>Status MFC2-B </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Discrete main gear</td>
+                    <td class="highlight">MGEAR</td>
+                    <td>MAIN_GEAR_SQ</td>
+                    <td>-</td>
+                    <td>Discrete main gear </td>
+                    <td class="highlight">32</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Magnetic Heading</td>
+                    <td class="highlight">MHDG</td>
+                    <td>HEADING_MH1</td>
+                    <td>HEADING_MH2</td>
+                    <td>Magnetic Heading </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Magnetic_Heading_Input_Bus</td>
+                    <td class="highlight">MHIN</td>
+                    <td>MHIN</td>
+                    <td>-</td>
+                    <td>Magnetic_Heading_Input_Bus </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (VOR)</td>
+                    <td>Discrete Middle</td>
+                    <td class="highlight">MMKR</td>
+                    <td>MMKR1</td>
+                    <td>MMKR2</td>
+                    <td>Discrete Middle </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>MASTER WARNING</td>
+                    <td class="highlight">MWARN</td>
+                    <td>MAST_WARNING</td>
+                    <td>-</td>
+                    <td>MASTER WARNING </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>MW new</td>
+                    <td class="highlight">MWNEW</td>
+                    <td>MWNEW1</td>
+                    <td>MWNEW2</td>
+                    <td>MW new </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>MW Prop Brake</td>
+                    <td class="highlight">MWPBK</td>
+                    <td>PBMFC</td>
+                    <td>-</td>
+                    <td>MW Prop Brake </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Navigation Mode</td>
+                    <td class="highlight">NAVM</td>
+                    <td>NAVM1</td>
+                    <td>NAVM2</td>
+                    <td>Navigation Mode </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>A/C Navigation Performance</td>
+                    <td class="highlight">NAVP</td>
+                    <td>NAVP1</td>
+                    <td>NAVP2</td>
+                    <td>A/C Navigation Performance </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU (EEC)</td>
+                    <td>NH Left / Right (EEC)</td>
+                    <td class="highlight">NH</td>
+                    <td>NH_L</td>
+                    <td>NH_R</td>
+                    <td>NH Left / Right (EEC) </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (FREQ)</td>
+                    <td>NL1 and NL2</td>
+                    <td class="highlight">NL</td>
+                    <td>NL_L_FREQ</td>
+                    <td>NL_R_FREQ</td>
+                    <td>NL1 and NL2 </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (FREQ)</td>
+                    <td>NP Left / Right (frequency)</td>
+                    <td class="highlight">NP</td>
+                    <td>NP_L_FREQ</td>
+                    <td>NP_R_FREQ</td>
+                    <td>NP Left / Right (frequency) </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>NP Left / Right (EEC)</td>
+                    <td class="highlight">NPEEC</td>
+                    <td>NP_L_EEC</td>
+                    <td>NP_R_EEC</td>
+                    <td>NP Left / Right (EEC) </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>N/S velocity</td>
+                    <td class="highlight">NSVEL</td>
+                    <td>NSVEL1</td>
+                    <td>NSVEL2</td>
+                    <td>N/S velocity </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Oil Pressure</td>
+                    <td class="highlight">OILPR</td>
+                    <td>OILPR_L</td>
+                    <td>OILPR_R</td>
+                    <td>Oil Pressure </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Oil Temp</td>
+                    <td class="highlight">OILT</td>
+                    <td>OILTP_L</td>
+                    <td>OILTP_R</td>
+                    <td>Oil Temp </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDR (VOR)</td>
+                    <td>Discrete Outer</td>
+                    <td class="highlight">OMKR</td>
+                    <td>OMKR1</td>
+                    <td>OMKR2</td>
+                    <td>Discrete Outer </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU (EEC)</td>
+                    <td>Objective Torque Left / Right</td>
+                    <td class="highlight">OTORQ</td>
+                    <td>OTQ_L</td>
+                    <td>OTQ_R</td>
+                    <td>Objective Torque Left / Right </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>PACK AIR FLOW 1</td>
+                    <td class="highlight">PACKL</td>
+                    <td>PACK_AIR_L</td>
+                    <td>-</td>
+                    <td>PACK AIR FLOW 1 </td>
+                    <td class="highlight">21</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>PACK AIR FLOW 2</td>
+                    <td class="highlight">PACKR</td>
+                    <td>PACK_AIR_R</td>
+                    <td>-</td>
+                    <td>PACK AIR FLOW 2 </td>
+                    <td class="highlight">21</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ADC)</td>
+                    <td>Press Alt</td>
+                    <td class="highlight">PALT</td>
+                    <td>ALT1</td>
+                    <td>ALT2</td>
+                    <td>Press Alt </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Propeller Brake lock</td>
+                    <td class="highlight">PBLCK</td>
+                    <td>PB_LOCK</td>
+                    <td>-</td>
+                    <td>Prop Brake Lock </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Propeller Brake unlock</td>
+                    <td class="highlight">PBUNL</td>
+                    <td>PB_UNLOCK</td>
+                    <td>-</td>
+                    <td>Prop Brake Unlock </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Proc Displayed ID</td>
+                    <td class="highlight">PDID</td>
+                    <td>PDID1</td>
+                    <td>PDID2</td>
+                    <td>Proc Displayed ID </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>PEC 1 fault</td>
+                    <td class="highlight">PEC1F</td>
+                    <td>PEC1_FAULT</td>
+                    <td>-</td>
+                    <td>PEC 1 Fault </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>PEC 2 Fault</td>
+                    <td class="highlight">PEC2F</td>
+                    <td>PEC2_FAULT</td>
+                    <td>-</td>
+                    <td>PEC 2 Fault </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>PEC 1 & 2 Status</td>
+                    <td class="highlight">PECS</td>
+                    <td>PEC1_STATUS</td>
+                    <td>PEC2_STATUS</td>
+                    <td>PEC 1 & 2 Status </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>LH Pitch Ctl Position</td>
+                    <td class="highlight">PICPL</td>
+                    <td>PITCH_CONT_L</td>
+                    <td>-</td>
+                    <td>LH Pitch Ctl Column Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>RH Pitch Ctl Position</td>
+                    <td class="highlight">PICPR</td>
+                    <td>PITCH_CONT_R</td>
+                    <td>-</td>
+                    <td>RH Pitch Ctl Column Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>PITCH Surf. pos. LH</td>
+                    <td class="highlight">PISPL</td>
+                    <td>PITCH_SURF_L</td>
+                    <td>-</td>
+                    <td>LH Pitch Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>PITCH Surf. pos. RH</td>
+                    <td class="highlight">PISPR</td>
+                    <td>PITCH_SURF_R</td>
+                    <td>-</td>
+                    <td>RH Pitch Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Pitch Attitude</td>
+                    <td class="highlight">PITAT</td>
+                    <td>PITCHANGL1</td>
+                    <td>PITCHANGL2</td>
+                    <td>Pitch Attitude </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Pitch Trim Surface Position</td>
+                    <td class="highlight">PITRM</td>
+                    <td>PITCH_TRIM_P</td>
+                    <td>-</td>
+                    <td>Pitch Trim Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>PLA</td>
+                    <td class="highlight">PLA</td>
+                    <td>PLA_L</td>
+                    <td>PLA_R</td>
+                    <td>PLA </td>
+                    <td class="highlight">70</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>R02 status for ECTM recording</td>
+                    <td class="highlight">R02EC</td>
+                    <td>R02_ECTMSTAT</td>
+                    <td>-</td>
+                    <td>R02 status for ECTM recording </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>R02 flag TRUE if ECTM time is new R02 ECTM recording time ref</td>
+                    <td class="highlight">R02NT</td>
+                    <td>R02_FGNEWTIM</td>
+                    <td>R02_ECTIMREF</td>
+                    <td>R02 flag TRUE if ECTM time is new R02 ECTM recording time ref </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>R02 quality of last ECTM recording</td>
+                    <td class="highlight">R02RQ</td>
+                    <td>R02_REP_QUAL</td>
+                    <td>-</td>
+                    <td>R02 quality of last ECTM recording </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>R02 stability status</td>
+                    <td class="highlight">R02ST</td>
+                    <td>R02_STAB_ST</td>
+                    <td>-</td>
+                    <td>R02 stability status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>R02 stability time in second</td>
+                    <td class="highlight">R02TI</td>
+                    <td>R02_MON_TIME</td>
+                    <td>-</td>
+                    <td>R02 stability time in second </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>eport 3 troubleshooting exceedance status</td>
+                    <td class="highlight">R03ST</td>
+                    <td>EXC_STAT_R03</td>
+                    <td>-</td>
+                    <td>Report 3 troubleshooting exceedance status </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>RA_1_Display_Fail_Discrete</td>
+                    <td class="highlight">RA1DF</td>
+                    <td>RA1DF</td>
+                    <td>-</td>
+                    <td>RA_1_Display_Fail_Discrete </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>RA_2_Display_Fail_Discrete</td>
+                    <td class="highlight">RA2DF</td>
+                    <td>RA2DF</td>
+                    <td>-</td>
+                    <td>RA_2_Display_Fail_Discrete </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>RADALT (RADALT)</td>
+                    <td>Radio Altitude 1</td>
+                    <td class="highlight">RABCD</td>
+                    <td>RABCD1</td>
+                    <td>RABCD2</td>
+                    <td>Radio Altitude 1 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (RADALT)</td>
+                    <td>Radio Altitude 1</td>
+                    <td class="highlight">RABNR</td>
+                    <td>RALT1</td>
+                    <td>RALT2</td>
+                    <td>Radio Altitude 1 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Radio_Alt_Input_Bus_1</td>
+                    <td class="highlight">RALT1</td>
+                    <td>RALT_BUS1</td>
+                    <td>-</td>
+                    <td>Radio_Alt_Input_Bus_1 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Radio_Alt_Input_Bus_2</td>
+                    <td class="highlight">RALT2</td>
+                    <td>RALT_BUS2</td>
+                    <td>-</td>
+                    <td>Radio_Alt_Input_Bus_2 </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>RADALT</td>
+                    <td>Filtered value of RALT</td>
+                    <td class="highlight">RALTF</td>
+                    <td>RALT_F</td>
+                    <td>-</td>
+                    <td>Filtered value of RALT </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>ROLL control wheel pos.</td>
+                    <td class="highlight">ROCWP</td>
+                    <td>ROLL_CONT_WH</td>
+                    <td>-</td>
+                    <td>Roll Ctl wheel Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>Roll Attitude</td>
+                    <td class="highlight">ROLAT</td>
+                    <td>ROL_ATTITUD1</td>
+                    <td>ROL_ATTITUD2</td>
+                    <td>Roll Attitude </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (FTU)</td>
+                    <td>Roll Axis Effort</td>
+                    <td class="highlight">ROLEF</td>
+                    <td>ROLEF</td>
+                    <td>-</td>
+                    <td>Roll Axis Effort </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Roll Trim Surface Position</td>
+                    <td class="highlight">ROLSP</td>
+                    <td>ROLL_TRIM_P</td>
+                    <td>-</td>
+                    <td>Roll Trim Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Roll Trim LH Command</td>
+                    <td class="highlight">ROLTL</td>
+                    <td>ROLL_TL_CMD</td>
+                    <td>-</td>
+                    <td>Roll Trim LH Command </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Roll Trim RH Command</td>
+                    <td class="highlight">ROLTR</td>
+                    <td>ROLL_TR_CMD</td>
+                    <td>-</td>
+                    <td>Roll Trim RH Command </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>ROLL Surf. pos. LH</td>
+                    <td class="highlight">ROSPL</td>
+                    <td>ROLL_SURF_LH</td>
+                    <td>-</td>
+                    <td>LH Roll Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>ROLL Surf. pos. RH</td>
+                    <td class="highlight">ROSPR</td>
+                    <td>ROLL_SURF_RH</td>
+                    <td>-</td>
+                    <td>RH Roll Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Course Right</td>
+                    <td class="highlight">RSCRS</td>
+                    <td>RSCRS1</td>
+                    <td>RSCRS2</td>
+                    <td>Selected Course Right </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Right Spoiler Position</td>
+                    <td class="highlight">RSPLR</td>
+                    <td>SPOILER_R</td>
+                    <td>-</td>
+                    <td>Right Spoiler Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>MFC</td>
+                    <td>RH Trailing Edge Flap Position</td>
+                    <td class="highlight">RTRAI</td>
+                    <td>TRAILING_R</td>
+                    <td>-</td>
+                    <td>RH Trailing Edge Flap Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Altitude</td>
+                    <td class="highlight">SALT</td>
+                    <td>SALT1</td>
+                    <td>SALT2</td>
+                    <td>Selected Altitude </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (ADC)</td>
+                    <td>Selected Baro-Setting</td>
+                    <td class="highlight">SBARO</td>
+                    <td>BAROSELEC1</td>
+                    <td>BAROSELEC2</td>
+                    <td>Selected Baro-Setting </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Selected_Mode_S_Transponder</td>
+                    <td class="highlight">SEMST</td>
+                    <td>SEMST</td>
+                    <td>-</td>
+                    <td>Selected_Mode_S_Transponder </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>DISPLAY_CONTROL</td>
+                    <td class="highlight">SENDC</td>
+                    <td>SENDC</td>
+                    <td>-</td>
+                    <td>DISPLAY_CONTROL </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Heading</td>
+                    <td class="highlight">SHDG</td>
+                    <td>SHDG1</td>
+                    <td>SHDG2</td>
+                    <td>Selected Heading </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Left DH</td>
+                    <td class="highlight">SLDH</td>
+                    <td>SLDH</td>
+                    <td>-</td>
+                    <td>Selected Left DH </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Sensibility level</td>
+                    <td class="highlight">SLVLC</td>
+                    <td>SLVLC</td>
+                    <td>-</td>
+                    <td>Sensibility level </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Special Pulse Identifier</td>
+                    <td class="highlight">SPI</td>
+                    <td>SPI</td>
+                    <td>-</td>
+                    <td>Special Pulse Identifier </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Right DH</td>
+                    <td class="highlight">SRDH</td>
+                    <td>SRDH</td>
+                    <td>-</td>
+                    <td>Selected Right DH </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Speed</td>
+                    <td class="highlight">SSPD</td>
+                    <td>SSPD1</td>
+                    <td>SSPD2</td>
+                    <td>Selected Speed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Stick shaker captain</td>
+                    <td class="highlight">STICP</td>
+                    <td>STICK_CAPT</td>
+                    <td>-</td>
+                    <td>Discrete Stick Shaker Captain </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (MFC)</td>
+                    <td>Stick shaker first officer</td>
+                    <td class="highlight">STIFO</td>
+                    <td>STICK_OFFI</td>
+                    <td>-</td>
+                    <td>Discrete Stick Shaker F/O </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Stick Pusher</td>
+                    <td class="highlight">STKPU</td>
+                    <td>STICK_PUSHER</td>
+                    <td>-</td>
+                    <td>Discrete Stick Pusher </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>STBY Probes De-Ice</td>
+                    <td class="highlight">STPRB</td>
+                    <td>STBY_PRB</td>
+                    <td>-</td>
+                    <td>STBY Probes De-Ice </td>
+                    <td class="highlight">30</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Down Command Stand By</td>
+                    <td class="highlight">STPTD</td>
+                    <td>STBY_TRIM_DOWN</td>
+                    <td>-</td>
+                    <td>Pitch Trim Down Command Stand By </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Pitch Trim Up Command Stand By</td>
+                    <td class="highlight">STPTU</td>
+                    <td>STBY_TRIM_UP</td>
+                    <td>-</td>
+                    <td>Pitch Trim Up Command Stand By </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>CAC</td>
+                    <td>Selected Vertical Speed</td>
+                    <td class="highlight">SVSPD</td>
+                    <td>SVSPD1</td>
+                    <td>SVSPD2</td>
+                    <td>Selected Vertical Speed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>TA_1_Display_Fail_Discrete</td>
+                    <td class="highlight">TA1DF</td>
+                    <td>TA1DF</td>
+                    <td>-</td>
+                    <td>TA_1_Display_Fail_Discrete </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>TA_2_Display_Fail_Discrete</td>
+                    <td class="highlight">TA2DF</td>
+                    <td>TA2DF</td>
+                    <td>-</td>
+                    <td>TA_2_Display_Fail_Discrete </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (ADC)</td>
+                    <td>True Airspeed</td>
+                    <td class="highlight">TAS</td>
+                    <td>TAS1</td>
+                    <td>TAS2</td>
+                    <td>True Airspeed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ADC)</td>
+                    <td>TAT</td>
+                    <td class="highlight">TAT</td>
+                    <td>TAT1</td>
+                    <td>TAT2</td>
+                    <td>TAT </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>TCAS_System_Failure</td>
+                    <td class="highlight">TCASF</td>
+                    <td>TCASF</td>
+                    <td>-</td>
+                    <td>TCAS_System_Failure </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>TCAS_Computer_Unit</td>
+                    <td class="highlight">TCUFT</td>
+                    <td>TCUFT</td>
+                    <td>-</td>
+                    <td>TCAS_Computer_Unit </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>ANALOG</td>
+                    <td>Temperature gauge 1 (Provision)</td>
+                    <td class="highlight">TGAUG</td>
+                    <td>TEMP1</td>
+                    <td>TEMP2</td>
+                    <td>Temperature gauge 1 </td>
+                    <td class="highlight">0</td>
+                </tr>
+                <tr>
+                    <td>FDR (AHRS)</td>
+                    <td>True Heading</td>
+                    <td class="highlight">THDG</td>
+                    <td>HEADING_TH1</td>
+                    <td>HEADING_TH2</td>
+                    <td>True Heading </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (TIME)</td>
+                    <td>Time (GPS/CLOCK/DMU/RTC)</td>
+                    <td class="highlight">TIME</td>
+                    <td>FDAU_UTC</td>
+                    <td>-</td>
+                    <td>Time (GPS/CLOCK/DMU/RTC) </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>MW T.O Config</td>
+                    <td class="highlight">TOCNF</td>
+                    <td>TCONFIG_WARN</td>
+                    <td>-</td>
+                    <td>MW T.O Config </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>EEC</td>
+                    <td>Torque Left / Right</td>
+                    <td class="highlight">TORQ</td>
+                    <td>TORQUE_L</td>
+                    <td>TORQUE_R</td>
+                    <td>Torque Left / Right </td>
+                    <td class="highlight">61</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>True Track Angle</td>
+                    <td class="highlight">TRUTK</td>
+                    <td>TRUTK1</td>
+                    <td>TRUTK2</td>
+                    <td>True Track Angle </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TAWS</td>
+                    <td>TAWS status 1 (part 1)</td>
+                    <td class="highlight">TWSPU</td>
+                    <td>TWSPU</td>
+                    <td>-</td>
+                    <td>TAWSstatus pull-up </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TAWS</td>
+                    <td>TAWS status 2 (part 1)</td>
+                    <td class="highlight">TWSSR</td>
+                    <td>TWSSR</td>
+                    <td>-</td>
+                    <td>TAWS status sink rate </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TAWS</td>
+                    <td>Terrain Display Status part I</td>
+                    <td class="highlight">TWSTT</td>
+                    <td>TWSTT</td>
+                    <td>-</td>
+                    <td>TAWS status terrain-terrain </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Resolution Advisory</td>
+                    <td class="highlight">UPAD</td>
+                    <td>UPAD</td>
+                    <td>-</td>
+                    <td>Resolution Advisory </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Upper_Antenna</td>
+                    <td class="highlight">UPANT</td>
+                    <td>UPANT</td>
+                    <td>-</td>
+                    <td>Upper_Antenna </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>UTC of max vrtg on air UTC of min vrtg on air</td>
+                    <td class="highlight">UTAIR</td>
+                    <td>UTC_AIR_MAX</td>
+                    <td>UTC_AIR_MIN</td>
+                    <td>UTC of max vrtg on air UTC of min vrtg on air </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>UTC of max vrtg on ground</td>
+                    <td class="highlight">UTGND</td>
+                    <td>UTC_GND_MAX</td>
+                    <td>-</td>
+                    <td>UTC of max vrtg on ground </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>TCAS</td>
+                    <td>Resolution Advisory</td>
+                    <td class="highlight">VCTL</td>
+                    <td>VCTL</td>
+                    <td>-</td>
+                    <td>Resolution Advisory </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Vertical deviation from FMS</td>
+                    <td class="highlight">VDEV</td>
+                    <td>VDEV1</td>
+                    <td>VDEV2</td>
+                    <td>Vertical deviation from FMS </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (GPS)</td>
+                    <td>VERT_FIGURE_OF_MERIT</td>
+                    <td class="highlight">VFOM</td>
+                    <td>VFOM1</td>
+                    <td>VFOM2</td>
+                    <td>VERT_FIGURE_OF_MERIT </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>VHF 1</td>
+                    <td class="highlight">VHF1</td>
+                    <td>VHF1</td>
+                    <td>-</td>
+                    <td>VHF1 </td>
+                    <td class="highlight">23</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>0,,,,,0</td>
+                    <td class="highlight">VHF2</td>
+                    <td>VHF2</td>
+                    <td>-</td>
+                    <td>VHF2 </td>
+                    <td class="highlight">23</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>VHF 3</td>
+                    <td class="highlight">VHF3</td>
+                    <td>VHF3</td>
+                    <td>-</td>
+                    <td>VHF3 </td>
+                    <td class="highlight">23</td>
+                </tr>
+                <tr>
+                    <td>VOR</td>
+                    <td>VOR Selected Frequency</td>
+                    <td class="highlight">VORFQ</td>
+                    <td>VORFQ1</td>
+                    <td>VORFQ2</td>
+                    <td>VOR Selected Frequency </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (ADC)</td>
+                    <td>Vertical Rate</td>
+                    <td class="highlight">VRATE</td>
+                    <td>VRATE1</td>
+                    <td>VRATE2</td>
+                    <td>Vertical Rate </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Result of vertical acceleration test at end of flight</td>
+                    <td class="highlight">VRTST</td>
+                    <td>VERT_R15_VAL</td>
+                    <td>-</td>
+                    <td>Result of vertical acceleration test at end of flight </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Max “in flight” vertical acceleration Min “in flight” vertical acceleration</td>
+                    <td class="highlight">VTAIR</td>
+                    <td>VRTG_AIR_MAX</td>
+                    <td>VRTG_AIR_MIN</td>
+                    <td>Max “in flight” vertical acceleration Min “in flight” vertical acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>DMU</td>
+                    <td>Max “landing” vertical acceleration</td>
+                    <td class="highlight">VTGND</td>
+                    <td>VRTG_GND_MAX</td>
+                    <td>-</td>
+                    <td>Max “landing” vertical acceleration </td>
+                    <td class="highlight">31</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Wind direction</td>
+                    <td class="highlight">WDIR</td>
+                    <td>WDIR1</td>
+                    <td>WDIR2</td>
+                    <td>Wind direction </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>FDR (DU/FMS)</td>
+                    <td>Wind speed</td>
+                    <td class="highlight">WSPD</td>
+                    <td>WSPD1</td>
+                    <td>WSPD2</td>
+                    <td>Wind speed </td>
+                    <td class="highlight">34</td>
+                </tr>
+                <tr>
+                    <td>DISCRETE</td>
+                    <td>X Feed Valve Position</td>
+                    <td class="highlight">XFVLV</td>
+                    <td>XFEED_VLV</td>
+                    <td>-</td>
+                    <td>X Feed Valve Position </td>
+                    <td class="highlight">36</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>YAW control ped. pos.</td>
+                    <td class="highlight">YAWCP</td>
+                    <td>YAW_CTR_PED</td>
+                    <td>-</td>
+                    <td>Yaw Ctl pedal Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDR (FTU)</td>
+                    <td>Yaw Axis Effort</td>
+                    <td class="highlight">YAWEF</td>
+                    <td>YAWEF</td>
+                    <td>-</td>
+                    <td>Yaw Axis Effort </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>YAW Surface position</td>
+                    <td class="highlight">YAWSP</td>
+                    <td>YAW_SURF_POS</td>
+                    <td>-</td>
+                    <td>Yaw Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Yaw Trim LH Command</td>
+                    <td class="highlight">YAWTL</td>
+                    <td>YAW_TL_CMD</td>
+                    <td>-</td>
+                    <td>Yaw Trim LH Command </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (DISCRETE)</td>
+                    <td>Yaw Trim RH Command</td>
+                    <td class="highlight">YAWTR</td>
+                    <td>YAW_TR_CMD</td>
+                    <td>-</td>
+                    <td>Yaw Trim RH Command </td>
+                    <td class="highlight">27</td>
+                </tr>
+                <tr>
+                    <td>FDAU (ANALOG)</td>
+                    <td>Yaw Trim Surface Position</td>
+                    <td class="highlight">YWTSP</td>
+                    <td>YAW_TSURF_POS</td>
+                    <td>-</td>
+                    <td>Yaw Trim Surface Position </td>
+                    <td class="highlight">27</td>
+                </tr>
+            </tbody>
+        </table>
+        <div id="noResults" style="text-align: center; color: var(--text-muted); margin-top: 20px; display: none;">
+            No data found. Try another keyword.
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2023 ATR 72-600 Maintenance Digital Handbook. For reference only.</p>
+    </footer>
+
+    <script>
+        // Search Function
+        function searchData() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const rows = document.querySelectorAll('#tableBody tr');
+            let hasMatch = false;
+
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    row.style.display = '';
+                    hasMatch = true;
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+
+            const table = document.getElementById('dataTable');
+            const noResults = document.getElementById('noResults');
+
+            if (!hasMatch) {
+                table.style.display = 'none';
+                noResults.style.display = 'block';
+            } else {
+                table.style.display = 'table';
+                noResults.style.display = 'none';
+            }
+        }
+
+        // Button Filter Functions
+        function filterData(type) {
+            scrollToSearch();
+            const input = document.getElementById('searchInput');
+            if(type === 'ATA') {
+                input.value = '24';
+            } else if(type === 'SYSTEM') {
+                input.value = 'hydraulic';
+            }
+            searchData();
+        }
+
+        // Smooth Scroll
+        function scrollToSearch() {
+            document.getElementById('searchSection').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('searchInput').focus();
+        }
+    </script>
+</body>
+</html>

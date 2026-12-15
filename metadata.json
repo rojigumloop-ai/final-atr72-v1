@@ -1,0 +1,8 @@
+{
+  "name": "ATR Booklet",
+  "description": "Aplikasi pembaca PDF interaktif untuk ATR 600 Maintenance Training Booklet dengan daftar bab ATA, penanda halaman, pencarian cepat, dan zoom skematik presisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

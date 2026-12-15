@@ -1,0 +1,6 @@
+{
+  "name": "Kamus Singkatan",
+  "description": "Kamus singkatan aviasi ATR ATA-100 dengan pencarian instan dan salin cepat ke clipboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

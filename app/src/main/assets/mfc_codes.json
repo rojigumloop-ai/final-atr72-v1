@@ -1,0 +1,1626 @@
+{
+  "source_file": "934786912-MFC-Codes.pdf",
+  "document_title": "AIRBUS ATR 42 / ATR 72 - MFC Line Maintenance (MFC-01B / September 2004)",
+  "page_range": {
+    "from": 20,
+    "to": 45
+  },
+  "items": [
+    {
+      "pdf_page": 20,
+      "manual_page": "5-20",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "1",
+      "wording": "MFC1B: RIGHT GEAR PRI DOWN-LOCL PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 8GAA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 8GA; if fault persists, switch off MFC1B: then if UNLK persists check wiring between prox. sw. 8GA and ground point and relay 9GB (energized); if UNLK disappears and DNLK appears instead, switch MFC1B back on and verify wiring integrity between MFC1B and relay 9GB (de-energized).",
+      "alerts": [
+        "UNLK (red) on 4 VU."
+      ]
+    },
+    {
+      "pdf_page": 20,
+      "manual_page": "5-20",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "2",
+      "wording": "MFC1B: NOSE GEAR PRI DOWN-LOCK PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 9GAA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 9GA; if fault persists, switch off MFC1B: then if UNLK persists check wiring between prox. sw. 9GA and ground point and relay 9GB (energized); if UNLK disappears and DNLK appears instead, switch MFC1B back on and verify wiring integrity between MFC1B and relay 9GB (de-energized).",
+      "alerts": [
+        "UNLK (red) on 4 VU."
+      ]
+    },
+    {
+      "pdf_page": 20,
+      "manual_page": "5-20",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "3",
+      "wording": "MFC1B: LEFT GEAR PRI DOWN-LOCK PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 7GAA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 7GA; if fault persists, switch off MFC1B: then if UNLK persists check wiring between prox. sw. 7GA and ground point and relay 9GB (energized); if UNLK disappears and DNLK appears instead, switch MFC1B back on and verify wiring integrity between MFC1B and relay 9GB (de-energized).",
+      "alerts": [
+        "UNLK (red) on 4 VU."
+      ]
+    },
+    {
+      "pdf_page": 20,
+      "manual_page": "5-20",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "4",
+      "wording": "MFC2B: RIGHT GEAR SEC DOWN-LOCK PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 10GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 10GBA; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": [
+        "UNLK (red) on 25 VU."
+      ]
+    },
+    {
+      "pdf_page": 20,
+      "manual_page": "5-20",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "5",
+      "wording": "MFC2B: NOSE GEAR SEC DOWN-LOCK PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 12GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 12GBA; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": [
+        "UNLK (red) on 25 VU."
+      ]
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "6",
+      "wording": "MFC2B: LEFT GEAR SEC DOWN-LOCK PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connection 11GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 11GBA; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": [
+        "UNLK (red) on 25 VU."
+      ]
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "7",
+      "wording": "MFC1B: LEFT GEAR WOW1 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 50GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 50GB; if fault persists, verify wiring integrity between prox. switch & MFC1B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "8",
+      "wording": "MFC1B: NOSE GEAR WOW1 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 53GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 53GB; if fault persists, verify wiring integrity between prox. switch & MFC1B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "9",
+      "wording": "MFC1B: RIGHT GEAR WOW1 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 54GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 54GB; if fault persists, verify wiring integrity between prox. switch & MFC1B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "A",
+      "wording": "MFC2B: LEFT GEAR WOW2 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 51GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 51GB; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "B",
+      "wording": "MFC2B: NOSE GEAR WOW2 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 52GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 52GB; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 21,
+      "manual_page": "5-21",
+      "system": "WOW & L/G",
+      "applicability": null,
+      "code": "C",
+      "wording": "MFC2B: RIGHT GEAR WOW2 PROX. SW.: PR SWITCH FAIL, OR OPEN/SHORTED WIRING",
+      "details": "Disconnect prox. sw. connector 55GBA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 55GB; if fault persists, verify wiring integrity between prox. switch & MFC2B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 22,
+      "manual_page": "5-22",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "1",
+      "wording": "MFC1A: LEFT FWD DOOR PROX. SW. 1 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 41WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 41WS; if fault persists, switch off MFC1 A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 41 WS and ground point of relay 61 WS (energized) if then UNLK disappears, switch on MFC1A and verify wiring integrity between MFC1A and relay 61 WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "manual_page": "5-22",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "2",
+      "wording": "MFC1A: LEFT FWD DOOR PROX. SW. 2 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 43WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 43WS; if fault persists, switch off MFC1A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 43WS and ground point of relay 61WS (energized) if then UNLK disappears, switch on MFC1A and verify wiring integrity between MFC1A and relay 61 WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "manual_page": "5-22",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "3",
+      "wording": "MFC1A: LEFT AFT DOOR PROX. SW. 1 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 55WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 55WS; if fault persists, switch off MFC1 A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 55WS and ground point of relay 61 WS (energized) if then UNLK disappears, switch on MFC1A and verify wiring integrity between MFC1A and relay 61WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "manual_page": "5-22",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "4",
+      "wording": "MFC1 A: LEFT AFT DOOR PROX. SW. 2 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 57WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 57WS; if fault persists, switch off MFC1 A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 57WS and ground point of relay 61 WS (energized) if then UNLK disappears, switch on MFC1A and verify wiring integrity between MFC1A and relay 61 WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound : SC"
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "manual_page": "5-23",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "5",
+      "wording": "MFC2A: RIGHT FWD DOOR PROX. SW. 1 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 54WSA and connect it to another prox. sw. in target near condition: it fault disappears (after MFC BITE memory reset), replace prox. sw. 54WS; if fault persists, switch off MFC1A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 54WS and ground point of relay 62WS (energized) if then UNLK disappears, switch on MFC1A and verify wiring integrity between MFC2A and relay 62WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound : SC"
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "manual_page": "5-23",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "6",
+      "wording": "MFC2A: RIGHT FWD DOOR PROX. SW. 2 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 56WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 56WS; if fault persists, switch off MFC2A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 56WS and ground point of relay 62WS (energized) if then UNLK disappears, switch on MFC2A and verify wiring integrity between MFC2A and relay 62WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound : SC"
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "manual_page": "5-23",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "7",
+      "wording": "MFC2A: RIGHT AFT DOOR PROX. SW. 1 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 58WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 58WS; if fault persists, switch off MFC2A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 58WS and ground point of relay 62WS (energized) if then UNLK disappears, switch on MFC2A and verify wiring integrity between MFC2A and relay 62WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "manual_page": "5-23",
+      "system": "DOORS",
+      "applicability": null,
+      "code": "8",
+      "wording": "MFC2A: RIGHT AFT DOOR PROX. SW. 2 FAILED, OR WIRING OPEN/SHORTED BETWEEN IT AND MFC",
+      "details": "Disconnect another prox. sw. connector 60WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 60WS; if fault persists, switch off MFC2A: if UNLK persists on panel 25 VU, check wiring between prox. sw. 60WS and ground point of relay 62WS (energized) if then UNLK disappears, switch on MFC2A and verify wiring integrity between MFC2A and relay 62WS (de-energized).",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "manual_page": "5-24",
+      "system": "DOORS",
+      "applicability": "ST3 ONLY (operative on DOB and ST3 aircraft only)",
+      "code": "9",
+      "wording": "MFC2A: (ST3 ONLY) EMERG. HATCH PROX. SW. FAILED, OR WIRING OPEN/SHORTED THIS SIGNAL IS OPERATIVE ON DOB AND ST3 AIRCRAFT ONLY.",
+      "details": "Disconnect another prox. sw. connector 38WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 38WS; if fault persists, check wiring integrity between prox. switch and MFC.",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "manual_page": "5-24",
+      "system": "DOORS",
+      "applicability": "ST3 ONLY (operative on DOB and ST3 aircraft only)",
+      "code": "A",
+      "wording": "MFC2A: (ST3 ONLY) CARGO DOOR HOOKS ENGD PROX. SW. FAILED, OR WIRING OPEN/SHORTED THIS SIGNAL IS OPERATIVE ON DOB AND ST3 AIRCRAFT ONLY.",
+      "details": "1) Disconnect prox. sw. connector 18MPA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 18MP, if fault persists, check wiring integrity between prox. switch and MFC. 2) If fault persists, repeat point 1) above with prox. sw. 19MP. 3) If fault persists, repeat point 1) above with prox. sw. 20MP.",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "manual_page": "5-24",
+      "system": "DOORS",
+      "applicability": "ST3 ONLY (operative on DOB and ST3 aircraft only)",
+      "code": "B",
+      "wording": "MFC2A: (ST3 ONLY) CARGO DOOR LOCK PROX. SW. FAILED, OR WIRING OPEN/SHORTED THIS SIGNAL IS OPERATIVE ON DOB AND ST3 AIRCRAFT ONLY.",
+      "details": "Disconnect another prox. sw. connector 22MPA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 22MP; if fault persists, check wiring integrity between prox. switch and MFC.",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "manual_page": "5-24",
+      "system": "DOORS",
+      "applicability": "ST3 ONLY (operative on DOB and ST3 aircraft only)",
+      "code": "C",
+      "wording": "MFC1A: (ST3 ONLY) CARGO DOOR HOOKS DISENG PROX. SW. FAILED, OR WIRING OPEN/SHORTED THIS SIGNAL IS OPERATIVE ON DOB AND ST3 AIRCRAFT ONLY.",
+      "details": "1) Disconnect prox. sw. connector 15MPA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 15MP, if fault persists, check wiring integrity between prox. switch and MFC. 2) If wiring is OK, repeat step 1) above for prox. sw. 16MP. 3) If wiring is OK, repeat step 1) above for prox. sw. 17MP.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 24,
+      "manual_page": "5-24",
+      "system": "DOORS",
+      "applicability": "ST2 ONLY (operative on ST2 aircraft only)",
+      "code": "D",
+      "wording": "MFC1A: (ST2 ONLY) EMERG. HATCH PROX. SW. FAILED, OR WIRING OPEN/SHORTED THIS SIGNAL IS OPERATIVE ON ST2 AIRCRAFT ONLY.",
+      "details": "Disconnect prox. sw. connector 38WSA and connect it to another prox. sw. in target near condition: if fault disappears (after MFC BITE memory reset), replace prox. sw. 38WS; if fault persists, check wiring integrity between prox. switch and MFC.",
+      "alerts": [
+        "UNLK on panel 25 VU",
+        "CAP : DOOR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 25,
+      "manual_page": "5-25",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "1",
+      "wording": "LEFT ENGINE BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines; Failure of pressure switch 11DN; Failure of dual distributor valve 3DN; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 25,
+      "manual_page": "5-25",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "2",
+      "wording": "RIGHT ENGINE BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines; Failure of pressure switch 14DN; Failure of dual distributor valve 3DN; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 25,
+      "manual_page": "5-25",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "3",
+      "wording": "LEFT ENGINE BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines; Failure of pressure switch 13DN; Failure of dual distributor valve 4DN; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 25,
+      "manual_page": "5-25",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "4",
+      "wording": "RIGHT ENGINE BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines; Failure of pressure switch 16DN; Failure of dual distributor valve 4DN; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 26,
+      "manual_page": "5-26",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "5",
+      "wording": "LEFT WING BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 9DM); Failure of dual distributor valve 9DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 26,
+      "manual_page": "5-26",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "6",
+      "wording": "RIGHT WING BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 10DM); Failure of dual distributor valve 10DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 26,
+      "manual_page": "5-26",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "7",
+      "wording": "LEFT WING BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 9DM); Failure of dual distributor valve 9DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 26,
+      "manual_page": "5-26",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "8",
+      "wording": "RIGHT WING BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 10DM); Failure of dual distributor valve 10DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 27,
+      "manual_page": "5-27",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "9",
+      "wording": "LEFT MEDIAN WING BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 83DM); Failure of dual distributor valve 83DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 27,
+      "manual_page": "5-27",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "A",
+      "wording": "RIGHT MEDIAN WING BOOT A FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 84DM); Failure of dual distributor valve 84DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 27,
+      "manual_page": "5-27",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "B",
+      "wording": "LEFT MEDIAN WING BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 83DM); Failure of dual distributor valve 83DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 27,
+      "manual_page": "5-27",
+      "system": "BOOTS",
+      "applicability": null,
+      "code": "C",
+      "wording": "RIGHT MEDIAN WING BOOT B FAULT",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 84DM); Failure of dual distributor valve 84DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 28,
+      "manual_page": "5-28",
+      "system": "BOOTS",
+      "applicability": "Lx / Sx",
+      "code": "D",
+      "wording": "EMPENNAGE BOOT A FAULT (Lx) / LEFT EMPENNAGE BOOT A FAULT (Sx)",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 11DM); Failure of dual distributor valve 11DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 28,
+      "manual_page": "5-28",
+      "system": "BOOTS",
+      "applicability": "Lx / Sx",
+      "code": "E",
+      "wording": "EMPENNAGE BOOT B FAULT (Lx) / LEFT EMPENNAGE BOOT B FAULT (Sx)",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 11DM); Failure of dual distributor valve 11DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "1",
+      "wording": "AHRS 1 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. If AHRS fan operates properly, check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "2",
+      "wording": "AHRS 2 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. If AHRS fan operates properly, check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "3",
+      "wording": "AHRS 3 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. If AHRS fan operates properly, check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "4",
+      "wording": "EADI 1 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. Check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "5",
+      "wording": "EADI 2 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. Check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "6",
+      "wording": "EHSI 1 OVERHEAT",
+      "details": "Check aircraft air cooling system. If OK, remove the unit and return it to supplier for tests.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "7",
+      "wording": "EHSI 2 OVERHEAT",
+      "details": "Check aircraft air cooling system. If OK, remove the unit and return it to supplier for tests.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "8",
+      "wording": "FMS OVERHEAT",
+      "details": "Spare.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 29,
+      "manual_page": "5-29",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "9",
+      "wording": "SGU 1 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. If SGU fan operates properly, check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 30,
+      "manual_page": "5-30",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "A",
+      "wording": "SGU 2 OVERHEAT",
+      "details": "Remove the unit and return it to supplier for tests. If SGU fan operates properly, check aircraft air cooling system.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 30,
+      "manual_page": "5-30",
+      "system": "NAVIGATION",
+      "applicability": null,
+      "code": "B",
+      "wording": "AFCS ANOMALY",
+      "details": "Run Honeywell Ground Maintenance Test. The following test steps have to be applied: FGC test, Guidance Controller test, and Cockpit Switch Test.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "1",
+      "wording": "LEFT INBOARD BRAKE OVERHEAT CONDITION HAS OCCURRED",
+      "details": "This signal appears when an overheating condition occurs (HOT Light illuminates on 404 VU) on the Left inboard brake. Use procedure applicable in case of brake overheat (Left inboard wheel).",
+      "alerts": [
+        "HOT",
+        "CAP : WHEELS",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "2",
+      "wording": "LEFT OUTBOARD BRAKE OVERHEAT CONDITION HAS OCCURRED",
+      "details": "This signal appears when an overheating condition occurs (HOT Light illuminates on 404 VU) on the Left outboard brake. Use procedure applicable in case of brake overheat (Left outboard wheel).",
+      "alerts": [
+        "HOT",
+        "CAP : WHEELS",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "3",
+      "wording": "RIGHT INBOARD BRAKE OVERHEAT CONDITION HAS OCCURRED",
+      "details": "This signal appears when an overheating condition occurs (HOT Light illuminates on 404 VU) on the Right inboard brake. Use procedure applicable in case of brake overheat (Right inboard wheel).",
+      "alerts": [
+        "HOT",
+        "CAP : WHEELS",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "4",
+      "wording": "RIGHT OUTBOARD BRAKE OVERHEAT CONDITION HAS OCCURRED",
+      "details": "This signal appears when an overheating condition occurs (HOT Light illuminates on 404 VU) on the Right outboard brake. Use procedure applicable in case of brake overheat (Right outboard wheel).",
+      "alerts": [
+        "HOT",
+        "CAP WHEELS",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "5",
+      "wording": "MFC1B: LEFT INBOARD POWER LOSS, OR WIRING OPEN BETWEEN MFC, XMTR AND SENSOR",
+      "details": "1) Check that pin 4 of same item is connected to ground. 2) Check wiring integrity between transmitter and MFC1B input. 3) Check that 28 VDC voltage is present on pin 5 of transmitter 37GG. 4) Disconnect connector 41GGA and connect it to another sensor (thermocouple): if fault disappears (after BITE memory reset), replace sensor 41GG; otherwise replace transmitter 37GG.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 31,
+      "manual_page": "5-31",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "6",
+      "wording": "MFC1B: LEFT OUTBOARD POWER LOSS, OR WIRING OPEN BETWEEN MFC, XMTR AND SENSOR",
+      "details": "1) Check that 28 VDC voltage is present on pin 5 of transmitter 35GG. 2) Check that pin 4 of same item is connected to ground. 3) Check wiring integrity between transmitter and MFC1B input. 4) if fault disappears (after BITE memory reset), replace sensor 39GG; Disconnect connector 39GGA and connect it to another sensor (thermocouple): otherwise replace transmitter 35GG.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 32,
+      "manual_page": "5-32",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "7",
+      "wording": "MFC2B: RIGHT INBOARD POWER LOSS, OR WIRING OPEN BETWEEN MFC, XMTR AND SENSOR",
+      "details": "1) Check that 28 VDC voltage is present on pin 5 of transmitter 36GG. 2) Check that pin 4 of same item is connected to ground. 3) Check wiring integrity between transmitter and MFC2B input. 4) Disconnect connector 40GGA and connect it to another sensor (thermocouple): if fault disappears (after BITE memory reset), replace sensor 40GG; otherwise replace transmitter 36GG.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 32,
+      "manual_page": "5-32",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "8",
+      "wording": "MFC2B: RIGHT OUTBOARD POWER LOSS, OR WIRING OPEN BETWEEN MFC, XMTR AND SENSOR",
+      "details": "1) Check that 28 VDC voltage Is present on pin 5 of transmitter 34GG. 2) Check that pin 4 of same item is connected to ground. 3) Check wiring integrity between transmitter and MFC2B input. 4) Disconnect connector 38GGA and connect it to another sensor (thermocouple): if fault disappears (after BITE memory reset), replace sensor 38GG; otherwise replace transmitter 34GG.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 32,
+      "manual_page": "5-32",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "9",
+      "wording": "LEFT INBOARD BRK CHANNEL TEST FAILED: HOT LIGHT NOT LIT WHEN BUTTON DEPRESSED",
+      "details": "Test pushbutton is button 33GG on panel 702 VU. Check other BITE entries for brakes: If code 5 (-F-F) is present, follow instructions for that code; if code 5 is not present, check the following. Check for presence of 28 VDC on pin 2 of transmitter 37GG when pushbutton 33GG is depressed: if no voltage is monitored, verify wiring integrity; if 28 VDC was present, verify that there is at least 2.5 VDC between pins 1 (High) and 3 (Low) of 37GG; if OK.",
+      "alerts": [
+        "HOT not lit",
+        "CAP: WHEELS not lit"
+      ]
+    },
+    {
+      "pdf_page": 32,
+      "manual_page": "5-32",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "A",
+      "wording": "LEFT OUTBOARD BRK CHANNEL TEST FAILED: HOT LIGHT NOT LIT WHEN BUTTON DEPRESSED",
+      "details": "Test pushbutton is button 33GG on panel 702 VU. Check other BITE entries for brakes: If code 6 (-FF-) is present, follow instructions for that code; if code 6 is not present, check the following. Check for presence of 28 VDC on pin 2 of transmitter 35GG when pushbutton 33GG is depressed: if no voltage is monitored, verify wiring integrity; if 28 VDC was present, verify that there is at least 2.5 VDC between pins 1 (High) and 3 (Low) of 35GG; if OK.",
+      "alerts": [
+        "HOT not lit",
+        "CAP WHEELS not lit"
+      ]
+    },
+    {
+      "pdf_page": 33,
+      "manual_page": "5-33",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "B",
+      "wording": "RIGHT INBOARD BRK CHANNEL TEST FAILED: HOT LIGHT NOT LIT WHEN BUTTON DEPRESSED",
+      "details": "Test pushbutton is button 33GG on panel 702 VU. Check other BITE entries for brakes: If code 7 (-FFF) is present, follow instructions for that code; if code 7 is not present, check the following. Check for presence of 28 VDC on pin 2 of transmitter 36GG when pushbutton 33GG is depressed: if no voltage is monitored, verify wiring integrity; if 28 VDC was present, verify that there is at least 2.5 VDC between pins 1 (High) and 3 (Low) of 36GG; if OK.",
+      "alerts": [
+        "HOT not lit",
+        "CAP: WHEELS not lit"
+      ]
+    },
+    {
+      "pdf_page": 33,
+      "manual_page": "5-33",
+      "system": "BRAKE",
+      "applicability": null,
+      "code": "C",
+      "wording": "RIGHT OUTBOARD BRK CHANNEL TEST FAILED: HOT LIGHT NOT LIT WHEN BUTTON DEPRESSED",
+      "details": "Test pushbutton is button 33GG on panel 702 VU. Check other BITE entries for brakes: If code 8 (F---) is present, follow instructions for that code; if code 8 is not present, check the following. Check for presence of 28 VDC on pin 2 of transmitter 34GG when pushbutton 33GG is depressed: if no voltage is monitored, verify wiring integrity; if 28 VDC was present, verify that there is at least 2.5 VDC between pins 1 (High) and 3 (Low) of 34GG; if OK.",
+      "alerts": [
+        "HOT not lit",
+        "CAP: WHEELS not lit"
+      ]
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "1",
+      "wording": "TORQUE 1 FAULT",
+      "details": "This code appears with the following conditions: left power lever in TO position AND torque below 25% OR left power lever not in TO position AND torque upper 50% AND left ECU not fault AND left engine oil not in low pressure AND MFC1B or 2B valid. Check AFU, Torque indicator, microswitch on left power lever and associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "2",
+      "wording": "TORQUE 2 FAULT",
+      "details": "This code appears with the following conditions: right power lever in TO position AND torque below 25% OR right power lever not in TO position AND torque upper 50% AND right ECU not fault AND right engine oil not in low pressure AND MFC1B or 2B valid. Check AFU, Torque indicator, microswitch on left power lever and associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "3",
+      "wording": "RA < 500 ft AND IAS1 > 185 kts",
+      "details": "Check if Radio Altimeter is valid, ADC1 is valid and associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "4",
+      "wording": "RA < 500 ft AND IAS2 > 185 kts",
+      "details": "Check if Radio Altimeter is valid, ADC2 is valid and associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "5",
+      "wording": "RA > 500 ft AND AIRCRAFT ON GROUND (COMPUTED IN MFC1B)",
+      "details": "Check if Radio Altimeter is valid or its associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "6",
+      "wording": "RA > 500 ft AND AIRCRAFT ON GROUND (COMPUTED IN MFC2B)",
+      "details": "Check if Radio Altimeter is valid or its associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": "Sx",
+      "code": "7",
+      "wording": "SPRING TAB PIN PROG NOT GROUNDED (Sx)",
+      "details": "Check input AA08J.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "8",
+      "wording": "TRIM DIRECTION: COMMAND SWITCHES FAULT",
+      "details": "Command switches active for more than 60 s: probably stuck. Check switches and wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 34,
+      "manual_page": "5-34",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "9",
+      "wording": "FLAP POSITION SWITCHES FAULT",
+      "details": "Incoherent readings of flap position: check position switches and associated wiring.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 35,
+      "manual_page": "5-35",
+      "system": "FLT CONTROL",
+      "applicability": "Sx (MFC2B)",
+      "code": "A",
+      "wording": "SPRING TAB PIN PROG NOT GROUNDED (Sx) (MFC2B).",
+      "details": "Check wiring for spring tab pin prog and input AF05H.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 35,
+      "manual_page": "5-35",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "C",
+      "wording": "STICK PUSHER: LEFT ALPHA PROBE DISAGREE",
+      "details": "Left Alpha-probe sensor stages disagree. Check first for misalignment of probe stages; if problem persists, check wiring and MFC connections.",
+      "alerts": [
+        "FAULT",
+        "CAP : stick pusher",
+        "Sound : SC"
+      ]
+    },
+    {
+      "pdf_page": 35,
+      "manual_page": "5-35",
+      "system": "FLT CONTROL",
+      "applicability": null,
+      "code": "D",
+      "wording": "STICK PUSHER: RIGHT ALPHA PROBE DISAGREE",
+      "details": "Right Alpha-probe sensor stages disagree. Check first for misalignment of probe stages; if problem persists, check wiring and MFC connections.",
+      "alerts": [
+        "FAULT",
+        "CAP : stick pusher",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "1",
+      "wording": "LEFT BLEED OVERHEAT OR VALVE FAULT",
+      "details": "Refer to left HP Bleed system inspection procedure.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "2",
+      "wording": "RIGHT BLEED OVERHEAT OR VALVE FAULT",
+      "details": "Refer to right HP Bleed system inspection procedure.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "3",
+      "wording": "LEFT DC POWER FEEDERS OPEN WIRING DETECTED",
+      "details": "On ground: With left engine running and left DC system commanded ON, check that \"FAULT\" light is illuminated on 23PU pushbutton (on the \"DC elec power\" panel). This fault confirms a failure of DC power feeders: apply appropriate inspection procedure.",
+      "alerts": [
+        "FAULT (on gnd)",
+        "CAP : ELEC (on gnd)",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "4",
+      "wording": "RIGHT DC POWER FEEDERS OPEN WIRING DETECTED",
+      "details": "On ground: With right engine running and right DC system commanded ON, check that \"FAULT\" light is illuminated on 24PU pushbutton (on the \"DC elec power\" panel). This fault confirms a failure of DC power feeders: apply appropriate inspection procedure.",
+      "alerts": [
+        "FAULT (on gnd)",
+        "CAP : ELEC (on gnd)",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "5",
+      "wording": "ELEC: SERVICE UTILITY CONTACTOR DISAGREE",
+      "details": "With the aircraft elec power configured so that utility buses 1 and 2 and service bus should be supplied: verify that coils of 29 PU (util #1), 30 PU (util #2) and 10 PX (svce bus) are 28 VDC supplied; if no: check wiring integrity between BPCU-DC and the contactor coil not supplied, and between coil and ground; if all coils are supplied, check that contactors close (main and auxiliary contacts) and replace contactors that do not close properly.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "6",
+      "wording": "LEFT AIR CONDITIONING SYSTEM OVERHEAT CONDITION HAS OCCURRED",
+      "details": "Refer to left air conditioning system inspection procedure.",
+      "alerts": [
+        "FAULT",
+        "CAP : AIR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "manual_page": "5-36",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "7",
+      "wording": "RIGHT AIR CONDITIONING SYSTEM OVERHEAT CONDITION HAS OCCURRED",
+      "details": "Refer to right air conditioning system inspection procedure.",
+      "alerts": [
+        "FAULT",
+        "CAP : AIR",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "8",
+      "wording": "LEFT MAIN WINDSHIELD DE-ICING CONTROLLER (11DG) OR TEMPERATURE SENSOR FAILURE",
+      "details": "Install in place of controller 11DG (LH channel) controller 12DG (from RH channel); after MFC BITE reset check if fault appears again. If no, replace LH controller. If yes: 1) verify that pin M of 11DG is not ground connected; 2) disconnect 11DGA connector and verify wiring integrity between pins G and E (this check includes heater resistor integrity verification).",
+      "alerts": [
+        "(FAULT)",
+        "CAP: (ANTI-ICE)"
+      ]
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "9",
+      "wording": "RIGHT MAIN WINDSHIELD DE-ICING CONTROLLER (12DG) OR TEMPERATURE SENSOR FAILURE",
+      "details": "Install in place of controller 12DG (RH channel) controller 11DG (from LH channel); after MFC BITE reset, check if fault appears again. If no, replace RH controller. If yes: 1) verify that pin M of 12DG is not ground connected; 2) disconnect 12DGA connector and verify wiring integrity between pins G and E (this check includes heater resistor integrity verification).",
+      "alerts": [
+        "(FAULT)",
+        "CAP: (ANTI-ICE)"
+      ]
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "A",
+      "wording": "FWD EXTINGUISHER SQUIB",
+      "details": "Possible causes: Failure of a resistance of the fire extinguisher squib; MFC internal failure.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "B",
+      "wording": "AFT EXTINGUISHER SQUIB",
+      "details": "Possible causes: Failure of a resistance of the fire extinguisher squib; MFC internal failure.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "C",
+      "wording": "AUX AFT CARGO EXTINGUISHER 2 FAILED",
+      "details": "Possible causes: Failure of a resistance of the fire extinguisher; MFC internal failure.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": null,
+      "code": "D",
+      "wording": "ADC 1 OR ADC 1 & 2 SWITCHES DISAGREE",
+      "details": "Check ADC 1 validity MFC pin AC-06D and its associated wiring from ADC 1 to MFC pins AF-02G, AF-02H and AF-03G.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 37,
+      "manual_page": "5-37",
+      "system": "MISC 1",
+      "applicability": "Sx only",
+      "code": "E",
+      "wording": "ADC 2 OR ADC 2 & 1 SWITCHES DISAGREE",
+      "details": "Check ADC 2 validity MFC pin AC-06D and its associated wiring from ADC 2 to MFC pins AF-02G, AF-02H and AF-03G.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "1",
+      "wording": "ELEC: STAND-BY BUS CONTACTOR FAILED",
+      "details": "DC stand-by bus contactor 4PD did not react to command. Probably stuck: inspect and change it.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "2",
+      "wording": "AUTO MODE SWITCHES DISAGREE (ANTI-ICE)",
+      "details": "Check wiring through MFC pin AF-02E. This code allows to detect a discrepancy between the auto mode selection from MFC1B and MFC2B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "3",
+      "wording": "FDAU MEMORY FULL",
+      "details": "Clear high capacity memory with DMT set. If indication persists, change FDAU.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": "Sx only",
+      "code": "4",
+      "wording": "QUICK ACCESS RECORDER MEMORY FULL",
+      "details": "Observe indicator light on QAR front face; depending on indication: change tape or remove QAR.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "5",
+      "wording": "ENGINE 1 FEEDER JET PUMP CLOGGED",
+      "details": "Left engine fuel feeder jet pump is probably clogged. Repeat incident on ground (Ref. corresponding Job Instruction Card) before inspecting jet pump (or detection circuit).",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "6",
+      "wording": "ENGINE 2 FEEDER JET PUMP CLOGGED",
+      "details": "Right engine fuel feeder jet pump is probably clogged. Repeat incident on ground (Ref. corresponding Job Instruction Card) before inspecting jet pump (or detection circuit).",
+      "alerts": []
+    },
+    {
+      "pdf_page": 38,
+      "manual_page": "5-38",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "7",
+      "wording": "EEC 1 FAULT LATCH",
+      "details": "Use FDEP to identify default. Apply procedure from note PWC MM (part 3037332).",
+      "alerts": [
+        "FAULT",
+        "CAP : ENG",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "8",
+      "wording": "EEC 2 FAULT LATCH",
+      "details": "Use FDEP to identify default. Apply procedure from note PWC MM (part 3037332).",
+      "alerts": [
+        "FAULT",
+        "CAP : ENG",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "9",
+      "wording": "ANTI-ICE: OPTIONAL BOOT A (FIN) FAULT",
+      "details": "Possible causes: De-icer leakage; De-icer supply line leakage (channel A); Channel A pressure switch failure (valve 31 DM); Failure of dual distributor valve 31 DM",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "A",
+      "wording": "ANTI-ICE: OPTIONAL BOOT B (FIN) FAULT",
+      "details": "Possible causes: De-icer leakage; De-icer supply line leakage (channel B); Channel B pressure switch failure (valve 31 DM); Failure of dual distributor valve 31 DM",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "C",
+      "wording": "PROP. BRAKE: POSITION SWITCHES DISAGREE",
+      "details": "Brake \"lock\" and \"full unlock\" position switches give incoherent readings: check switches and their wiring.",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "D",
+      "wording": "ANTI-ICE: LEFT PROPELLER HEATER FAULT",
+      "details": "No current detected in propeller heating resistors when a command was issued. Check wiring continuity between MFC1 (modules A and B) and heater, and appropriate electrical bus bar.",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "manual_page": "5-39",
+      "system": "MISC 2",
+      "applicability": null,
+      "code": "E",
+      "wording": "ANTI-ICE: RIGHT PROPELLER HEATER FAULT",
+      "details": "No current detected in propeller heating resistors when a command was issued. Check wiring continuity between MFC2 (modules A and B) and heater, and appropriate electrical bus bar.",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "1",
+      "wording": "MODULE 1A PIN PROG DISAGREE",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AE09A, AF01A, AF01B, AF02A, AF02B.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "2",
+      "wording": "MODULE 1B PIN PROG DISAGREE",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AB10D, AB10E, AB11D, AB11E.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "3",
+      "wording": "MODULE 2A PIN PROG DISAGREE",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AE09A, AF01A, AF01B, AF02A, AF02B.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "4",
+      "wording": "MODULE 2B PIN PROG DISAGREE",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AB10D, AB10E, AB11D, AB11E.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "5",
+      "wording": "MODULE 1A PIN PROG ACQUISITION FAULT",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AE09A, AF01A, AF01B, AF02A, AF02B.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "manual_page": "5-40",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "6",
+      "wording": "MODULE 1B PIN PROG ACQUISITION FAULT",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AB10D, AB10E, AB11D, AB11E.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "manual_page": "5-41",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "7",
+      "wording": "MODULE 2A PIN PROG ACQUISITION FAULT",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AE09A, AF01A, AF01B, AF02A, AF02B.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "manual_page": "5-41",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "8",
+      "wording": "MODULE 2B PIN PROG ACQUISITION FAULT",
+      "details": "This code allows to confirm the MFC validity with the aircraft configuration. Check connector pins AB10D, AB10E, AB11D, AB11E.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "manual_page": "5-41",
+      "system": "MISC 3",
+      "applicability": "Sx only (S3 / S4)",
+      "code": "9",
+      "wording": "ANC SYSTEM OPERATIVE FAULT (S3) / AIRCRAFT VERSION FAULT (S4)",
+      "details": "S3: Check ANC system or wiring from ANC to MFC1B pin AF-04A. S4: Check resistors AF05C/D, AF05C/D, AE09E/F.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "manual_page": "5-41",
+      "system": "MISC 3",
+      "applicability": "Sx only (S3 / MFC compatibility)",
+      "code": "A",
+      "wording": "ANC SYSTEM INOPERATIVE FAULT (S3) / MFC COMPATIBILITY FAULT",
+      "details": "S3: Check ANC system or wiring from ANC to MFC1B pin AF-04B. MFC Compatibility: Check MFC1 & MFC2 P/N.",
+      "alerts": [
+        "FAULT",
+        "CAP : MFC",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "manual_page": "5-42",
+      "system": "MISC 3",
+      "applicability": "Sx only (S3 / S4)",
+      "code": "B",
+      "wording": "RIGHT EMPENNAGE BOOT A FAULT (S3) / MFC MIXABILITY FAULT (S4)",
+      "details": "S3: Idem \"BOOTS Code D\".",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICING (S3) / MFC (S4)",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "manual_page": "5-42",
+      "system": "MISC 3",
+      "applicability": "Sx only (S3)",
+      "code": "C",
+      "wording": "RIGHT EMPENNAGE BOOT B FAULT (S3)",
+      "details": "Idem 'BOOTS Code E\".",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICING",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "manual_page": "5-42",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "D",
+      "wording": "PROPELLER TYPE DISAGREE",
+      "details": "Check wiring between: grd and AF08K, AF-08A.",
+      "alerts": [
+        "FAULT on P/B (10DH/11DH)",
+        "CAP : ANTI-ICING",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "manual_page": "5-42",
+      "system": "MISC 3",
+      "applicability": "Sx only",
+      "code": "E",
+      "wording": "UNKNOWN PROPELLER TYPE",
+      "details": "Idem MISC 3 Code D",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICING",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "3",
+      "wording": "MFC1A: INVALID SYNCHRO. INPUT",
+      "details": "Input data from a synchro, angular acquisition did not satisfy consistency test (cos.cos + sin.sin = 1). Check synchro. detectors and acquisition/processing hardware. Synchro. inputs to MFC1A are: Left and Right Flap Position Actuators.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "4",
+      "wording": "MFC1B: INVALID SYNCHRO. INPUT",
+      "details": "Input data from a synchro, angular acquisition did not satisfy consistency test (cos.cos + sin.sin = 1). Check synchro. detectors and acquisition/processing hardware. Synchro. inputs to MFC1B are: Left and Right Flap Position Actuators Left and Right Pitch Trim Position Actuators.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "5",
+      "wording": "MFC2A: INVALID SYNCHRO. INPUT",
+      "details": "Input data from a synchro, angular acquisition did not satisfy consistency test (cos.cos + sin.sin = 1). Check synchro. detectors and acquisition/processing hardware. Synchro. inputs to MFC2A are: Left and Right Flap Position Actuators.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "6",
+      "wording": "MFC2B: INVALID SYNCHRO. INPUT",
+      "details": "Input data from a synchro, angular acquisition did not satisfy consistency test (cos.cos + sin.sin = 1). Check synchro. detectors and acquisition/processing hardware. Synchro. inputs to MFC2B are: Left and Right Flap Position Actuators Left and Right Pitch Trim Position Actuators.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "7",
+      "wording": "MFC1A: RESISTOR INPUT OUT OF RANGE",
+      "details": "Temperature computed from a resistive sensor appeared out of range. Check resistor inputs and connections. Resistor inputs to MFC1A are: Power Feeder Thermal Sensors #1 and #2 Engine 1 HP area temperature Left Side Window Temperature.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 43,
+      "manual_page": "5-43",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "8",
+      "wording": "MFC1B: RESISTOR INPUT OUT OF RANGE",
+      "details": "Temperature computed from a resistive sensor appeared out of range. Check resistor inputs and connections. Resistor inputs to MFC1B are: Left Side Window Temperature.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "9",
+      "wording": "MFC2A: RESISTOR INPUT OUT OF RANGE",
+      "details": "Temperature computed from a resistive sensor appeared out of range. Check resistor inputs and connections. Resistor inputs to MFC2A are: Power Feeder Thermal Sensors #1 and #2 Engine 1 HP area temperature.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "A",
+      "wording": "MFC2B: RESISTOR INPUT OUT OF RANGE",
+      "details": "Temperature computed from a resistive sensor appeared out of range. Check resistor inputs and connections. Resistor inputs to MFC2B are: Left Side Window Temperature.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "B",
+      "wording": "MFC1A: DISCRETE OUTPUT FAULT",
+      "details": "Check Module discrete output wirings.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "C",
+      "wording": "MFC1 B: DISCRETE OUTPUT FAULT",
+      "details": "Check Module discrete output wirings.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "D",
+      "wording": "MFC2A: DISCRETE OUTPUT FAULT",
+      "details": "Check Module discrete output wirings.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 44,
+      "manual_page": "5-44",
+      "system": "MFC",
+      "applicability": "Lxx only",
+      "code": "E",
+      "wording": "MFC2B: DISCRETE OUTPUT FAULT",
+      "details": "Check Module discrete output wirings.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only",
+      "code": "1",
+      "wording": "PEC 1 FAILURE",
+      "details": "Verify PEC 1 system to MFC1B pin AF-04E.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only",
+      "code": "2",
+      "wording": "PIU 1 FAILURE",
+      "details": "Verify PIU 1 system to MFC1B pin AF-04F.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only",
+      "code": "3",
+      "wording": "PEC 2 FAILURE",
+      "details": "Verify PEC 2 system to MFC2B pin AF-04E.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only",
+      "code": "4",
+      "wording": "PIU 2 FAILURE",
+      "details": "Verify PIU 2 system to MFC2B pin AF-04F.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only (S4)",
+      "code": "5",
+      "wording": "ACTIVE NOISE CONTROL SYSTEM INOPERATIVE FAULT (S4)",
+      "details": "Check ANC and wiring between ANC and MFC1B AF04A.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only (S4)",
+      "code": "6",
+      "wording": "ACTIVE NOISE CONTROL SYSTEM INOPERATIVE FAULT (S4)",
+      "details": "Check ANC and wiring between ANC and MFC1B AF04B.",
+      "alerts": []
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only (S4)",
+      "code": "7",
+      "wording": "RIGHT EMPENNAGE BOOT A FAULT (S4)",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel A); Failure of pressure switch channel A (valve 11 DM); Failure of dual distributor valve 11 DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    },
+    {
+      "pdf_page": 45,
+      "manual_page": "5-45",
+      "system": "MISC 4",
+      "applicability": "Sx only (S4)",
+      "code": "8",
+      "wording": "RIGHT EMPENNAGE BOOT B FAULT (S4)",
+      "details": "Possible causes: De-icer leakage; Air leak in de-icer supply lines (channel B); Failure of pressure switch channel B (valve 11 DM); Failure of dual distributor valve 11 DM; MFC internal failure",
+      "alerts": [
+        "FAULT",
+        "CAP : ANTI-ICE",
+        "Sound: SC"
+      ]
+    }
+  ]
+}

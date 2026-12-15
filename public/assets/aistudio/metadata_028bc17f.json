@@ -1,0 +1,6 @@
+{
+  "name": "CDL 72-600",
+  "description": "Panduan cepat & pemeriksa Configuration Deviation List (CDL) ATR 72-600 dengan tampilan simpel dan minimalis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
